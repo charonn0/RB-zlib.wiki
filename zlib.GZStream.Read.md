@@ -12,7 +12,7 @@
 |encoding|TextEncoding|Optional. The encoding of the decompressed data|
 
 ##Return value
-The decompressed data, which will be larger than `count`.
+The decompressed data, which will usually be larger than `count`.
 
 ##Notes
 Reads `count` bytes from the compressed stream. The data is decompressed and then returned.
