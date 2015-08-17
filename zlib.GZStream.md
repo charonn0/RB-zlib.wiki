@@ -22,6 +22,5 @@ This represents a gzip stream. Each instance may be used either for reading(deco
 * [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.WriteError)
 
 ##Shared Methods
-* [Append](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Append)
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Create)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Open)
