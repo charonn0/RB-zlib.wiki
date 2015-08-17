@@ -17,9 +17,9 @@ Contains all methods, properties, classes, etc. relating to zlib.
 
 ## Methods
 
-* [Adler32](https://github.com/charonn0/RB-libcURL/wiki/zlib.Adler32)
-* [Compress](https://github.com/charonn0/RB-libcURL/wiki/zlib.Compress)
-* [CRC32](https://github.com/charonn0/RB-libcURL/wiki/zlib.CRC32)
-* [IsAvailable](https://github.com/charonn0/RB-libcURL/wiki/zlib.IsAvailable)
-* [Uncompress](https://github.com/charonn0/RB-libcURL/wiki/zlib.Uncompress)
-* [Version](https://github.com/charonn0/RB-libcURL/wiki/zlib.Version)
+* [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
+* [Compress](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress)
+* [CRC32](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32)
+* [IsAvailable](https://github.com/charonn0/RB-zlib/wiki/zlib.IsAvailable)
+* [Uncompress](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress)
+* [Version](https://github.com/charonn0/RB-zlib/wiki/zlib.Version)
