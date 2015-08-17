@@ -2,13 +2,14 @@
 
 ##Method Signature
 ```vbnet 
- Shared Function Append(GzipFile As FolderItem) As zlib.GZStream
+ Shared Function Append(GzipFile As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As zlib.GZStream
 ```
 
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |GzipFile|FolderItem|The existing gzip file to append to|
+|CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are from `0` (no compression) to `9` (best compression)|
 
 ##Notes
 Opens an existing gzip file for writing. New data is appended to the file.
