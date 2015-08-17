@@ -1,0 +1,21 @@
+#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Uncompress
+
+##Method Signature
+```vbnet
+ Protected Function Uncompress(Data As MemoryBlock, ExpandedSize As Integer = -1) As MemoryBlock
+```
+
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Data|MemoryBlock|The data to be decompressed|
+|ExpandedSize|Integer|Optional. The decompressed size of the data.|
+
+##Return value
+The decompressed data.
+
+##Notes
+Decompresses the passed MemoryBlock. If the decompressed size is known it may be passed as `ExpandedSize`. 
+
+##See also
+* [zlib.Compress](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress)
