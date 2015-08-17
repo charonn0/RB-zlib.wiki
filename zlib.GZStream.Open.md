@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet 
- Shared Function Create(GZipFile As FolderItem) As zlib.GZStream
+ Shared Function Open(GZipFile As FolderItem) As zlib.GZStream
 ```
 
 ##Parameters
