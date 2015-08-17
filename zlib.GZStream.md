@@ -12,6 +12,7 @@ This represents a gzip stream. Each instance may be used either for reading(deco
 ##Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Close)
 * [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.EOF)
+* [FinishBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.FinishBlock)
 * [Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Flush)
 * [Level](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Level)
 * [Read](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Read)
