@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Output|Writeable|Compressed output will be written to this object|
-|CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are from `0` (no compression) to `9` (best compression)|
+|CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
 
 ##Notes
 Creates a new deflate stream and opens it for writing. 

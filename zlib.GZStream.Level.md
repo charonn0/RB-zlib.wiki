@@ -8,7 +8,7 @@
 ```
 
 ##Notes
-Gets and sets the compression level for the stream. Valid levels are from `0` (no compression) to `9` (best compression)
+Gets and sets the compression level for the stream. Valid levels are `1`(fast) to `9`(best).
 
 ##See also
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).[Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Strategy)

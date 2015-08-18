@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Data|MemoryBlock|The data to be compressed|
-|CompressionLevel|Integer|Optional. The level of compression (fast=1, 9=best)|
+|CompressionLevel|Integer|Optional. The level of compression (fast=`1`, best=`9`)|
 
 ##Return value
 The compressed data.

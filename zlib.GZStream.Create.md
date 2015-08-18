@@ -10,7 +10,7 @@
 |----|----|-------|
 |OutputFile|FolderItem|Compressed data will be written to this file|
 |Append|Boolean|Optional. If `True` data will be appended to an existing `OutputFile`. If `False` (default) then an existing `OutputFile` is overwritten|
-|CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are from `0` (no compression) to `9` (best compression)|
+|CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
 |CompressionStrategy|Integer|Optional. The compression strategy for the stream.|
 
 ##Notes
