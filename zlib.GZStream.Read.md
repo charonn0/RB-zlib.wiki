@@ -8,14 +8,14 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Count|Integer|The number of compressed bytes to read|
+|Count|Integer|The number of decompressed bytes to read|
 |encoding|TextEncoding|Optional. The encoding of the decompressed data|
 
 ##Return value
-The decompressed data, which will usually be larger than `count`.
+The decompressed data.
 
 ##Notes
-Reads `count` bytes from the compressed stream. The data is decompressed and then returned.
+Reads `count` decompressed bytes from the compressed stream.
 
 ##See also
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).[EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.EOF)
