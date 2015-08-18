@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet 
- Shared Function Create(OutputFile As FolderItem, Append As Boolean = False, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As zlib.GZStream
+ Shared Function Create(OutputFile As FolderItem, Append As Boolean = False, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, CompressionStrategy As Integer = zlib.Z_DEFAULT_STRATEGY) As zlib.GZStream
 ```
 
 ##Parameters
@@ -11,6 +11,7 @@
 |OutputFile|FolderItem|Compressed data will be written to this file|
 |Append|Boolean|Optional. If `True` data will be appended to an existing `OutputFile`. If `False` (default) then an existing `OutputFile` is overwritten|
 |CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are from `0` (no compression) to `9` (best compression)|
+|CompressionStrategy|Integer|Optional. The compression strategy for the stream.|
 
 ##Notes
 Creates a new gzip file and opens it for writing. 
