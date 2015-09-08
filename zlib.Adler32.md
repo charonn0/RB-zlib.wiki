@@ -21,7 +21,7 @@ You must call this method once with NIL to initialize, and then pass back the re
 ```vbnet
  Dim adler As UInt32 = zlib.Adler32(Nil, 0) //initialize
  While True
-   adler = Adler32(NextInputData, adler)
+   adler = zlib.Adler32(NextInputData, adler)
  Wend
 ```
 
