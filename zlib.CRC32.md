@@ -21,7 +21,7 @@ You must call this method once with NIL to initialize, and then pass back the re
 ```vbnet
  Dim CRC As UInt32 = zlib.CRC32(Nil, 0) //initialize
  While True
-   CRC = CRC32(NextInputData, CRC)
+   CRC = zlib.CRC32(NextInputData, CRC)
  Wend
 ```
 
