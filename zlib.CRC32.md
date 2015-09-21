@@ -31,4 +31,4 @@ For example:
 You only need to pass `NewDataSize` if `NewData.Size=SizeUnknown` (e.g. converted from a Ptr or returned from a declare.)
 
 ##See also
-* [zlib.CRC32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
+* [zlib.Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
