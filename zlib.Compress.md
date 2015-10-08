@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Protected Function Compress(Data As MemoryBlock, CompressionLevel As Integer = Z_DEFAULT_COMPRESSION) As MemoryBlock
+ Protected Function Compress(Data As MemoryBlock, CompressionLevel As Integer = Z_DEFAULT_COMPRESSION, DataSize As Integer = -1) As MemoryBlock
 ```
 
 ##Parameters
@@ -10,6 +10,7 @@
 |----|----|-------|
 |Data|MemoryBlock|The data to be compressed|
 |CompressionLevel|Integer|Optional. The level of compression (fast=`1`, best=`9`)|
+|DataSize|Integer|Optional. The size of the `Data` in bytes|
 
 ##Return value
 The compressed data.
