@@ -2,14 +2,15 @@
 
 ##Method Signature
 ```vbnet
- Protected Function Uncompress(Data As MemoryBlock, ExpandedSize As Integer = -1) As MemoryBlock
+ Protected Function Uncompress(Data As MemoryBlock, ExpandedSize As Integer = -1, DataSize As Integer = -1) As MemoryBlock
 ```
 
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Data|MemoryBlock|The data to be decompressed|
-|ExpandedSize|Integer|Optional. The decompressed size of the data.|
+|ExpandedSize|Integer|Optional. The decompressed size of `Data` in bytes.|
+|DataSize|Integer|Optional. The actual size of `Data` in bytes|
 
 ##Return value
 The decompressed data.
