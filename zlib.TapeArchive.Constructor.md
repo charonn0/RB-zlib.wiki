@@ -10,8 +10,6 @@
 |----|----|-------|
 |TARStream|BinaryStream|A stream containing TAR data.|
 
-###`AppendFile(String, Readable)`
-
 ##Notes
 Creates a new instance of TapeArchive using the stream specified as `TarStream` as the archive.
 
