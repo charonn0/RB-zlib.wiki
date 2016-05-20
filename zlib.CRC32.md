@@ -9,8 +9,8 @@
 |Name|Type|Comment|
 |----|----|-------|
 |NewData|MemoryBlock|The next chunk of data to process|
-|LastCRC|UInt32|Optional. A previous return value.|
-|NewDataSize|Integer|Optional. The size of `NewData` in bytes.|
+|LastCRC|UInt32|Optional. If specified, a previous return value.|
+|NewDataSize|Integer|Optional. If specified, the size of `NewData` in bytes.|
 
 ##Return value
 The checksum value. You may pass this value as `LastCRC` on a subsequent call to continue processing.
