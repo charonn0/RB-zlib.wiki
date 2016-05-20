@@ -9,8 +9,8 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Data|MemoryBlock|The data to be decompressed|
-|ExpandedSize|Integer|Optional. The decompressed size of `Data` in bytes.|
-|DataSize|Integer|Optional. The actual size of `Data` in bytes|
+|ExpandedSize|Integer|Optional. If specified, the decompressed size of `Data` in bytes.|
+|DataSize|Integer|Optional. If specified, the actual size of `Data` in bytes. Specify this parameter if `Data.Size=-1`|
 
 ##Return value
 The decompressed data.
