@@ -6,7 +6,4 @@
 ```
 
 ##Notes
-Returns the zlib version string
-
-##See also
-* [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Version](https://github.com/charonn0/RB-zlib/wiki/zlib.Version)
+Returns `True` if zlib is available at runtime.
