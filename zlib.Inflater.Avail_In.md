@@ -1,0 +1,9 @@
+#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Avail_In
+
+##Method Signature
+```vbnet 
+ Function Avail_In() As UInt32
+```
+
+##Notes
+Returns the number of unprocessed bytes waiting for further input.
