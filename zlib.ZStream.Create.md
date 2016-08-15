@@ -12,7 +12,7 @@
 |CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
 
 ##Notes
-Creates a new deflate stream and opens it for writing. 
+Creates a new deflate stream for writing. Compressed data will be written to the `Output` object.
 
 ##See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
