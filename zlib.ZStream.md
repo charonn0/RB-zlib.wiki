@@ -6,8 +6,6 @@
  Implements Readable, Writeable
 ```
 
-### This class is not yet completed and does not work yet. If you can fix it then please submit a pull request!
-
 ##Notes
 This represents a deflate stream. Each instance may be used either for reading(decompression) or writing(compression) but not both. 
 
