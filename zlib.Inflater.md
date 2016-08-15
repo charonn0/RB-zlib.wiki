@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).ZStream
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Inflater
 
 ##Class Declaration
 ```vbnet
