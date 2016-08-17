@@ -9,6 +9,21 @@ This example compresses and decompresses a string in memory:
  Dim decompressed As String = zlib.Uncompress(compressed)
 ```
 
+This example compresses and decompresses a MemoryBlock:
+```vbnet
+  Dim data As MemoryBlock = "Potentially very large MemoryBlock goes here!"
+  Dim cmp As MemoryBlock = zlib.Deflate(data)
+  Dim dcmp As MemoryBlock = zlib.Inflate(cmp)
+```
+
+
+This example compresses and decompresses a MemoryBlock using GZip:
+```vbnet
+  Dim data As MemoryBlock = "Potentially very large MemoryBlock goes here!"
+  Dim cmp As MemoryBlock = zlib.GZip(data)
+  Dim dcmp As MemoryBlock = zlib.GUnZip(cmp)
+```
+
 This example gzips a file:
 
 ```vbnet
@@ -31,3 +46,4 @@ This example opens an existing gzip file and decompresses it into a `MemoryBlock
     MsgBox("Decompression failed!")
   End If
 ```
+
