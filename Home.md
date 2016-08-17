@@ -3,6 +3,7 @@
 
 ##Examples
 This example compresses and decompresses a string in memory:
+
 ```vbnet
  Dim compressed As String = zlib.Compress("Hello, world!")
  Dim decompressed As String = zlib.Uncompress(compressed)
