@@ -1,10 +1,9 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Strategy
 
-##Method Signatures
+##Property declaration
 ```vbnet 
- Sub Strategy(Assigns NewStrategy As Integer)
- Function Strategy() As Integer
-```
+ Dim Strategy As Integer
+ ```
 
 ##Notes
 Gets and sets the compression Strategy for the stream.
