@@ -7,16 +7,27 @@
 ```
 
 ##Notes
-This represents a deflate stream. Each instance may be used either for reading(decompression) or writing(compression) but not both. 
+This represents a deflate stream. Each instance may be used either for reading(decompression) or writing(compression) but not both. Depending on the initialization options this class can read/write streams compressed using DEFLATE(with or without header/footer) or GZIP.
 
 ##Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Close)
+* [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Constructor)
 * [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF)
 * [Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
+* [IsReadable](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsReadable)
+* [IsWriteable](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsWriteable)
 * [Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
 * [ReadError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadError)
 * [Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
 * [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteError)
+
+##Methods
+* [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Dictionary)
+* [Level As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Level)
+* [Ratio As Single](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Ratio)
+* [Strategy As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Strategy)
+* [TotalIn As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.TotalIn)
+* [TotalOut As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.TotalOut)
 
 ##Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
