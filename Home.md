@@ -2,7 +2,7 @@
 **RB-zlib** is a [zlib](http://www.zlib.net/) [binding](http://en.wikipedia.org/wiki/Language_binding) for Realbasic and Xojo projects. It is designed and tested on Windows 7. 
 
 ##Examples
-This example compresses and decompresses a string in memory:
+This example compresses and decompresses a string:
 
 ```vbnet
  Dim compressed As String = zlib.Compress("Hello, world!")
