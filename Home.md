@@ -10,32 +10,26 @@ This example compresses and decompresses a string in memory:
 
 This example gzips a file:
 
-```vbnet
-  Dim f As FolderItem = GetSaveFolderItem("") ' a file to be gzipped
-  If f <> Nil Then
-    Dim bs As BinaryStream = BinaryStream.Open(f)
-    Dim g As FolderItem = f.Parent.Child(f.Name + ".gz")
-    Dim gz As zlib.GZStream = zlib.GZStream.Create(g)
-    gz.Level = 9 ' set the compression level as desired
-    While Not bs.EOF
-      gz.Write(bs.Read(1024))
-    Wend
-    bs.Close
-    gz.Close
+```vbnet  Dim src As FolderItem = GetOpenFolderItem("") ' a file to be gzipped
+  If src <> Nil Then
+    Dim dst As FolderItem = src.Parent.Child(src.Name + ".gz")
+    If zlib.GZip(src, dst) Then 
+      MsgBox("Compression succeeded!")
+    Else
+      MsgBox("Compression failed!")
+    End If
   End If
 ```
 
 This example opens an existing gzip file and decompresses it into a `MemoryBlock`:
 ```vbnet
-  Dim f As FolderItem = GetOpenFolderItem("") ' the gzip file to open
+    Dim f As FolderItem = GetOpenFolderItem("") ' the gzip file to open
   If f <> Nil Then
-    Dim gz As zlib.GZStream = zlib.GZStream.Open(f)
-    Dim uncompressed As New MemoryBlock(0)
-    Dim bs As BinaryStream = New BinaryStream(uncompressed)
-    While Not gz.EOF
-      bs.Write(gz.Read(1024))
-    Wend
-    bs.Close
-    gz.Close
+    Dim data As MemoryBlock = zlib.GUnZip(f)
+    If data <> Nil Then
+      MsgBox("Decompression succeeded!")
+    Else
+      MsgBox("Decompression failed!")
+    End If
   End If
 ```
