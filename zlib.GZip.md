@@ -1,23 +1,29 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).GZip
 
-##Method Signature
+##Method Signatures
 ```vbnet
- Protected Function GZip(InputStream As Readable, OutputFile As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Strategy As Integer = zlib.Z_DEFAULT_STRATEGY) As Boolean
+ Protected Function GZip(Source As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As MemoryBlock
+ Protected Function GZip(Source As MemoryBlock, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As 
+ Protected Function GZip(Source As Readable, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As MemoryBlock
+MemoryBlock
+ Protected Function GZip(Source As FolderItem, Destination As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Overwrite As Boolean = False) As Boolean
+ Protected Function GZip(Source As MemoryBlock, Destination As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Overwrite As Boolean = False) As Boolean
+ Protected Function GZip(Source As Readable, Destination As FolderItem, Overwrite As Boolean = False, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As Boolean
+ Protected Function GZip(Source As Readable, Destination As Writeable, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As Boolean
 ```
 
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|InputStream|Readable|The stream to be compressed|
-|OutputFile|FolderItem|The file to which compressed data should be written|
-|CompressionLevel|Integer|Optional. If specified, the GZip compression level to use (0-9)|
-|Strategy|Integer|Optional. If specified, the GZip compression strategy to use|
+|Source|`FolderItem`, `Readable`, `MemoryBlock`|The data to compress|
+|Destination|`FolderItem`, `Writeable`|The file or stream to which compressed data should be written. Methods which return a `MemoryBlock` do not have this parameter|
+|CompressionLevel|`Integer`|Optional. If specified, the compression level (0=none, 1=fast, 9=best) to use|
 
 ##Return value
-Returns `True` if there were no errors.
+Returns `True` if there were no errors writing to a `Writeable` or FolderItem; or, a `MemoryBlock` containing the compressed data.
 
 ##Notes
-Compresses a stream into a gzip file.
+Compresses data from the `Source` argument into the `Destination` argument using GZip; methods without a `Destination` argument return the compressed data instead.
 
 ##See also
 * [zlib.GUnZip](https://github.com/charonn0/RB-zlib/wiki/zlib.GUnZip)
