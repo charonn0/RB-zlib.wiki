@@ -5,23 +5,23 @@
 This example compresses and decompresses a string:
 
 ```vbnet
- Dim compressed As String = zlib.Compress("Hello, world!")
- Dim decompressed As String = zlib.Uncompress(compressed)
+ Dim comp As String = zlib.Compress("Hello, world!")
+ Dim dcmp As String = zlib.Uncompress(comp)
 ```
 
 This example compresses and decompresses a MemoryBlock:
 ```vbnet
   Dim data As MemoryBlock = "Potentially very large MemoryBlock goes here!"
-  Dim cmp As MemoryBlock = zlib.Deflate(data)
-  Dim dcmp As MemoryBlock = zlib.Inflate(cmp)
+  Dim comp As MemoryBlock = zlib.Deflate(data)
+  Dim dcmp As MemoryBlock = zlib.Inflate(comp)
 ```
 
 
 This example compresses and decompresses a MemoryBlock using GZip:
 ```vbnet
   Dim data As MemoryBlock = "Potentially very large MemoryBlock goes here!"
-  Dim cmp As MemoryBlock = zlib.GZip(data)
-  Dim dcmp As MemoryBlock = zlib.GUnZip(cmp)
+  Dim comp As MemoryBlock = zlib.GZip(data)
+  Dim dcmp As MemoryBlock = zlib.GUnZip(comp)
 ```
 
 This example gzips a file:
