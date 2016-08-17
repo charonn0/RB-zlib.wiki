@@ -30,4 +30,4 @@ Decompresses data from the `Source` argument into the `Destination` argument; me
 Calling this method with the default parameters produces the same output as [`zlib.Uncompress`](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress). The difference is that the size of the input to this method is not limited by available memory whereas `zlib.Uncompress` has less memory overhead.
   
 ##See also
-* [zlib.GZip](https://github.com/charonn0/RB-zlib/wiki/zlib.GZip)
+* [zlib.Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate)
