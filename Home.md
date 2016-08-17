@@ -11,26 +11,23 @@ This example compresses and decompresses a string in memory:
 
 This example gzips a file:
 
-```vbnet  Dim src As FolderItem = GetOpenFolderItem("") ' a file to be gzipped
-  If src <> Nil Then
-    Dim dst As FolderItem = src.Parent.Child(src.Name + ".gz")
-    If zlib.GZip(src, dst) Then 
-      MsgBox("Compression succeeded!")
-    Else
-      MsgBox("Compression failed!")
-    End If
+```vbnet
+  Dim src As FolderItem = GetOpenFolderItem("") ' a file to be gzipped
+  Dim dst As FolderItem = src.Parent.Child(src.Name + ".gz")
+  If zlib.GZip(src, dst) Then 
+    MsgBox("Compression succeeded!")
+  Else
+    MsgBox("Compression failed!")
   End If
 ```
 
 This example opens an existing gzip file and decompresses it into a `MemoryBlock`:
 ```vbnet
-    Dim f As FolderItem = GetOpenFolderItem("") ' the gzip file to open
-  If f <> Nil Then
-    Dim data As MemoryBlock = zlib.GUnZip(f)
-    If data <> Nil Then
-      MsgBox("Decompression succeeded!")
-    Else
-      MsgBox("Decompression failed!")
-    End If
+  Dim f As FolderItem = GetOpenFolderItem("") ' the gzip file to open
+  Dim data As MemoryBlock = zlib.GUnZip(f)
+  If data <> Nil Then
+    MsgBox("Decompression succeeded!")
+  Else
+    MsgBox("Decompression failed!")
   End If
 ```
