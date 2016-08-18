@@ -24,7 +24,8 @@ This represents a deflate stream. Each instance may be used either for reading(d
 * [Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
 * [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteError)
 * [WriteLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteLine)
-##Methods
+
+##Properties
 * [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Dictionary)
 * [Level As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Level)
 * [Ratio As Single](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Ratio)
