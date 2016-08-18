@@ -16,11 +16,14 @@ This represents a deflate stream. Each instance may be used either for reading(d
 * [Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
 * [IsReadable](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsReadable)
 * [IsWriteable](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsWriteable)
+* [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.LastError)
 * [Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
+* [ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
 * [ReadError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadError)
+* [ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadLine)
 * [Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
 * [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteError)
-
+* [WriteLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteLine)
 ##Methods
 * [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Dictionary)
 * [Level As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Level)
@@ -31,4 +34,5 @@ This represents a deflate stream. Each instance may be used either for reading(d
 
 ##Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
+* [CreatePipe](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.CreatePipe)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
