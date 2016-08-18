@@ -6,7 +6,7 @@
  ```
 
 ##Notes
-Gets and sets the compression level for the stream. Valid levels are `1`(fast) to `9`(best).
+Gets and sets the compression level for the stream. Valid levels are `1`(fast) to `9`(best). `0` means no compression.
 
 ##See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Strategy)
