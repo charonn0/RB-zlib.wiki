@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-Closes the stream.
+Closes the stream. Any pending compressed output will be flushed.
 
 ##See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
