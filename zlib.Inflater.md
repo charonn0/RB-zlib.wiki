@@ -9,10 +9,15 @@
 This class performs decompression of a `deflate` stream.
 
 ##Methods
-* [Avail_In](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Avail_In)
+* [Avail_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_In)
+* [Avail_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_Out)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Constructor)
 * [Inflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Inflate)
-* [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.LastError)
+* [IsOpen](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
+* [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.LastError)
+* [Total_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_In)
+* [Total_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_Out)
+
 
 ##Example
 This example gunzips a string:
