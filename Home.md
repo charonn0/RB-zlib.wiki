@@ -1,14 +1,50 @@
 ##Introduction
-**RB-zlib** is a [zlib](http://www.zlib.net/) [binding](http://en.wikipedia.org/wiki/Language_binding) for Realbasic and Xojo projects. It is designed and tested on Windows 7. RB-zlib can compress and decompress file and memory streams using gzip, deflate, or raw deflate encoding.
+**RB-zlib** is a [zlib](http://www.zlib.net/) [binding](http://en.wikipedia.org/wiki/Language_binding) for Realbasic and Xojo projects. It is designed and tested on Windows 7. RB-zlib can compress and decompress file and memory streams using any combination of options and compression format.
 
-##Examples
-This example compresses and decompresses a string using deflate compression:
+###Compression formats
+zlib offers three compression formats: DEFLATE, which is a deflate-compressed stream with headers; RAW which is a deflate-compressed stream without headers; and GZIP, which is a deflate-compressed stream with gzip-stye headers.
+
+###Utility methods
+This project provides several different ways to use zlib. The easiest are the utility methods in the zlib module: 
+
+* [**`Inflate`**](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflate)
+* [**`Deflate`**](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate)
+* [**`GZip`**](https://github.com/charonn0/RB-zlib/wiki/zlib.GZip)
+* [**`GUnZip`**](https://github.com/charonn0/RB-zlib/wiki/zlib.GUnZip)
+
+All of these methods are overloaded with several useful variations on input and output parameters. All variations follow either this signature:
 
 ```vbnet
- Dim comp As String = zlib.Compress("Hello, world!")
- Dim dcmp As String = zlib.Uncompress(comp)
+ function(source, destination, options[...]) As Boolean
+```
+or this signature:
+```vbnet
+ function(source, options[...]) As MemoryBlock
 ```
 
+where `source` is a `MemoryBlock`, `FolderItem`, or an object which implements the `Readable` interface; and `destination` (when provided) is a `FolderItem` or an object which implements the `Writeable` interface. Methods which do not have a `Destination` parameter return output as a `MemoryBlock` instead.
+
+Additional optional arguments may be passed, to control the compression level, strategy, dictionary, and encoding. For example, `GZip` and `GUnZip` are just wrappers around `Deflate` and `Inflate` with options that specify the gzip format.
+
+###ZStream class
+The other way to use zlib is with the [`ZStream`](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) class. The `ZStream` is a `BinaryStream` work-alike, and implements both the `Readable` and `Writeable` interfaces. Anything [written](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write) to a `ZStream` is compressed and emitted to the output stream (another `Writeable`); [reading](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read) from a `ZStream` decompresses data from the input stream (another `Readable`).
+
+Instances of `ZStream` can be created from MemoryBlocks, FolderItems, and objects that implement the `Readable` and/or `Writeable` interfaces. For example, creating an in-memory compression stream from a zero-length MemoryBlock and writing a string to it:
+
+```vbnet
+  Dim output As New MemoryBlock(0)
+  Dim z As New zlib.ZStream(output) ' zero-length creates a compressor
+  z.Write("Hello, world!")
+  z.Close
+```
+The string will be processed through the compressor and written to the `output` MemoryBlock. To create a decompressor pass a MemoryBlock whose size is > 0 (continuing from above):
+
+```vbnet
+  z = New zlib.ZStream(output) ' output contains the compressed string
+  MsgBox(z.ReadAll) ' read the decompressed string
+```
+
+##More examples
 This example compresses and decompresses a MemoryBlock using deflate compression:
 ```vbnet
   Dim data As MemoryBlock = "Potentially very large MemoryBlock goes here!"
@@ -45,5 +81,3 @@ This example opens an existing gzip file and decompresses it into a `MemoryBlock
     MsgBox("Decompression failed!")
   End If
 ```
-
-Refer to the ZStream class for more fine-grained control of the compression/decompression operation.
