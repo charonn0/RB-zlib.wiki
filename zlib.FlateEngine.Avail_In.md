@@ -6,4 +6,4 @@
 ```
 
 ##Notes
-Returns the number of unprocessed bytes waiting for further input.
+Returns the number of unprocessed input bytes waiting for further output space.
