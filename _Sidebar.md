@@ -1,11 +1,11 @@
 ###Overview
 * [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib)
   * Classes
-    * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream)
-    * [TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive)
     * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream)
     * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
     * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
+    * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream)
+    * [TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive)
   * Methods
     * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
     * [Compress](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress)
