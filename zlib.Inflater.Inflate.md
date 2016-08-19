@@ -14,7 +14,7 @@ Processes compressed bytes in `Data` into the decompressor, and returns any unco
 ###`Inflate(ReadFrom As Readable, WriteTo As Writeable) As Boolean`
 Processes compressed bytes from `ReadFrom` into the decompressor, and writes any uncompressed bytes that were emitted to `WriteTo`. Compressed bytes will be read until `ReadFrom.EOF=True`.
 
-In both versions the uncompressed portion of the input is retained by the decompressor.
+In both versions the unprocessed portion of the input is retained by the decompressor.
 
 `Inflate` does not necessarily emit uncompressed bytes immediately. The "sliding window" used by the compressor determines how far ahead the decompressor has to read in order to inflate one or more bytes at the current stream position. 
 
