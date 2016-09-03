@@ -5,6 +5,7 @@
     * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
     * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
     * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream)
+    * [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive)
     * [TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive)
   * Methods
     * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
@@ -17,6 +18,7 @@
     * [IsAvailable](https://github.com/charonn0/RB-zlib/wiki/zlib.IsAvailable)
     * [IsGZipped](https://github.com/charonn0/RB-zlib/wiki/zlib.IsGZipped)
     * [ReadTar](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadTar)
+    * [ReadZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadZip)
     * [Uncompress](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress)
     * [Version](https://github.com/charonn0/RB-zlib/wiki/zlib.Version)
     * [WriteTar](https://github.com/charonn0/RB-zlib/wiki/zlib.WriteTar)
