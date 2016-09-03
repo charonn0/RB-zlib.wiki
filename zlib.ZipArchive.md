@@ -23,5 +23,45 @@ This class represents a Zip archive (.zip) file. You can use this class to enume
 ##Shared Methods
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Open)
 
+##Examples
+###Extract an entire archive
+This example loops over a zip archive, extracting each file into the target directory. (Note: this example does not handle archives that contain directories; the [zlib.ReadZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadZip) utility method will correctly extract such archives.)
+
+```vbnet
+  Dim zipfile As FolderItem = GetOpenFolderItem(FileTypes1.ApplicationZip)
+  Dim extractto As FolderItem = SelectFolder()
+  Dim zip As zlib.ZipArchive = zlib.ZipArchive.Open(zipfile)
+  Dim extracted() As FolderItem
+  ' the first zipped file is now queued for extraction
+  Dim ok As Boolean
+  Do
+    Dim f As FolderItem = ExtractTo.Child(zip.CurrentName)
+    Dim outstream As BinaryStream = BinaryStream.Create(f, True)
+    ok = zip.MoveNext(outstream) ' extract and advance
+    outstream.Close
+    extracted.Append(f)
+  Loop Until Not ok
+  If zip.LastError <> zlib.ERR_END_ARCHIVE Then MsgBox("Extract error!")
+  zip.Close
+```
+
+
+###Extract a single file
+This example loops over a zip archive until the desired file is queued up, then extracts it.
+```vbnet
+  Dim zipfile As FolderItem = GetOpenFolderItem(FileTypes1.ApplicationZip)
+  Dim extractto As FolderItem = SelectFolder()
+  Dim zip As zlib.ZipArchive = zlib.ZipArchive.Open(zipfile)
+  Do Until zip.CurrentName = "Filename.ext"
+    If Not zip.MoveNext(Nil) Then ' skip forward
+      If zip.LastError <> zlib.ERR_END_ARCHIVE Then MsgBox("Seek error!")
+      Exit Do
+    End If
+  Loop
+  ' the file is now queued for extraction
+  If Not zip.MoveNext(extractto, True) And zip.LastError <> zlib.ERR_END_ARCHIVE Then MsgBox("Extract error!")
+  zip.Close
+```
+
 ##See also
 * [zlib.ReadZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadZip)
