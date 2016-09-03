@@ -1,11 +1,18 @@
 ##Introduction
-**RB-zlib** is a [zlib](http://www.zlib.net/) [binding](http://en.wikipedia.org/wiki/Language_binding) for Realbasic and Xojo projects. It is designed and tested on Windows 7. RB-zlib can compress and decompress file and memory streams using any combination of options and compression format. In addition, support for [zip](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive) and [TAR](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive) archives is available.
+**RB-zlib** is a [zlib](http://www.zlib.net/) [binding](http://en.wikipedia.org/wiki/Language_binding) for Realbasic and Xojo projects. It is designed and tested using Realstudio 2011r4.3 on Windows 7. 
 
-###Compression formats
-zlib offers three compression formats: DEFLATE, which is a deflate-compressed stream with headers; RAW which is a deflate-compressed stream without headers; and GZIP, which is a deflate-compressed stream with gzip-stye headers.
+##Hilights
+* Read and write compressed file or memory streams using a simple [BinaryStream work-alike](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).
+* Read and write [tape archive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive) (.tar) files 
+* Read and write [gzip](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream) (.gz) files with seek/rewind
+* Read [zip archives](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive) (.zip)
+* Supports gzip, deflate, and raw deflate compressed streams
+
+##Getting started
+This project provides several different ways to use zlib. 
 
 ###Utility methods
-This project provides several different ways to use zlib. The easiest are the utility methods in the zlib module: 
+The easiest way to use this project are the utility methods in the zlib module: 
 
 * [**`Inflate`**](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflate)
 * [**`Deflate`**](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate)
