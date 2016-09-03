@@ -63,5 +63,14 @@ This example loops over a zip archive until the desired file is queued up, then 
   zip.Close
 ```
 
+If you already know the index of the file you want, you can use the [Reset](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Reset) method to seek directly to it:
+```vbnet
+  Dim zipfile As FolderItem = GetOpenFolderItem(FileTypes1.ApplicationZip)
+  Dim extractto As FolderItem = SelectFolder()
+  Dim zip As zlib.ZipArchive = zlib.ZipArchive.Open(zipfile)
+  If Not zip.Reset(5) Then MsgBox("Seek error!") ' skip to the 6th item
+  If Not zip.MoveNext(extractto, True) And zip.LastError <> zlib.ERR_END_ARCHIVE Then MsgBox("Extract error!")
+  zip.Close
+```
 ##See also
 * [zlib.ReadZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadZip)
