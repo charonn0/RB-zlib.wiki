@@ -16,5 +16,5 @@
 Creates a new instance of ZipArchive using the stream specified as `ZipStream` as the archive. If a `CompressionLevel` is specified then the stream is opened for writing as well as reading.
 
 ##See also
-* [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive).[Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Open)
 * [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive).[Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Create)
+* [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive).[Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Open)
