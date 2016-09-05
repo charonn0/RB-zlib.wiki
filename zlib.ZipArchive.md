@@ -20,6 +20,7 @@ This class represents a Zip archive (.zip) file. You can use this class to enume
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.LastError)
 * [MoveNext](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.MoveNext)
 * [Reset](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Reset)
+* [Test](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Test)
 
 ##Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Create)
