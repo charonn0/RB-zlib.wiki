@@ -2,16 +2,19 @@
 
 ##Method Signatures
 ```vbnet 
- Sub Constructor(ZipStream As BinaryStream)
+ Sub Constructor(ArchiveStream As BinaryStream)
+ Sub Constructor(ArchiveStream As BinaryStream, CompressionLevel As Integer)
 ```
 
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|ZipStream|BinaryStream|A stream containing zip data.|
+|ArchiveStream|BinaryStream|A stream containing zip data.|
+|CompressionLevel|Integer|Optional. If specified, the default compression level for new entries.|
 
 ##Notes
-Creates a new instance of ZipArchive using the stream specified as `ZipStream` as the archive.
+Creates a new instance of ZipArchive using the stream specified as `ZipStream` as the archive. If a `CompressionLevel` is specified then the stream is opened for writing as well as reading.
 
 ##See also
 * [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive).[Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Open)
+* [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive).[Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Create)
