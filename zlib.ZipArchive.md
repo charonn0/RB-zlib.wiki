@@ -22,6 +22,12 @@ This class represents a Zip archive (.zip) file. You can use this class to enume
 * [Reset](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Reset)
 * [Test](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Test)
 
+##Properties
+* [CompressionLevel As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.CompressionLevel)
+* [IsEncrypted As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.IsEncrypted)
+* [ValidateChecksums As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.IsEncrypted)
+
+
 ##Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Create)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Open)
