@@ -7,12 +7,12 @@
 ```
 
 ##Parameters
-###`Constructor(Integer)
+###`Constructor(Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |WindowBits|Integer|Optional. The type of compression.|
 
-###`Constructor(zlib.Inflater)
+###`Constructor(zlib.Inflater)`
 |Name|Type|Comment|
 |----|----|-------|
 |CopyStream|zlib.Inflater|An instance of Inflater to duplicate|
