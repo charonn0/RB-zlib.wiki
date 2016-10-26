@@ -2,8 +2,20 @@
 
 ##Method Signature
 ```vbnet 
- Sub Constructor()
+ Sub Constructor(WindowBits As Integer = zlib.DEFLATE_ENCODING)
+ Sub Constructor(CopyStream As zlib.Inflater)
 ```
 
+##Parameters
+###`Constructor(Integer)
+|Name|Type|Comment|
+|----|----|-------|
+|WindowBits|Integer|Optional. The type of compression.|
+
+###`Constructor(zlib.Inflater)
+|Name|Type|Comment|
+|----|----|-------|
+|CopyStream|zlib.Inflater|An instance of Inflater to duplicate|
+
 ##Notes
-Constructs a new Inflater.
+Constructs a new Inflater, or duplicates an existing Inflater.
