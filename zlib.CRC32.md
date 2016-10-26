@@ -32,3 +32,4 @@ You only need to pass `NewDataSize` if `NewData.Size=SizeUnknown` (e.g. converte
 
 ##See also
 * [zlib.Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
+* [zlib.CRC32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32Combine)
