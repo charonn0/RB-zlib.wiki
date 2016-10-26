@@ -28,6 +28,28 @@ Returns `True` if there were no errors writing to a `Writeable` or FolderItem; o
 Decompresses data from the `Source` argument into the `Destination` argument; methods without a `Destination` argument return the decompressed data instead.
 
 Calling this method with the default parameters produces the same output as [`zlib.Uncompress`](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress). The difference is that the size of the input to this method is not limited by available memory whereas `zlib.Uncompress` has less memory overhead.
+
+#Examples
+Decompress a string into a string:
+```vbnet
+  Dim data As String = zlib.Compress("hello, world!") ' some compressed data
+  Dim inflated As String = zlib.Inflate(data)
+```
+
+Decompress a string into a file:
+```vbnet
+  Dim data As String = zlib.Compress("hello, world!") ' some compressed data
+  Dim inflated As FolderItem = SpecialFolder.Desktop.Child("example.bin")
+  If Not zlib.Inflate(data, inflated) Then
+    MsgBox("Inflate error!")
+  End If
+```
+
+Decompress a file into a string:
+```vbnet
+  Dim data As FolderItem = SpecialFolder.Desktop.Child("example.bin") ' a compressed file
+  Dim inflated As String = zlib.Inflate(data)
+```
   
 ##See also
 * [zlib.Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate)
