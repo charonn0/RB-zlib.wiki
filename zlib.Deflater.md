@@ -11,12 +11,17 @@ This class performs compression of a stream.
 ##Methods
 * [Avail_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_In)
 * [Avail_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_Out)
+* [CompressBound](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.CompressBound)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Constructor)
 * [Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Deflate)
 * [IsOpen](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.LastError)
+* [Prime](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Prime)
+* [Reset](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Reset)
+* [SetHeader](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.SetHeader)
 * [Total_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_In)
 * [Total_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_Out)
+* [Tune](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Tune)
 
 ##Example
 This example gzips a string:
