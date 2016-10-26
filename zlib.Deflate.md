@@ -30,5 +30,27 @@ Compresses data from the `Source` argument into the `Destination` argument; meth
 
 Calling this method with the default parameters produces the same output as [`zlib.Compress`](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress). The difference is that the size of the input to this method is not limited by available memory whereas `zlib.Compress` has less memory overhead.
 
+#Examples
+Compress a string into a string:
+```vbnet
+  Dim data As String = "hello, world!"
+  Dim deflated As String = zlib.Deflate(data)
+```
+
+Compress a string into a file:
+```vbnet
+  Dim data As String = "hello, world!"
+  Dim deflated As FolderItem = SpecialFolder.Desktop.Child("example.bin")
+  If Not zlib.Deflate(data, deflated) Then
+    MsgBox("Deflate error!")
+  End If
+```
+
+Compress a file into a string:
+```vbnet
+  Dim data As FolderItem = SpecialFolder.Desktop.Child("example.bin")
+  Dim deflated As String = zlib.Deflate(data)
+```
+
 ##See also
 * [zlib.Inflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflate)
