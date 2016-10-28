@@ -13,7 +13,10 @@
 |Overwrite|Boolean|If `True`, existing local files will be overwritten.|
 
 ##Return value
-Returns an array of FolderItems corresponding to the extracted files.
+An array of zero or more FolderItems corresponding to the extracted files & directories. 
+
+##Remarks
+This method extracts the specified zip archive into the output directory. The directory structure of the archive is preserved and missing subdirectories of the target directory will be created automatically. If `Overwrite` is `False` and an existing _file_ is encountered then an IOException will be raised.
 
 ##See also
 * [zlib.ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive)
