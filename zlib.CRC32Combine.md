@@ -10,7 +10,7 @@
 |----|----|-------|
 |CRC1|UInt32|The running CRC to combine with `CRC2`.|
 |CRC2|UInt32|The CRC to be combined with `CRC1`.|
-|Length|UInt32|The length of the original data used to compute `CRC2`, in bytes.|
+|Length2|UInt32|The length of the original data used to compute `CRC2`, in bytes.|
 
 ##Return value
 The combined checksum value. You may pass this value as `CRC1` on a subsequent call to continue processing.
