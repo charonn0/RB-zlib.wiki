@@ -21,4 +21,4 @@
 |CopyStream|zlib.Deflater|An instance of Deflater to duplicate|
 
 ##Notes
-Constructs a new Deflater, or duplicates an existing Deflater.
+Constructs a new Deflater, or [duplicates](http://www.gzip.org/zlib/manual.html#deflateCopy) an existing Deflater.
