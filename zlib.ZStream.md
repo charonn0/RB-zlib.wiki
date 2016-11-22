@@ -3,7 +3,7 @@
 ##Class Declaration
 ```vbnet
  Public Class ZStream
- Implements Readable, Writeable
+ Implements zlib.CompressedStream
 ```
 
 ##Notes
@@ -38,3 +38,6 @@ This represents a deflate stream. Each instance may be used either for reading(d
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
 * [CreatePipe](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.CreatePipe)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
+
+##See also
+* [CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream)
