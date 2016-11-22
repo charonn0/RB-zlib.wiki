@@ -14,5 +14,6 @@
 Returns `True` if the file is likely deflated.
 
 ##See also
+* [zlib.IsGZipped](https://github.com/charonn0/RB-zlib/wiki/zlib.IsGZipped)
 * [zlib.Inflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflate)
 * [zlib.Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate)
