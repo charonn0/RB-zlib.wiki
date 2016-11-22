@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |encoding|TextEncoding|Optional. The encoding of the decompressed data|
-|EOL|String|Optional. The EOL character sequence to use.|
+|EOL|String|Optional. The EOL character sequence to use in lieu of the target platform sequence|
 
 ##Return value
 The next line of decompressed text, excluding the EOL sequence.
