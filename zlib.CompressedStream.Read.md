@@ -1,0 +1,18 @@
+#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).Read
+
+##Method Signature
+```vbnet 
+ Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
+```
+
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Count|Integer|The number of compressed bytes to read|
+|encoding|TextEncoding|Optional. The encoding of the decompressed data|
+
+##Return value
+The decompressed data. 
+
+##Notes
+Reads `Count` bytes from the compressed stream. The data are decompressed and then returned.
