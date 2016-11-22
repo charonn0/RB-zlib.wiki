@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet 
-Sub Flush()
+Sub Flush() Implements Writeable.Flush
 ```
 
 ##Notes
