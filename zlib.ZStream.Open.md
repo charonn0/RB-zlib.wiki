@@ -2,7 +2,7 @@
 
 ##Method Signatures
 ```vbnet 
- Shared Function Create(InputStream As Readable, WindowBits As Integer = zlib.Z_DETECT) As zlib.ZStream
+ Shared Function Open(InputStream As Readable, WindowBits As Integer = zlib.Z_DETECT) As zlib.ZStream
  Shared Function Open(Source As FolderItem, WindowBits As Integer = zlib.Z_DETECT) As zlib.ZStream
 ```
 
@@ -17,7 +17,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Source|FolderItem|A compressed file to open|
-|WindowButs|Integer|Optional. The type of compression.|
+|WindowBits|Integer|Optional. The type of compression.|
 
 ##Notes
 Opens an existing compressed file or readable stream for decompression.
