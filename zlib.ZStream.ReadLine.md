@@ -12,7 +12,7 @@
 |EOL|String|Optional. The EOL character sequence to use.|
 
 ##Return value
-The next line of decompressed text, including the EOL sequence.
+The next line of decompressed text, excluding the EOL sequence.
 
 ##Notes
 Reads one line of decompressed text from the compressed stream. [ZStream.BufferedReading](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading) MUST be `True` otherwise an `IOException` will be raised.
