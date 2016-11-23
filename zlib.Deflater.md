@@ -11,7 +11,7 @@ This class performs compression of a stream.
 ##Methods
 * [Avail_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_In)
 * [Avail_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_Out)
-* [CompressBound](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.CompressBound)
+* [CompressBound](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.CompressBound)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Constructor)
 * [Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Deflate)
 * [IsOpen](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
