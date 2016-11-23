@@ -15,7 +15,7 @@ Processes uncompressed bytes in `Data` into the compressor, and returns any comp
 ###`Deflate(Readable, Writeable, Integer) As Boolean`
 Processes uncompressed bytes from `ReadFrom` into the compressor, and writes any compressed bytes that were emitted to `WriteTo`. Uncompressed bytes will be read until `ReadFrom.EOF=True`.
 
-In both versions the unprocessed portion of the input is retained by the compressor.
+In both versions the unprocessed portion of the input is retained by the compressor until a subsequent call to this method.
 
 `Deflate` does not necessarily consume uncompressed data immediately. The "sliding window" determines the size of the compression buffer, and the size of the compression buffer determines how many uncompressed bytes have to be consumed in order to emit one or more compressed bytes.
 
