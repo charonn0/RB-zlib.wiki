@@ -7,7 +7,7 @@
 ```
 
 ##Notes
-This represents a deflate stream. Each instance may be used either for reading(decompression) or writing(compression) but not both. Depending on the initialization options this class can read/write streams compressed using DEFLATE(with or without header/footer) or GZIP.
+This represents a deflate stream. Each instance may be used either for reading(decompression), writing(compression), [or both](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.CreatePipe). Depending on the initialization options this class can read/write streams compressed using DEFLATE(with or without header/footer) or GZIP.
 
 ##Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Close)
