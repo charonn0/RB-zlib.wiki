@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|InputStream|`Readable`|Compressed output will be read from this object|
+|InputStream|`Readable`|Compressed input will be read from this object|
 |OutputStream|`Writeable`|Compressed output will be written to this object|
 |CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
 |CompressionStrategy|Integer|Optional. The compression strategy for the stream.|
@@ -16,7 +16,7 @@
 |MemoryLevel|Integer|Optional. The memory level.|
 
 ##Notes
-Creates a compressed pipe from two endpoints.
+Creates a compressed pipe from two endpoints, or a readable and writeable stream if both endpoints may represent the same stream.
 
 ##See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
