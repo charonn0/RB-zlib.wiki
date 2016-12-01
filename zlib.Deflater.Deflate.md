@@ -3,7 +3,7 @@
 ##Method Signatures
 ```vbnet 
  Function Deflate(Data As MemoryBlock, Flushing As Integer = zlib.Z_NO_FLUSH) As MemoryBlock
- Function Deflate(ReadFrom As Readable, WriteTo As Writeable, Flushing As Integer = zlib.Z_NO_FLUSH) As Boolean
+ Function Deflate(ReadFrom As Readable, WriteTo As Writeable, Flushing As Integer = zlib.Z_NO_FLUSH, ReadCount As Integer = -1) As Boolean
 ```
 
 ##Notes
@@ -12,8 +12,8 @@ There are two versions of this method:
 ###`Deflate(MemoryBlock, Integer) As MemoryBlock`
 Processes uncompressed bytes in `Data` into the compressor, and returns any compressed bytes that were emitted. If there was no output then a zero-length `MemoryBlock` is returned.
 
-###`Deflate(Readable, Writeable, Integer) As Boolean`
-Processes uncompressed bytes from `ReadFrom` into the compressor, and writes any compressed bytes that were emitted to `WriteTo`. Uncompressed bytes will be read until `ReadFrom.EOF=True`.
+###`Deflate(Readable, Writeable, Integer, Integer) As Boolean`
+Processes uncompressed bytes from `ReadFrom` into the compressor, and writes any compressed bytes that were emitted to `WriteTo`.   If `ReadCount` is specified then exactly `ReadCount` uncompressed bytes are read; otherwise uncompressed bytes will continue to be read until `ReadFrom.EOF=True`.
 
 In both versions the unprocessed portion of the input is retained by the compressor until a subsequent call to this method.
 
