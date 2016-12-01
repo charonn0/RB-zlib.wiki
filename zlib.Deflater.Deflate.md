@@ -19,4 +19,12 @@ In both versions the unprocessed portion of the input is retained by the compres
 
 `Deflate` does not necessarily consume uncompressed data immediately. The "sliding window" determines the size of the compression buffer, and the size of the compression buffer determines how many uncompressed bytes have to be consumed in order to emit one or more compressed bytes.
 
-If the compressor needed more uncompressed bytes than were provided then zero bytes will be emitted and `Avail_Out` will be `>0`. Call `Deflate` again with more uncompressed bytes until `Avail_Out=0`. If there are no more uncompressed bytes then call `Deflate` with zero uncompressed bytes and `Z_FINISH`.
+If the compressor needed more uncompressed bytes than were provided then zero bytes will be emitted and `Avail_Out` will be `>0`. Call `Deflate` again with more uncompressed bytes until `Avail_Out=0`. If there are no more uncompressed bytes then call `Deflate` with zero uncompressed bytes and `Z_FINISH` as the `Flushing` parameter.
+
+The `Flushing` parameter may be one of the following values:
+ * `Z_NO_FLUSH`: The default, this allows deflate to decide how much data to accumulate before producing output.
+ * `Z_SYNC_FLUSH`: All pending output is flushed to the output buffer and the output is aligned on a byte boundary.
+ * `Z_PARTIAL_FLUSH`: All pending output is flushed to the output buffer, but the output is not aligned to a byte boundary.
+ * `Z_BLOCK`: A deflate block is completed and emitted, but the output is not aligned on a byte boundary.
+ * `Z_FULL_FLUSH`: Like `Z_SYNC_FLUSH`, and the compression state is reset so that decompression can restart from this point.
+ * `Z_FINISH`: All remaining output is aligned on a byte boundary and written to the output buffer.
