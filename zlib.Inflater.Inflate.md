@@ -3,7 +3,7 @@
 ##Method Signatures
 ```vbnet 
  Function Inflate(Data As MemoryBlock) As MemoryBlock
- Function Inflate(ReadFrom As Readable, WriteTo As Writeable, ReadCount As Integer = - 1) As Boolean
+ Function Inflate(ReadFrom As Readable, WriteTo As Writeable, ReadCount As Integer = -1) As Boolean
 ```
 ##Notes
 There are two versions of this method:
@@ -11,7 +11,7 @@ There are two versions of this method:
 ###`Inflate(MemoryBlock) As MemoryBlock`
 Processes compressed bytes in `Data` into the decompressor, and returns any uncompressed bytes that were emitted. If there was no output then a zero-length `MemoryBlock` is returned.
 
-###`Inflate(ReadFrom As Readable, WriteTo As Writeable) As Boolean`
+###`Inflate(Readable, Writeable, Integer) As Boolean`
 Processes compressed bytes from `ReadFrom` into the decompressor, and writes any uncompressed bytes that were emitted to `WriteTo`. If `ReadCount` is specified then exactly `ReadCount` compressed bytes are read; otherwise compressed bytes will continue to be read until `ReadFrom.EOF=True`.
 
 In both versions the unprocessed portion of the input is retained by the decompressor.
