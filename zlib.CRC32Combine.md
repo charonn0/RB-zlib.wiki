@@ -26,7 +26,7 @@ For example:
   Dim crc1 As UInt32 = zlib.CRC32(seq1)
   Dim crc2 As UInt32 = zlib.CRC32(seq2)
   Dim combinedcrc As UInt32 = zlib.CRC32Combine(crc1, crc2, seq2.LenB)
-  If combinedcrc = zlib.CRC32("Hello, World!") Then
+  If combinedcrc = zlib.CRC32(seq1 + seq2) Then
     MsgBox("Checksums match")
   End If
 ```
