@@ -7,7 +7,7 @@
 ```
 
 ##Notes
-This represents a gzip stream. Each instance may be used either for reading(decompression) or writing(compression) but not both. 
+This represents a gzip stream. Each instance may be used either for reading(decompression) or writing(compression) but not both. This class permits [seeking](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Position) within gzip files, a feature not available from the otherwise superior [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) class.
 
 ##Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Close)
@@ -21,6 +21,11 @@ This represents a gzip stream. Each instance may be used either for reading(deco
 * [Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Strategy)
 * [Write](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Write)
 * [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.WriteError)
+
+##Properties
+* [Level](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Level)
+* [Position](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Position)
+* [Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Strategy)
 
 ##Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Create)
