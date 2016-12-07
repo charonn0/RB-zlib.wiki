@@ -6,7 +6,7 @@
  Protected Function GUnZip(Source As MemoryBlock) As MemoryBlock
  Protected Function GUnZip(Source As Readable) As MemoryBlock
  Protected Function GUnZip(Source As FolderItem, Destination As FolderItem, Overwrite As Boolean = False) As Boolean
- Protected Function GUnZip(Source As MemoryBlock, Destination As FolderItem, Overwrite As Boolean = False, Dictionary As MemoryBlock = Nil) As Boolean
+ Protected Function GUnZip(Source As MemoryBlock, Destination As FolderItem, Overwrite As Boolean = False) As Boolean
  Protected Function GUnzip(Source As Readable, Destination As FolderItem, Overwrite As Boolean = False) As Boolean
  Protected Function GUnZip(Source As Readable, Destination As Writeable) As Boolean
 ```
