@@ -16,7 +16,7 @@
 |MemoryLevel|Integer|Optional. The memory level.|
 
 ##Notes
-Creates a compressed pipe from two endpoints, or a readable and writeable stream if both endpoints may represent the same stream.
+Creates a compressed pipe from two endpoints, or a readable and writeable stream if both endpoints represent the same stream.
 
 ##See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
