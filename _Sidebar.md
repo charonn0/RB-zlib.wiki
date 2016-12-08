@@ -17,6 +17,7 @@
     * [GZip](https://github.com/charonn0/RB-zlib/wiki/zlib.GZip)
     * [Inflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflate)
     * [IsAvailable](https://github.com/charonn0/RB-zlib/wiki/zlib.IsAvailable)
+    * [IsDeflated](https://github.com/charonn0/RB-zlib/wiki/zlib.IsDeflated)
     * [IsGZipped](https://github.com/charonn0/RB-zlib/wiki/zlib.IsGZipped)
     * [ReadTar](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadTar)
     * [ReadZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadZip)
