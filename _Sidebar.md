@@ -11,6 +11,7 @@
     * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
     * [Compress](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress)
     * [CRC32](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32)
+    * [CRC32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32Combine)
     * [Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate)
     * [GUnZip](https://github.com/charonn0/RB-zlib/wiki/zlib.GUnZip)
     * [GZip](https://github.com/charonn0/RB-zlib/wiki/zlib.GZip)
