@@ -18,7 +18,7 @@ The decompressed data.
 ##Notes
 Decompresses the passed MemoryBlock. 
 
-If the decompressed size is known it may be passed as `ExpandedSize`. If `ExapandedSize` is not set then the decompression operation will be repeated with progressively larger output buffers until it succeeds.
+If the decompressed size is known it may be passed as `ExpandedSize`. If `ExpandedSize` is not set then the decompression operation will be repeated with progressively larger output buffers until it succeeds.
 
 If `Data.Size` is `-1` (e.g. converted from a Ptr) then you must specify the size as `DataSize` or the operation will fail.
 
