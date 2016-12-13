@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-This class performs compression of a stream.
+This class performs compression of a stream. Use this class if you want low-level control over zlib; in most cases you should use the [ZStream class])https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).
 
 ##Methods
 * [Avail_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_In)
