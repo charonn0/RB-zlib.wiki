@@ -14,7 +14,7 @@
 The entirety of the decompressed stream. If the entire decompressed stream will not fit in memory then an `OutOfMemoryException` will be raised.
 
 ##Notes
-Reads and decompresses the stream until [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF).
+Reads and decompresses the stream from the current position until [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF).
 
 ##See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
