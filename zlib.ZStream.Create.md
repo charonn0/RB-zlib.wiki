@@ -11,6 +11,7 @@
 |----|----|-------|
 |OutputStream|`Writeable`, `FolderItem`|Compressed output will be written to this object|
 |CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
+|Overwrite|Boolean|Optional. If `True`, the `OutputStream` FolderItem is overwritten if it exists.|
 |CompressionStrategy|Integer|Optional. The compression strategy for the stream.|
 |WindowBits|Integer|Optional. The type of compression.|
 |MemoryLevel|Integer|Optional. The memory level.|
