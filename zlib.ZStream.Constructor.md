@@ -15,4 +15,4 @@
 |MemoryLevel|Integer|Optional. The memory level.|
 
 ##Notes
-Constructs a ZStream from the `Source` MemoryBlock or BinaryStream. It the `Source` MemoryBlock has a `Size` of zero, or as a BinaryStream its `Length` is equal to its position, then compressed data will be written to the `Source`; otherwise, the `Source` will be used as input to be decompressed.
+Constructs a ZStream from the `Source` MemoryBlock or BinaryStream. If the `Source` MemoryBlock has a `Size` of zero, or as a BinaryStream its `Length` is equal to its position, then compressed data will be written to the `Source`; otherwise, the `Source` will be used as input to be decompressed.
