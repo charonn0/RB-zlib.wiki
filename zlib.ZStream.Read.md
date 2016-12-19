@@ -8,14 +8,14 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Count|Integer|The number of compressed bytes to read|
+|Count|Integer|The number of bytes to read|
 |encoding|TextEncoding|Optional. The encoding of the decompressed data|
 
 ##Return value
-The decompressed data. If [`BufferedReading`](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading) is `False` the the returned data may be significantly larger (or smaller, including zero) than `count`.
+The decompressed data. 
 
 ##Notes
-Reads `Count` bytes from the compressed stream. The data are decompressed and then returned.
+This method reads from the compressed stream. If [`BufferedReading`](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading) is `True` (the default) then this method will read as many compressed bytes as are necessary to produce `count` decompressed bytes. Otherwise, exactly `count` compressed bytes are read and decompressed.
 
 ##See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadLine)
