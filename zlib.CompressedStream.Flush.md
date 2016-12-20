@@ -6,4 +6,4 @@ Sub Flush() Implements Writeable.Flush
 ```
 
 ##Notes
-Flushes the compression stream; all pending compression output is flushed to the output buffer and the output is aligned to a byte boundary. 
+This method is aggregated from `Writeable.Flush`. Flushes the compression stream; all pending compression output is flushed to the output buffer and the output is aligned to a byte boundary. 
