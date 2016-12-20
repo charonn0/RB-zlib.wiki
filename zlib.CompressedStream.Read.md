@@ -15,4 +15,4 @@
 The decompressed data. 
 
 ##Notes
-Reads `Count` bytes from the compressed stream. The data are decompressed and then returned.
+This method is aggregated from `Readable.Read`. Reads `Count` bytes from the compressed stream. The data are decompressed and then returned.
