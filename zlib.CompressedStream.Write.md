@@ -11,4 +11,4 @@
 |Text|String|The data to be compressed|
 
 ##Notes
-Writes `Text` to the compressed stream. 
+This method is aggregated from `Writeable.Write`. Writes `Text` to the compressed stream. 
