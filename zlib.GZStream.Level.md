@@ -1,10 +1,8 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).Level
 
-##Method Signatures
+##Property declaration
 ```vbnet 
- Sub Level(Assigns NewLevel As Integer)
- Function Level() As Integer
- 
+ Dim Level As Integer 
 ```
 
 ##Notes
