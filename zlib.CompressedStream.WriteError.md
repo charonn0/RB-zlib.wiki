@@ -7,3 +7,6 @@
 
 ##Return value
 Returns `True` if zlib reports an error.
+
+##Notes
+This method is aggregated from `Writeable.WriteError`.
