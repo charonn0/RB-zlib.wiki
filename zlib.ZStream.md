@@ -39,5 +39,15 @@ This represents a deflate stream. Each instance may be used either for reading(d
 * [CreatePipe](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.CreatePipe)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
 
+##Example
+This example creates an in-memory compression stream by calling [Constructor(MemoryBlock)](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Constructor), and writes some data that will be compressed using GZip at maximum compression:
+
+```vbnet
+  Dim output As New MemoryBlock(0)
+  Dim compressor As New zlib.ZStream(output, zlib.Z_BEST_COMPRESSION, zlib.Z_DEFAULT_STRATEGY, zlib.GZIP_ENCODING)
+  compressor.Write("Hello, world!")
+  compressor.Close
+```
+
 ##See also
 * [CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream)
