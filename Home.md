@@ -115,6 +115,28 @@ This example performs an HTTP request that asks for compression, and decompresse
   End If
 ```
 
+This example performs a hand-rolled HTTP request using a TCPSocket, and demonstrates how the ZStream can be used with a socket:
+
+```vbnet
+  Static CRLF As String = EndOfLine.Windows
+  Dim sock As New TCPSocket
+  sock.Address = "www.example.com"
+  sock.Port = 80
+  sock.Connect()
+  Do Until sock.IsConnected
+    sock.Poll
+  Loop Until sock.LastErrorCode <> 0
+  sock.Write("GET / HTTP/1.0" + CRLF + "Accept-Encoding: gzip" + CRLF + "Connection: close" + CRLF + "Host: www.example.com" + CRLF + CRLF)
+  Do
+    sock.Poll
+  Loop Until Not sock.IsConnected
+  
+  Dim headers As String = sock.Read(InStrB(sock.Lookahead, CRLF + CRLF) + 3)
+  Dim z As zlib.ZStream = zlib.ZStream.Open(sock)
+  Dim webpage As MemoryBlock = z.ReadAll ' read/decompress from the socket
+  z.Close
+```
+
 ##How to incorporate zlib into your Realbasic/Xojo project
 ###Import the `zlib` module
 1. Download the RB-zlib project either in [ZIP archive format](https://github.com/charonn0/RB-zlib/archive/master.zip) or by cloning the repository with your Git client.
