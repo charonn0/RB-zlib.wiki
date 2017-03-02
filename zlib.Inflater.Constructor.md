@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet 
- Sub Constructor(WindowBits As Integer = zlib.DEFLATE_ENCODING)
+ Sub Constructor(Encoding As Integer = zlib.DEFLATE_ENCODING)
  Sub Constructor(CopyStream As zlib.Inflater)
 ```
 
@@ -10,7 +10,7 @@
 ###`Constructor(Integer)`
 |Name|Type|Comment|
 |----|----|-------|
-|WindowBits|Integer|Optional. The type of compression.|
+|Encoding|Integer|Optional. The type of compression.|
 
 ###`Constructor(zlib.Inflater)`
 |Name|Type|Comment|

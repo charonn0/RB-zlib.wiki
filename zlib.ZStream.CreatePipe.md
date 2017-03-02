@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet 
- Shared Function CreatePipe(InputStream As Readable, OutputStream As Writeable, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, CompressionStrategy As Integer = zlib.Z_DEFAULT_STRATEGY, WindowBits As Integer = zlib.DEFLATE_ENCODING, MemoryLevel As Integer = zlib.DEFAULT_MEM_LVL) As zlib.ZStream
+ Shared Function CreatePipe(InputStream As Readable, OutputStream As Writeable, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, CompressionStrategy As Integer = zlib.Z_DEFAULT_STRATEGY, Encoding As Integer = zlib.DEFLATE_ENCODING, MemoryLevel As Integer = zlib.DEFAULT_MEM_LVL) As zlib.ZStream
 ```
 
 ##Parameters
@@ -12,7 +12,7 @@
 |OutputStream|`Writeable`|Compressed output will be written to this object|
 |CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
 |CompressionStrategy|Integer|Optional. The compression strategy for the stream.|
-|WindowBits|Integer|Optional. The type of compression.|
+|Encoding|Integer|Optional. The type of compression.|
 |MemoryLevel|Integer|Optional. The memory level.|
 
 ##Notes
