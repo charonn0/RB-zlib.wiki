@@ -1,21 +1,21 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Adler32
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function Adler32(NewData As MemoryBlock, LastAdler As UInt32 = 0, NewDataSize As Integer = -1) As UInt32
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |NewData|MemoryBlock|The next chunk of data to process|
 |LastAdler|UInt32|Optional. A previous return value.|
 |NewDataSize|Integer|Optional. The size of `NewData` in bytes.|
 
-##Return value
+## Return value
 The checksum value. You may pass this value as `LastAdler` on a subsequent call to continue processing.
 
-##Notes
+## Notes
 This function computes an [Adler32](https://en.wikipedia.org/wiki/Adler-32) checksum. You may continue processing from a previous call by passing the return value as `LastAdler`.
 
 For example:
@@ -30,5 +30,5 @@ For example:
 
 You only need to pass `NewDataSize` if `NewData.Size=SizeUnknown` (e.g. converted from a Ptr or returned from a declare.)
 
-##See also
+## See also
 * [zlib.CRC32](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32)

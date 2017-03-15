@@ -1,14 +1,14 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).TapeArchive
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class TapeArchive
 ```
 
-##Notes
+## Notes
 This class represents a Tape Archive (.tar) file. You can use this class to create, enumerate, and extract tape archives.
 
-##Methods
+## Methods
 * [AppendDirectory](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive.AppendDirectory)
 * [AppendFile](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive.AppendFile)
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive.Close)
@@ -21,9 +21,9 @@ This class represents a Tape Archive (.tar) file. You can use this class to crea
 * [MoveNext](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive.MoveNext)
 * [Reset](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive.Reset)
 
-##Properties
+## Properties
 * [ValidateChecksums As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive.ValidateChecksums)
 
-##Shared Methods
+## Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive.Create)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive.Open)

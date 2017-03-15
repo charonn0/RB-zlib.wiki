@@ -1,18 +1,18 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Write
 
-##Method Signature
+## Method Signature
 ```vbnet 
  Sub Write(Text As String)
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Text|String|The data to be compressed|
 
-##Notes
+## Notes
 Writes `Text` to the compressed stream. 
 
-##See also
+## See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)

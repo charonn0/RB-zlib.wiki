@@ -1,12 +1,12 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Constructor
 
-##Method Signature
+## Method Signature
 ```vbnet 
  Sub Constructor(Encoding As Integer = zlib.DEFLATE_ENCODING)
  Sub Constructor(CopyStream As zlib.Inflater)
 ```
 
-##Parameters
+## Parameters
 ###`Constructor(Integer)`
 |Name|Type|Comment|
 |----|----|-------|
@@ -17,5 +17,5 @@
 |----|----|-------|
 |CopyStream|zlib.Inflater|An instance of Inflater to duplicate|
 
-##Notes
+## Notes
 Constructs a new Inflater, or duplicates an existing Inflater.

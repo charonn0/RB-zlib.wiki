@@ -1,18 +1,18 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).Open
 
-##Method Signature
+## Method Signature
 ```vbnet 
  Shared Function Open(GZipFile As FolderItem) As zlib.GZStream
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |GZipFile|FolderItem|The existing gzip file to open|
 
-##Notes
+## Notes
 Opens an existing gzip file for reading.
 
-##See also
+## See also
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).[Read](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Read)
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).[Create](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Create)

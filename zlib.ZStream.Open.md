@@ -1,21 +1,21 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Open
 
-##Method Signatures
+## Method Signatures
 ```vbnet 
  Shared Function Open(InputStream As Readable,   Encoding As Integer = zlib.Z_DETECT) As zlib.ZStream
  Shared Function Open(InputStream As FolderItem, Encoding As Integer = zlib.Z_DETECT) As zlib.ZStream
 ```
 
-##Parameters
+## Parameters
 ###`Open(Readable, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |InputStream|Readable, FolderItem|The existing deflate stream to open|
 |Encoding|Integer|Optional. The type of compression.|
 
-##Notes
+## Notes
 Opens an existing compressed file or readable stream for decompression.
 
-##See also
+## See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)

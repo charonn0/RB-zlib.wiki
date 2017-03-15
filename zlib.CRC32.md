@@ -1,21 +1,21 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CRC32
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function CRC32(NewData As MemoryBlock, LastCRC As UInt32 = 0, NewDataSize As Integer = -1) As UInt32
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |NewData|MemoryBlock|The next chunk of data to process|
 |LastCRC|UInt32|Optional. If specified, a previous return value.|
 |NewDataSize|Integer|Optional. If specified, the size of `NewData` in bytes.|
 
-##Return value
+## Return value
 The checksum value. You may pass this value as `LastCRC` on a subsequent call to continue processing.
 
-##Notes
+## Notes
 This function computes a [CRC32](https://en.wikipedia.org/wiki/Cyclic_redundancy_check) checksum. You may continue processing from a previous call by passing the return value as `LastCRC`.
 
 For example:
@@ -30,6 +30,6 @@ For example:
 
 You only need to pass `NewDataSize` if `NewData.Size=SizeUnknown` (e.g. converted from a Ptr or returned from a declare.)
 
-##See also
+## See also
 * [zlib.Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
 * [zlib.CRC32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32Combine)

@@ -1,9 +1,9 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[FlateEngine](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine).Avail_In
 
-##Method Signature
+## Method Signature
 ```vbnet 
  Function Avail_In() As UInt32
 ```
 
-##Notes
+## Notes
 Returns the number of available bytes in the output.

@@ -1,11 +1,11 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).Create
 
-##Method Signature
+## Method Signature
 ```vbnet 
  Shared Function Create(OutputFile As FolderItem, Append As Boolean = False, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, CompressionStrategy As Integer = zlib.Z_DEFAULT_STRATEGY) As zlib.GZStream
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |OutputFile|FolderItem|Compressed data will be written to this file|
@@ -13,9 +13,9 @@
 |CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
 |CompressionStrategy|Integer|Optional. The compression strategy for the stream.|
 
-##Notes
+## Notes
 Creates a new gzip file and opens it for writing. 
 
-##See also
+## See also
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).[Write](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Write)
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).[Open](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Open)

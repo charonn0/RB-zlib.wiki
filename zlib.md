@@ -1,15 +1,15 @@
 # zlib
 
-##Module declaration
+## Module declaration
 ```vbnet
  Module zlib
 ```
 
-##Notes
+## Notes
 
 Contains all methods, properties, classes, etc. relating to zlib.
 
-## Classes
+##  Classes
 
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream)
 * [TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive)
@@ -18,7 +18,7 @@ Contains all methods, properties, classes, etc. relating to zlib.
 * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
 * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
 
-## Methods
+##  Methods
 
 * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
 * [Compress](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress)

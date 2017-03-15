@@ -1,12 +1,12 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Version
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function Version() As String
 ```
 
-##Notes
+## Notes
 Returns the version string of zlib.
 
-##See also
+## See also
 * [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[IsAvailable](https://github.com/charonn0/RB-zlib/wiki/zlib.IsAvailable)

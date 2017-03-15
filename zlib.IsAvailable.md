@@ -1,9 +1,9 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).IsAvailable
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function IsAvailable() As Boolean
 ```
 
-##Notes
+## Notes
 Returns `True` if zlib is available at runtime.

@@ -1,11 +1,11 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).CreatePipe
 
-##Method Signature
+## Method Signature
 ```vbnet 
  Shared Function CreatePipe(InputStream As Readable, OutputStream As Writeable, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, CompressionStrategy As Integer = zlib.Z_DEFAULT_STRATEGY, Encoding As Integer = zlib.DEFLATE_ENCODING, MemoryLevel As Integer = zlib.DEFAULT_MEM_LVL) As zlib.ZStream
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |InputStream|`Readable`|Compressed input will be read from this object|
@@ -15,9 +15,9 @@
 |Encoding|Integer|Optional. The type of compression.|
 |MemoryLevel|Integer|Optional. The memory level.|
 
-##Notes
+## Notes
 Creates a compressed pipe from two endpoints, or a readable and writeable stream if both endpoints represent the same stream.
 
-##See also
+## See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)

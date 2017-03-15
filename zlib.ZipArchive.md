@@ -1,14 +1,14 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).ZipArchive
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class ZipArchive
 ```
 
-##Notes
+## Notes
 This class represents a Zip archive (.zip) file. You can use this class to enumerate and extract zip archives.
 
-##Methods
+## Methods
 * [AppendFile](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.AppendFile)
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Close)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Constructor)
@@ -22,18 +22,18 @@ This class represents a Zip archive (.zip) file. You can use this class to enume
 * [Reset](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Reset)
 * [Test](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Test)
 
-##Properties
+## Properties
 * [CompressionLevel As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.CompressionLevel)
 * [IsEncrypted As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.IsEncrypted)
 * [ValidateChecksums As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.ValidateChecksums)
 
 
-##Shared Methods
+## Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Create)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Open)
 
-##Examples
-###Extract an entire archive
+## Examples
+### Extract an entire archive
 This example loops over a zip archive, extracting each file into the target directory. (Note: this example does not handle archives that contain directories; the [zlib.ReadZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadZip) utility method will correctly extract such archives.)
 
 ```vbnet
@@ -55,7 +55,7 @@ This example loops over a zip archive, extracting each file into the target dire
 ```
 
 
-###Extract a single file
+### Extract a single file
 This example loops over a zip archive until the desired file is queued up, then extracts it.
 ```vbnet
   Dim zipfile As FolderItem = GetOpenFolderItem(FileTypes1.ApplicationZip)
@@ -81,5 +81,5 @@ If you already know the index of the file you want, you can use the [Reset](http
   If Not zip.MoveNext(extractto, True) And zip.LastError <> zlib.ERR_END_ARCHIVE Then MsgBox("Extract error!")
   zip.Close
 ```
-##See also
+## See also
 * [zlib.ReadZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadZip)

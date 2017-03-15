@@ -1,15 +1,15 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CompressedStream
 
-##Interface Declaration
+## Interface Declaration
 ```vbnet
  Public Interface CompressedStream
  Aggregates Readable, Writeable
 ```
 
-##Notes
+## Notes
 This represents a compression stream. 
 
-##Methods
+## Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Close)
 * [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.EOF)
 * [Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Flush)
@@ -20,6 +20,6 @@ This represents a compression stream.
 * [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.WriteError)
 * [WriteLine](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.WriteLine)
 
-##Implemented by
+## Implemented by
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream)
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream)

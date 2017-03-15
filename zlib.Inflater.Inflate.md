@@ -1,11 +1,11 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Inflate
 
-##Method Signatures
+## Method Signatures
 ```vbnet 
  Function Inflate(Data As MemoryBlock) As MemoryBlock
  Function Inflate(ReadFrom As Readable, WriteTo As Writeable, ReadCount As Integer = -1) As Boolean
 ```
-##Notes
+## Notes
 There are two versions of this method:
 
 ###`Inflate(MemoryBlock) As MemoryBlock`

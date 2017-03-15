@@ -1,12 +1,12 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Constructor
 
-##Method Signatures
+## Method Signatures
 ```vbnet 
  Sub Constructor(CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, CompressionStrategy As Integer = zlib.Z_DEFAULT_STRATEGY, Encoding As Integer = zlib.DEFLATE_ENCODING, MemoryLevel As Integer = zlib.DEFAULT_MEM_LVL)
  Sub Constructor(CopyStream As zlib.Deflater)
 ```
 
-##Parameters
+## Parameters
 ###`Constructor(Integer, Integer, Integer, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
@@ -20,5 +20,5 @@
 |----|----|-------|
 |CopyStream|zlib.Deflater|An instance of Deflater to duplicate|
 
-##Notes
+## Notes
 Constructs a new Deflater, or [duplicates](http://www.gzip.org/zlib/manual.html#deflateCopy) an existing Deflater.

@@ -1,15 +1,15 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).GZStream
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class GZStream
  Implements zlib.CompressedStream
 ```
 
-##Notes
+## Notes
 This represents a gzip stream. Each instance may be used either for reading(decompression) or writing(compression) but not both. This class permits [seeking](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Position) within gzip files, a feature not available from the otherwise superior [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) class.
 
-##Methods
+## Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Close)
 * [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.EOF)
 * [FinishBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.FinishBlock)
@@ -23,14 +23,14 @@ This represents a gzip stream. Each instance may be used either for reading(deco
 * [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.WriteError)
 * [WriteLine](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.WriteLine)
 
-##Properties
+## Properties
 * [Level](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Level)
 * [Position](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Position)
 * [Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Strategy)
 
-##Shared Methods
+## Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Create)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Open)
 
-##See also
+## See also
 * [CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream)

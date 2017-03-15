@@ -1,11 +1,11 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive).AppendFile
 
-##Method Signature
+## Method Signature
 ```vbnet 
  Function AppendFile(ZipPath As String, FileData As Readable, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, ResetIndex As Integer = - 1) As Boolean
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |ZipPath|String|The path and path of the file entry relative to the archive root.|
@@ -14,5 +14,5 @@
 |ResetIndex|Integer|Optional. If specified, the index to move to after adding the file. The default is `-1` which moves to the end/last added entry.|
 
 
-##Notes
+## Notes
 Compresses the `FileData` and appends it as a new file entry in the archive's central directory. To append a directory entry pass `Nil` as the `FileData` parameter. 

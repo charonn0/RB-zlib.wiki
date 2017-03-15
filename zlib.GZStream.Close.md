@@ -1,12 +1,12 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).Close
 
-##Method Signature
+## Method Signature
 ```vbnet 
  Sub Close()
 ```
 
-##Notes
+## Notes
 Closes the stream.
 
-##See also
+## See also
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).[Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Flush)

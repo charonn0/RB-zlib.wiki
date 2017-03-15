@@ -1,15 +1,15 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).ZStream
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class ZStream
  Implements zlib.CompressedStream
 ```
 
-##Notes
+## Notes
 This represents a deflate stream. Each instance may be used either for reading(decompression), writing(compression), [or both](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.CreatePipe). Depending on the initialization options this class can read/write streams compressed using DEFLATE(with or without header/footer) or GZIP.
 
-##Methods
+## Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Close)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Constructor)
 * [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF)
@@ -25,7 +25,7 @@ This represents a deflate stream. Each instance may be used either for reading(d
 * [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteError)
 * [WriteLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteLine)
 
-##Properties
+## Properties
 * [BufferedReading As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading)
 * [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Dictionary)
 * [Level As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Level)
@@ -34,12 +34,12 @@ This represents a deflate stream. Each instance may be used either for reading(d
 * [TotalIn As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.TotalIn)
 * [TotalOut As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.TotalOut)
 
-##Shared Methods
+## Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
 * [CreatePipe](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.CreatePipe)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
 
-##Example
+## Example
 This example creates an in-memory compression stream by calling [Constructor(MemoryBlock)](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Constructor), and writes some data that will be compressed using GZip at maximum compression:
 
 ```vbnet
@@ -49,5 +49,5 @@ This example creates an in-memory compression stream by calling [Constructor(Mem
   compressor.Close
 ```
 
-##See also
+## See also
 * [CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream)

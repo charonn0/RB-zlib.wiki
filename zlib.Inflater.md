@@ -1,14 +1,14 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Inflater
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class Inflater
 ```
 
-##Notes
+## Notes
 This class performs decompression of a `deflate` stream. If you don't need low-level control over decompression process then the easier to use [ZStream class](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) should be preferred.
 
-##Methods
+## Methods
 * [Avail_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_In)
 * [Avail_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_Out)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Constructor)
@@ -19,7 +19,7 @@ This class performs decompression of a `deflate` stream. If you don't need low-l
 * [Total_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_Out)
 
 
-##Example
+## Example
 This example gunzips a string:
 
 ```vbnet

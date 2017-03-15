@@ -1,14 +1,14 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Deflater
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class Deflater
 ```
 
-##Notes
+## Notes
 This class performs compression of a stream. If you don't need low-level control over compression process then the easier to use [ZStream class](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) should be preferred.
 
-##Methods
+## Methods
 * [Avail_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_In)
 * [Avail_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_Out)
 * [CompressBound](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.CompressBound)
@@ -23,7 +23,7 @@ This class performs compression of a stream. If you don't need low-level control
 * [Total_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_Out)
 * [Tune](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Tune)
 
-##Example
+## Example
 This example gzips a string:
 
 ```vbnet

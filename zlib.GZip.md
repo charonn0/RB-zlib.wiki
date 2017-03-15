@@ -1,6 +1,6 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).GZip
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Protected Function GZip(Source As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As MemoryBlock
  Protected Function GZip(Source As MemoryBlock, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As MemoryBlock
@@ -11,7 +11,7 @@
  Protected Function GZip(Source As Readable, Destination As Writeable, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As Boolean
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Source|`FolderItem`, `Readable`, `MemoryBlock`|The data to compress|
@@ -19,11 +19,11 @@
 |CompressionLevel|`Integer`|Optional. If specified, the compression level (0=none, 1=fast, 9=best) to use|
 |Overwrite|`Boolean`|If `True`, the `Destination` FolderItem will be overwritten if it exists. Only those methods with FolderItem destinations have this parameter|
 
-##Return value
+## Return value
 Returns `True` if there were no errors writing to a `Writeable` or FolderItem; or, a `MemoryBlock` containing the compressed data.
 
-##Notes
+## Notes
 Compresses data from the `Source` argument into the `Destination` argument using GZip; methods without a `Destination` argument return the compressed data instead.
 
-##See also
+## See also
 * [zlib.GUnZip](https://github.com/charonn0/RB-zlib/wiki/zlib.GUnZip)

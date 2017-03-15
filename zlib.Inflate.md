@@ -1,6 +1,6 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Inflate
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Protected Function Inflate(Source As FolderItem, Dictionary As MemoryBlock = Nil, Encoding As Integer = zlib.DEFLATE_ENCODING) As MemoryBlock
  Protected Function Inflate(Source As MemoryBlock, Dictionary As MemoryBlock = Nil, Encoding As Integer = zlib.DEFLATE_ENCODING) As MemoryBlock
@@ -12,7 +12,7 @@
 
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Source|`FolderItem`, `Readable`, `MemoryBlock`|The data to decompress|
@@ -21,10 +21,10 @@
 |Dictionary|`MemoryBlock`|Optional, if specified the dictionary used by the compressor|
 |Encoding|`Integer`|Optional, if specified the type of compression used by the compressor|
 
-##Return value
+## Return value
 Returns `True` if there were no errors writing to a `Writeable` or FolderItem; or, a `MemoryBlock` containing the decompressed data.
 
-##Notes
+## Notes
 Decompresses data from the `Source` argument into the `Destination` argument; methods without a `Destination` argument return the decompressed data instead.
 
 Calling this method with the default parameters produces the same output as [`zlib.Uncompress`](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress). The difference is that the size of the input to this method is not limited by available memory whereas `zlib.Uncompress` has less memory overhead.
@@ -51,5 +51,5 @@ Decompress a file into a string:
   Dim inflated As String = zlib.Inflate(data)
 ```
   
-##See also
+## See also
 * [zlib.Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate)

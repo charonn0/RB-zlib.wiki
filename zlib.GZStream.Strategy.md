@@ -1,12 +1,12 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).Strategy
 
-##Property declaration
+## Property declaration
 ```vbnet 
  Dim Strategy As Integer
 ```
 
-##Notes
+## Notes
 Gets and sets the compression Strategy for the stream. Use `Z_DEFAULT_STRATEGY`(0) unless you have a good reason not to.
 
-##See also
+## See also
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream).[Level](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Level)

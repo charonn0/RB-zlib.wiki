@@ -1,12 +1,12 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Deflate
 
-##Method Signatures
+## Method Signatures
 ```vbnet 
  Function Deflate(Data As MemoryBlock, Flushing As Integer = zlib.Z_NO_FLUSH) As MemoryBlock
  Function Deflate(ReadFrom As Readable, WriteTo As Writeable, Flushing As Integer = zlib.Z_NO_FLUSH, ReadCount As Integer = -1) As Boolean
 ```
 
-##Notes
+## Notes
 There are two versions of this method:
 
 ###`Deflate(MemoryBlock, Integer) As MemoryBlock`

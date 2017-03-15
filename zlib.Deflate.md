@@ -1,6 +1,6 @@
 #[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Deflate
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Protected Function Deflate(Source As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.DEFLATE_ENCODING) As MemoryBlock
  Protected Function Deflate(Source As MemoryBlock, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.DEFLATE_ENCODING) As MemoryBlock
@@ -13,7 +13,7 @@
  Protected Function Deflate(Source As FolderItem, Destination As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Overwrite As Boolean = False, Encoding As Integer = zlib.DEFLATE_ENCODING) As Boolean
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Source|`FolderItem`, `Readable`, `MemoryBlock`|The data to compress|
@@ -22,10 +22,10 @@
 |Overwrite|`Boolean`|If `True`, the `Destination` FolderItem will be overwritten if it exists. Only those methods with FolderItem destinations have this parameter|
 |Encoding|`Integer`|Optional, if specified the type of compression to be used by the compressor|
 
-##Return value
+## Return value
 Returns `True` if there were no errors writing to a `Writeable` or FolderItem; or, a `MemoryBlock` containing the compressed data.
 
-##Notes
+## Notes
 Compresses data from the `Source` argument into the `Destination` argument; methods without a `Destination` argument return the compressed data instead.
 
 Calling this method with the default parameters produces the same output as [`zlib.Compress`](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress). The difference is that the size of the input to this method is not limited by available memory whereas `zlib.Compress` has less memory overhead.
@@ -52,5 +52,5 @@ Compress a file into a string:
   Dim deflated As String = zlib.Deflate(data)
 ```
 
-##See also
+## See also
 * [zlib.Inflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflate)
