@@ -1,4 +1,4 @@
-###[Overview](https://github.com/charonn0/RB-zlib/wiki)
+## [Overview](https://github.com/charonn0/RB-zlib/wiki)
 * [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib)
   * Classes
     * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
