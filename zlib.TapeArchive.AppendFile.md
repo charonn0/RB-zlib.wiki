@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive).AppendFile
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive).AppendFile
 
 ## Method Signatures
 ```vbnet 
@@ -7,13 +7,13 @@
 ```
 
 ## Parameters
-###`AppendFile(FolderItem)`
+### `AppendFile(FolderItem)`
 
 |Name|Type|Comment|
 |----|----|-------|
 |File|FolderItem|The file to append to the archive.|
 
-###`AppendFile(String, Readable)`
+### `AppendFile(String, Readable)`
 
 |Name|Type|Comment|
 |----|----|-------|

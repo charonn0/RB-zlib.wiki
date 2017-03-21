@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CompressBound
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CompressBound
 
 ## Method Signatures
 ```vbnet 

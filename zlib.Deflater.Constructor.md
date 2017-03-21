@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Constructor
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Constructor
 
 ## Method Signatures
 ```vbnet 
@@ -7,7 +7,7 @@
 ```
 
 ## Parameters
-###`Constructor(Integer, Integer, Integer, Integer)`
+### `Constructor(Integer, Integer, Integer, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |CompressionLevel|Integer|Optional. The compression level for the output. Valid levels are `0` (none), or `1`(fast) to `9`(best)|
@@ -15,7 +15,7 @@
 |Encoding|Integer|Optional. The type of compression.|
 |MemoryLevel|Integer|Optional. The memory level.|
 
-###`Constructor(zlib.Deflater)`
+### `Constructor(zlib.Deflater)`
 |Name|Type|Comment|
 |----|----|-------|
 |CopyStream|zlib.Deflater|An instance of Deflater to duplicate|

@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).ReadZip
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).ReadZip
 
 ## Method Signature
 ```vbnet

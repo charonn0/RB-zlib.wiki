@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CRC32Combine
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CRC32Combine
 
 ## Method Signature
 ```vbnet

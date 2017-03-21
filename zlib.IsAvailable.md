@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).IsAvailable
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).IsAvailable
 
 ## Method Signature
 ```vbnet

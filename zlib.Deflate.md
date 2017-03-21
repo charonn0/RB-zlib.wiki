@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Deflate
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Deflate
 
 ## Method Signatures
 ```vbnet

@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive).MoveNext
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive).MoveNext
 
 ## Method Signatures
 ```vbnet 
@@ -7,13 +7,13 @@
 ```
 
 ## Parameters
-###`MoveNext(FolderItem)`
+### `MoveNext(FolderItem)`
 
 |Name|Type|Comment|
 |----|----|-------|
 |ExtractTo|FolderItem|The local file to extract the current item into.|
 
-###`MoveNext(Readable)`
+### `MoveNext(Readable)`
 
 |Name|Type|Comment|
 |----|----|-------|

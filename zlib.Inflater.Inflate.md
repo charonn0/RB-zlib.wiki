@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Inflate
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Inflate
 
 ## Method Signatures
 ```vbnet 
@@ -8,10 +8,10 @@
 ## Notes
 There are two versions of this method:
 
-###`Inflate(MemoryBlock) As MemoryBlock`
+### `Inflate(MemoryBlock) As MemoryBlock`
 Processes compressed bytes in `Data` into the decompressor, and returns any uncompressed bytes that were emitted. If there was no output then a zero-length `MemoryBlock` is returned.
 
-###`Inflate(Readable, Writeable, Integer) As Boolean`
+### `Inflate(Readable, Writeable, Integer) As Boolean`
 Processes compressed bytes from `ReadFrom` into the decompressor, and writes any uncompressed bytes that were emitted to `WriteTo`. If `ReadCount` is specified then exactly `ReadCount` compressed bytes are read; otherwise compressed bytes will continue to be read until `ReadFrom.EOF=True`.
 
 In both versions the unprocessed portion of the input is retained by the decompressor.

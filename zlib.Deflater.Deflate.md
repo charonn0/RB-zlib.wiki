@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Deflate
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Deflate
 
 ## Method Signatures
 ```vbnet 
@@ -9,10 +9,10 @@
 ## Notes
 There are two versions of this method:
 
-###`Deflate(MemoryBlock, Integer) As MemoryBlock`
+### `Deflate(MemoryBlock, Integer) As MemoryBlock`
 Processes uncompressed bytes in `Data` into the compressor, and returns any compressed bytes that were emitted. If there was no output then a zero-length `MemoryBlock` is returned.
 
-###`Deflate(Readable, Writeable, Integer, Integer) As Boolean`
+### `Deflate(Readable, Writeable, Integer, Integer) As Boolean`
 Processes uncompressed bytes from `ReadFrom` into the compressor, and writes any compressed bytes that were emitted to `WriteTo`.   If `ReadCount` is specified then exactly `ReadCount` uncompressed bytes are read; otherwise uncompressed bytes will continue to be read until `ReadFrom.EOF=True`.
 
 In both versions the unprocessed portion of the input is retained by the compressor until a subsequent call to this method.

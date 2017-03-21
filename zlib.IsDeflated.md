@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).IsDeflated
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).IsDeflated
 
 ## Method Signature
 ```vbnet

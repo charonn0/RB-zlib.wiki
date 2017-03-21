@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Constructor
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Constructor
 
 ## Method Signature
 ```vbnet 
@@ -7,12 +7,12 @@
 ```
 
 ## Parameters
-###`Constructor(Integer)`
+### `Constructor(Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |Encoding|Integer|Optional. The type of compression.|
 
-###`Constructor(zlib.Inflater)`
+### `Constructor(zlib.Inflater)`
 |Name|Type|Comment|
 |----|----|-------|
 |CopyStream|zlib.Inflater|An instance of Inflater to duplicate|

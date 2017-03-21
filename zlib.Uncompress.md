@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Uncompress
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Uncompress
 
 ## Method Signature
 ```vbnet

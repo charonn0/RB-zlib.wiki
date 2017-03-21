@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive).MoveNext
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive).MoveNext
 
 ## Method Signatures
 ```vbnet 
@@ -7,14 +7,14 @@
 ```
 
 ## Parameters
-###`MoveNext(FolderItem)`
+### `MoveNext(FolderItem)`
 
 |Name|Type|Comment|
 |----|----|-------|
 |ExtractTo|FolderItem|The local file to extract the current item into.|
 |Overwrite|Boolean|If `True`, existing local files will be overwritten.|
 
-###`MoveNext(Readable)`
+### `MoveNext(Readable)`
 
 |Name|Type|Comment|
 |----|----|-------|

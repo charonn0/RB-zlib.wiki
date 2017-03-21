@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Version
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Version
 
 ## Method Signature
 ```vbnet

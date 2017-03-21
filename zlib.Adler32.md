@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Adler32
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Adler32
 
 ## Method Signature
 ```vbnet

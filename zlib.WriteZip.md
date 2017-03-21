@@ -1,4 +1,4 @@
-#[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).WriteZip
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).WriteZip
 
 ## Method Signature
 ```vbnet
