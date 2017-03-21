@@ -7,7 +7,7 @@
 ```
 
 ## Parameters
-###`Open(Readable, Integer)`
+### `Open(Readable, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |InputStream|Readable, FolderItem|The existing deflate stream to open|
