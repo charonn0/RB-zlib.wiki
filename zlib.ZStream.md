@@ -7,7 +7,11 @@
 ```
 
 ## Notes
-This represents a deflate stream. Each instance may be used either for reading(decompression), writing(compression), [or both](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.CreatePipe). Depending on the initialization options this class can read/write streams compressed using DEFLATE(with or without header/footer) or GZIP.
+This represents a deflate stream. Depending on the initialization options this class can read/write streams compressed using DEFLATE(with or without header/footer) or GZIP.
+
+A ZStream has a reference to a `Writeable` object to which all compressed output is ultimately written; this is the "output stream". A corresponding `Readable` object is the ultimate source for all compressed input; this is the "input stream".
+
+Typically, when compressing you only specify the output stream and when decompressing only the input stream. However both may be used simultaneously. This can be useful if you need to read and write both compressed and uncompressed bytes from a single stream (e.g. a zip stream), or to create one end of a (de)compressed "pipe" by using two distinct streams.
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Close)
