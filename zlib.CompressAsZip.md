@@ -2,16 +2,17 @@
 
 ## Method Signature
 ```vbnet
- Function CompressAsZip(Extends Root As FolderItem) As FolderItem
+ Function CompressAsZip(Extends Root As FolderItem, Optional OutputFile As FolderItem) As FolderItem
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Root|FolderItem|The root of the directory to zip|
+|OutputFile|FolderItem|Optional. The path to create the zip file at|
 
 ## Return value
-The resulting zip file.
+The resulting zip file, or `Nil` on error.
 
 ## Notes
 Compresses a directory into a zip file, including all subdirectories and files.
