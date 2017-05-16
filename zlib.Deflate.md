@@ -30,7 +30,7 @@ Compresses data from the `Source` argument into the `Destination` argument; meth
 
 Calling this method with the default parameters produces the same output as [`zlib.Compress`](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress). The difference is that the size of the input to this method is not limited by available memory whereas `zlib.Compress` has less memory overhead.
 
-#Examples
+## Examples
 Compress a string into a string:
 ```vbnet
   Dim data As String = "hello, world!"
