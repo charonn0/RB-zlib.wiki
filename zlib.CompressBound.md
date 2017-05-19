@@ -6,7 +6,7 @@
 ```
 
 ## Notes
-Computes the upper bound of the compressed size after deflation of `DataLength` bytes.
+Computes the upper bound of the compressed size after deflation of `DataLength` bytes. This allows you to determine the maximum number of bytes that the algorithm *might* produce in a worst-case scenario. 
 
 ## See also
 * [Deflater.CompressBound](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.CompressBound)
