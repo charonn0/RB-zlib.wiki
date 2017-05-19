@@ -6,7 +6,7 @@
 ```
 
 ## Notes
-This class performs decompression of a `deflate` stream. If you don't need low-level control over decompression process then the easier to use [ZStream class](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) should be preferred.
+This class performs decompression of a `deflate` stream. If you don't need low-level control over the decompression process then the easier to use [ZStream class](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) should be preferred.
 
 ## Methods
 * [Avail_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_In)
