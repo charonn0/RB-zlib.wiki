@@ -21,6 +21,7 @@ Contains all methods, properties, classes, etc. relating to zlib.
 ##  Methods
 
 * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
+* [Adler32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32Combine)
 * [Compress](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress)
 * [CompressAsZip](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressAsZip)
 * [CompressBound](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressBound)
