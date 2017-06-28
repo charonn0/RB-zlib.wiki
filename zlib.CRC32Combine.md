@@ -33,4 +33,5 @@ For example:
 
 ## See also
 * [zlib.Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
+* [zlib.Adler32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32Combine)
 * [zlib.CRC32](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32)
