@@ -16,8 +16,8 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Source|`FolderItem`, `Readable`, `MemoryBlock`|The data to compress|
-|Destination|`FolderItem`, `Writeable`|The file or stream to which compressed data should be written. Methods which return a `MemoryBlock` do not have this parameter|
+|Source|`FolderItem`, `Readable`, or `MemoryBlock`|The data to compress|
+|Destination|`FolderItem` or `Writeable`|The file or stream to which compressed data should be written. Methods which return a `MemoryBlock` do not have this parameter|
 |CompressionLevel|`Integer`|Optional. If specified, the compression level to use (0=none, 1=fast, 9=best)|
 |Overwrite|`Boolean`|Optional. If `True`, the `Destination` FolderItem will be overwritten if it exists. Only those methods with FolderItem destinations have this parameter|
 |Encoding|`Integer`|Optional. If specified, the type of compression to be used by the compressor|
