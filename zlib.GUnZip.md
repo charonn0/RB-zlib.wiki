@@ -16,8 +16,8 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Source|`FolderItem`, `Readable`, `MemoryBlock`|The GZipped data to decompress|
-|Destination|`FolderItem`, `Writeable`|The file or stream to which decompressed data should be written. Methods which return a `MemoryBlock` do not have this parameter|
+|Source|`FolderItem`, `Readable`, or `MemoryBlock`|The GZipped data to decompress|
+|Destination|`FolderItem` or `Writeable`|The file or stream to which decompressed data should be written. Methods which return a `MemoryBlock` do not have this parameter|
 |Overwrite|`Boolean`|If `True`, the `Destination` FolderItem will be overwritten if it exists. Only those methods with FolderItem destinations have this parameter|
 
 ## Return value
