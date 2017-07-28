@@ -19,7 +19,7 @@ In both versions the unprocessed portion of the input is retained by the compres
 
 `Deflate` does not necessarily consume uncompressed data immediately. The "sliding window" determines the size of the compression buffer, and the size of the compression buffer determines how many uncompressed bytes have to be consumed in order to emit one or more compressed bytes.
 
-If the compressor needed more uncompressed bytes than were provided then zero bytes will be emitted and `Avail_Out` will be `>0`. Call `Deflate` again with more uncompressed bytes until `Avail_Out=0`. If there are no more uncompressed bytes then call `Deflate` with zero uncompressed bytes and `Z_FINISH` as the `Flushing` parameter.
+If the compressor needed more uncompressed bytes than were provided then zero bytes will be emitted and `Avail_Out` will be `>0`. Call `Deflate` again with more uncompressed bytes until `Avail_Out=0`. If there are no more uncompressed bytes then call `Deflate` with zero uncompressed bytes (or specify `Nil` as the `ReadFrom` parameter) and `Z_FINISH` as the `Flushing` parameter.
 
 The `Flushing` parameter may be one of the following values:
  * `Z_NO_FLUSH`: The default, this allows deflate to decide how much data to accumulate before producing output.
