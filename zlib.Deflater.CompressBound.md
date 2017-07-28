@@ -1,6 +1,6 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).CompressBound
 
-## Method Signatures
+## Method Signature
 ```vbnet 
  Function CompressBound(DataLength As UInt32) As UInt32
 ```
