@@ -16,3 +16,5 @@
 
 ## Notes
 Compresses the `FileData` and appends it as a new file entry in the archive's central directory. To append a directory entry pass `Nil` as the `FileData` parameter. 
+
+Notice: This method does not as yet function correctly. 
