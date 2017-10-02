@@ -11,12 +11,13 @@ Contains all methods, properties, classes, etc. relating to zlib.
 
 ##  Classes
 
+* [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
 * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream)
+* [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
 * [TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive)
 * [zlibException](https://github.com/charonn0/RB-zlib/wiki/zlib.zlibException)
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream)
-* [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
-* [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
+
 
 ##  Methods
 
