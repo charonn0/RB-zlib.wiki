@@ -34,6 +34,7 @@ Contains all methods, properties, classes, etc. relating to zlib.
 * [IsAvailable](https://github.com/charonn0/RB-zlib/wiki/zlib.IsAvailable)
 * [IsDeflated](https://github.com/charonn0/RB-zlib/wiki/zlib.IsDeflated)
 * [IsGZipped](https://github.com/charonn0/RB-zlib/wiki/zlib.IsGZipped)
+* [ListZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ListZip)
 * [ReadTar](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadTar)
 * [ReadZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadZip)
 * [Uncompress](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress)
