@@ -16,7 +16,11 @@
 An array of zero or more FolderItems corresponding to the extracted files & directories. 
 
 ## Remarks
-This method extracts the specified zip archive into the output directory. The directory structure of the archive is preserved and missing subdirectories of the target directory will be created automatically. If `Overwrite` is `False` and an existing _file_ is encountered then an IOException will be raised.
+This method extracts the specified zip archive into the output directory. The directory structure of the archive is preserved and missing subdirectories of the target directory will be created automatically. 
+
+If `Overwrite` is `False` and an existing _file_ is encountered then an IOException will be raised. Otherwise, the file will be overwritten
+
+The zip archive format does not forbid having two or more entries with identical names. If `Overwrite` is `False` (the default), then an IOException will be raised when a duplicate entry is encountered. If `Overwrite` is `True` then no exception is raised and each subsequent duplicate overwrites the previous one. To correctly process an archive with duplicate entries use the [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive) class.
 
 ## See also
 * [zlib.ListZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ListZip)
