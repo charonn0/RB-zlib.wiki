@@ -28,7 +28,7 @@ For example:
  End If
 ```
 
-You only need to pass `NewDataSize` if `NewData.Size=SizeUnknown` (e.g. converted from a Ptr or returned from a declare.)
+You only need to pass `NewDataSize` if `NewData.Size=SizeUnknown` (i.e. converted from a Ptr.)
 
 ## See also
 * [zlib.Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
