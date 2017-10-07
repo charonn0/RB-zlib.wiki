@@ -2,8 +2,8 @@
 
 ## Method Signatures
 ```vbnet 
- Sub Constructor(ArchiveStream As BinaryStream)
- Sub Constructor(ArchiveStream As BinaryStream, CompressionLevel As Integer)
+ Protected Sub Constructor(ArchiveStream As BinaryStream)
+ Protected Sub Constructor(ArchiveStream As BinaryStream, CompressionLevel As Integer)
 ```
 
 ## Parameters
