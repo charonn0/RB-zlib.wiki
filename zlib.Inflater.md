@@ -18,6 +18,10 @@ This class performs decompression of a `deflate` stream. If you don't need low-l
 * [Total_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_In)
 * [Total_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_Out)
 
+## Properties
+* [DataType](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.DataType)
+* [Dictionary](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Dictionary)
+* [Encoding](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Encoding)
 
 ## Example
 This example gunzips a string:
