@@ -23,6 +23,13 @@ This class performs compression of a stream. If you don't need low-level control
 * [Total_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_Out)
 * [Tune](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Tune)
 
+## Properties
+* [DataType](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.DataType)
+* [Dictionary](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Dictionary)
+* [Encoding](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Encoding)
+* [Level](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Level)
+* [Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Strategy)
+
 ## Example
 This example gzips a string:
 
