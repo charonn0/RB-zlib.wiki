@@ -6,4 +6,4 @@
  ```
 
 ## Notes
-zlib's best guess about the data type: binary or text for `Deflate`, or the decoding state for `Inflate`.
+zlib's best guess about the data type: binary or text.
