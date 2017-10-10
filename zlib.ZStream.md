@@ -32,6 +32,7 @@ Typically, when compressing you only specify the output stream and when decompre
 ## Properties
 * [BufferedReading As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading)
 * [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Dictionary)
+* [Encoding As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Encoding)
 * [Level As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Level)
 * [Ratio As Single](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Ratio)
 * [Strategy As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Strategy)
