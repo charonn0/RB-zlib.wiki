@@ -6,4 +6,4 @@
 ```
 
 ## Notes
-Returns the total number of output bytes emitted so far.
+Returns the total number of output bytes emitted so far. This value will overflow on streams that are larger than 4GB, however this will not affect compression/decompression.
