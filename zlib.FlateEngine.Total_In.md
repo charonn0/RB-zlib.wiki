@@ -6,4 +6,4 @@
 ```
 
 ## Notes
-Returns the total number of input bytes processed so far.
+Returns the total number of input bytes processed so far. This value will overflow on streams that are larger than 4GB, however this will not affect compression/decompression.
