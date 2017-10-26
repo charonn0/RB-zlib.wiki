@@ -2,7 +2,7 @@
 
 ## Method Signatures
 ```vbnet 
- Function CompressBound(DataLength As UInt64) As UInt32
+ Function CompressBound(DataLength As UInt32) As UInt32
 ```
 
 ## Notes
