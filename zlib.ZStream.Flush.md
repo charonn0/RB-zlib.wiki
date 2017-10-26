@@ -7,7 +7,7 @@
 ```
 
 ## Notes
-Flushes the compression stream according to the `Flushing` parameter. If called on the `Writeable` interface, all pending compression output is flushed to the output buffer and the output is aligned to a byte boundary. 
+Flushes the compression stream according to the `Flushing` parameter. If called on the `Writeable` interface then `Z_SYNC_FLUSH` is used as the `Flushing` parameter.
 
 The `Flushing` parameter may be one of the following:
 
