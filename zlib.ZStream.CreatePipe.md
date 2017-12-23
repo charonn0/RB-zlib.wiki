@@ -15,6 +15,9 @@
 |Encoding|Integer|Optional. The type of compression.|
 |MemoryLevel|Integer|Optional. The memory level.|
 
+## Return value
+A new instance of ZStream, or Nil on error
+
 ## Notes
 Creates a compressed pipe from two endpoints, or a readable and writeable stream if both endpoints represent the same stream.
 
