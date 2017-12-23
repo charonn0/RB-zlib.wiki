@@ -12,6 +12,9 @@
 |InputStream|Readable, FolderItem|The existing deflate stream to open|
 |Encoding|Integer|Optional. The type of compression.|
 
+## Return value
+A new instance of ZStream, or Nil on error
+
 ## Notes
 Opens an existing compressed file or readable stream for decompression.
 
