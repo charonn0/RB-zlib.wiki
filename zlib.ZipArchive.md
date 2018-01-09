@@ -28,7 +28,7 @@ This class represents a Zip archive (.zip) file. You can use this class to enume
 
 
 ## Shared Methods
-* [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Create)
+* [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Open)
 
 ## Examples
 ### Extract an entire archive
