@@ -24,7 +24,6 @@ Contains all methods, properties, classes, etc. relating to zlib.
 * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
 * [Adler32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32Combine)
 * [Compress](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress)
-* [CompressAsZip](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressAsZip)
 * [CompressBound](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressBound)
 * [CRC32](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32)
 * [CRC32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32Combine)
@@ -41,4 +40,3 @@ Contains all methods, properties, classes, etc. relating to zlib.
 * [Uncompress](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress)
 * [Version](https://github.com/charonn0/RB-zlib/wiki/zlib.Version)
 * [WriteTar](https://github.com/charonn0/RB-zlib/wiki/zlib.WriteTar)
-* [WriteZip](https://github.com/charonn0/RB-zlib/wiki/zlib.WriteZip)
