@@ -9,7 +9,6 @@
 This class represents a Zip archive (.zip) file. You can use this class to enumerate and extract zip archives.
 
 ## Methods
-* [~~AppendFile~~](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.AppendFile)
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Close)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Constructor)
 * [CurrentExtra](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.CurrentExtra)
@@ -30,7 +29,6 @@ This class represents a Zip archive (.zip) file. You can use this class to enume
 
 ## Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Create)
-* [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Open)
 
 ## Examples
 ### Extract an entire archive
