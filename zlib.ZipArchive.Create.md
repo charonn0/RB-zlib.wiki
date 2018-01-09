@@ -15,6 +15,3 @@
 ## Notes
 Creates a new Zip archive and returns it.
 
-## See also
-* [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive).[Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive.Open)
-
