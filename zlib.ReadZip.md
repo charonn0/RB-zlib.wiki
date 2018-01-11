@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet
- Protected Function ReadZip(ZipFile As FolderItem, ExtractTo As FolderItem, Overwrite As Boolean = False) As FolderItem()
+ Protected Function ReadZip(ZipFile As FolderItem, ExtractTo As FolderItem, Overwrite As Boolean = False, VerifyCRC As Boolean = True) As FolderItem()
 ```
 
 ## Parameters
@@ -11,6 +11,7 @@
 |ZipFile|FolderItem|The archive file to read|
 |ExtractTo|FolderItem|The directory to extract into|
 |Overwrite|Boolean|If `True`, existing local files will be overwritten.|
+|VerifyCRC|Boolean|If `True`, the CRC32 checksum of each file will be verified.|
 
 ## Return value
 An array of zero or more FolderItems corresponding to the extracted files & directories. 
