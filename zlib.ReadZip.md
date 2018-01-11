@@ -8,8 +8,8 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|ZipFile|FolderItem|The archive file to read|
-|ExtractTo|FolderItem|The directory to extract into|
+|ZipFile|FolderItem|The archive file to read.|
+|ExtractTo|FolderItem|The directory to extract into.|
 |Overwrite|Boolean|If `True`, existing local files will be overwritten.|
 |VerifyCRC|Boolean|If `True`, the CRC32 checksum of each file will be verified.|
 
@@ -22,6 +22,13 @@ This method extracts the specified zip archive into the output directory. The di
 If `Overwrite` is `False` and an existing _file_ is encountered then an IOException will be raised. Otherwise, the file will be overwritten
 
 The zip archive format does not forbid having two or more entries with identical names. If `Overwrite` is `False` (the default), then an IOException will be raised when a duplicate entry is encountered. If `Overwrite` is `True` then no exception is raised and each subsequent duplicate overwrites the previous one. To correctly process an archive with duplicate entries use the [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive) class.
+
+## Example
+```vbnet
+  Dim zip As FolderItem = GetOpenFolderItem("") ' a zip archive file
+  Dim out As FolderItem = SelectFolder() ' the folder to extract into
+  Dim list() As FolderItem = zlib.ReadZip(zip, out)
+```
 
 ## See also
 * [zlib.ListZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ListZip)
