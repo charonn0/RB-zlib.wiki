@@ -7,7 +7,7 @@
 ```
 
 ## Parameters
-### `MoveNext(FolderItem)`
+### `MoveNext(FolderItem, Boolean)`
 
 |Name|Type|Comment|
 |----|----|-------|
