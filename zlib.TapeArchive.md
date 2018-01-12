@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class TapeArchive
+ Protected Class TapeArchive
 ```
 
 ## Notes

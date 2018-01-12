@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class ZipArchive
+ Protected Class ZipArchive
 ```
 
 ## Notes

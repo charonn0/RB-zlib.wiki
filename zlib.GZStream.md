@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class GZStream
+ Protected Class GZStream
  Implements zlib.CompressedStream
 ```
 

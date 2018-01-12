@@ -2,7 +2,7 @@
 
 ## Interface Declaration
 ```vbnet
- Public Interface CompressedStream
+ Protected Interface CompressedStream
  Aggregates Readable, Writeable
 ```
 

@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class Deflater
+ Protected Class Deflater
 ```
 
 ## Notes

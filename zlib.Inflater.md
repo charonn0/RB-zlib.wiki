@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class Inflater
+ Protected Class Inflater
 ```
 
 ## Notes
