@@ -9,6 +9,7 @@
     * [**ZStream**](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream)
   * Methods
     * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
+    * [Adler32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32Combine)
     * [Compress](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress)
     * [CRC32](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32)
     * [CRC32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32Combine)
