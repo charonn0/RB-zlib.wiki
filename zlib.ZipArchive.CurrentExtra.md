@@ -5,5 +5,5 @@
  Function CurrentExtra() As MemoryBlock
 ```
 
-## Notes
+## Remarks
 Returns the extra field data for the current entry, if present.

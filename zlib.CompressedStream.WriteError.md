@@ -8,5 +8,5 @@
 ## Return value
 Returns `True` if zlib reports an error.
 
-## Notes
+## Remarks
 This method is aggregated from `Writeable.WriteError`.

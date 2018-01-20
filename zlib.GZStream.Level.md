@@ -5,7 +5,7 @@
  Dim Level As Integer 
 ```
 
-## Notes
+## Remarks
 Gets and sets the compression level for the stream. Valid levels are `Z_BEST_SPEED`(1) to `Z_BEST_COMPRESSION`(9). `0` means no compression. Specify `Z_DEFAULT_COMPRESSION`(-1) to use the default level, which is equivalent to level `6`.
 
 The compression level controls the tradeoff between compression speed and compression ratio. Faster compression results in worse compression ratios.

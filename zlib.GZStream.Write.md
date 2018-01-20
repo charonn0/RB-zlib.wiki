@@ -10,7 +10,7 @@
 |----|----|-------|
 |Text|String|The data to be compressed|
 
-## Notes
+## Remarks
 Writes `Text` to the compressed stream. 
 
 ## See also

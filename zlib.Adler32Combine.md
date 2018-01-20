@@ -15,7 +15,7 @@
 ## Return value
 The combined checksum value. You may pass this value as `Adler1` on a subsequent call to continue processing.
 
-## Notes
+## Remarks
 For two sequences of bytes, `seq1` and `seq2` with lengths `len1` and `len2`, [Adler32](https://en.wikipedia.org/wiki/Adler-32) checksums `a1` and `a2` were calculated. This function computes the Adler32 checksum of `seq1` and `seq2` concatenated, using only `a1`, `a2`, and `len2`. 
 
 For example:

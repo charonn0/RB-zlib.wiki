@@ -13,7 +13,7 @@
 ## Return value
 The entirety of the decompressed stream. If the entire decompressed stream will not fit in memory then an `OutOfMemoryException` will be raised.
 
-## Notes
+## Remarks
 Reads and decompresses the stream from the current position until [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.EOF).
 
 ## See also

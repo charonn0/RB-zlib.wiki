@@ -6,7 +6,7 @@
  Implements zlib.CompressedStream
 ```
 
-## Notes
+## Remarks
 This represents a deflate stream. Depending on the initialization options this class can read/write streams compressed using DEFLATE(with or without header/footer) or GZIP.
 
 A ZStream has a reference to a `Writeable` object to which all compressed output is ultimately written; this is the "output stream". A corresponding `Readable` object is the ultimate source for all compressed input; this is the "input stream".

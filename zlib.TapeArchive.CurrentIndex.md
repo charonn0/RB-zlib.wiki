@@ -5,5 +5,5 @@
  Function CurrentIndex() As Integer
 ```
 
-## Notes
+## Remarks
 Returns the index of the current entry in the archive.

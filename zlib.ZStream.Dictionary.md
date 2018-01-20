@@ -5,6 +5,6 @@
  Dim Dictionary As MemoryBlock
  ```
 
-## Notes
+## Remarks
 Gets and sets the compression dictionary for the stream.
 

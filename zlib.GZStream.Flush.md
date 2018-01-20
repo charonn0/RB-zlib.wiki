@@ -5,7 +5,7 @@
  Sub Flush()
 ```
 
-## Notes
+## Remarks
 All pending compression output is flushed to the output buffer, but the output is not aligned to a byte boundary. This completes the current deflate block and follows it with an empty fixed codes block that is 10 bits long.
 
 ## See also

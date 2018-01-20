@@ -10,7 +10,7 @@
 |----|----|-------|
 |DirectoryName|String|The name of the directory to append to the archive.|
 
-## Notes
+## Remarks
 Appends a directory entry to the archive using `DirectoryName`.
 
 ## See also

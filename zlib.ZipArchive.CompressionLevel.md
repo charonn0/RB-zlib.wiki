@@ -5,5 +5,5 @@
  Dim CompressionLevel As Integer
 ```
 
-## Notes
+## Remarks
 Read-only, the archive's default compression level. 

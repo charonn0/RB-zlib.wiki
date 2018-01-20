@@ -5,7 +5,7 @@
  Dim Strategy As Integer
 ```
 
-## Notes
+## Remarks
 Gets and sets the compression Strategy for the stream. Use `Z_DEFAULT_STRATEGY`(0) unless you have a good reason not to.
 
 ## See also

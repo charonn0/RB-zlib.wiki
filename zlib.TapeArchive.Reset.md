@@ -10,5 +10,5 @@
 |----|----|-------|
 |MoveToEnd|Boolean|Optional. If `True` then the archive will reset to the last entry instead of the first.|
 
-## Notes
+## Remarks
 Resets the archive and moves the current index to the first entry or last entry according to the `MoveToEnd` parameter.

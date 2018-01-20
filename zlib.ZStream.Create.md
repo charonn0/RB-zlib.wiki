@@ -19,7 +19,7 @@
 ## Return value
 A new instance of ZStream, or Nil on error
 
-## Notes
+## Remarks
 Creates a new deflate stream for writing. Compressed data will be written to the `OutputStream` object.
 
 ## See also

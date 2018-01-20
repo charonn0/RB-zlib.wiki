@@ -11,7 +11,7 @@
 |TARFile|FolderItem|The archive file to create.|
 |OverWrite|Boolean|Optional. If specified, whether or not to overwrite an existing `TARFile`.|
 
-## Notes
+## Remarks
 Creates a new empty TAR archive and returns it.
 
 ## See also

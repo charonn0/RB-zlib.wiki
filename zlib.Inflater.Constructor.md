@@ -17,5 +17,5 @@
 |----|----|-------|
 |CopyStream|zlib.Inflater|An instance of Inflater to duplicate|
 
-## Notes
+## Remarks
 Constructs a new Inflater, or duplicates an existing Inflater.

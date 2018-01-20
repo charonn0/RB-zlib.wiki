@@ -14,7 +14,7 @@
 ## Return value
 The next line of decompressed text, including the EOL sequence.
 
-## Notes
+## Remarks
 Reads one line of decompressed text from the compressed stream. [ZStream.BufferedReading](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading) MUST be `True` otherwise an `IOException` will be raised.
 
 ## See also

@@ -5,5 +5,5 @@
  Function LastError() As Integer
 ```
 
-## Notes
+## Remarks
 Returns the most recent zlib error code.

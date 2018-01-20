@@ -5,7 +5,7 @@
  Sub Close()
 ```
 
-## Notes
+## Remarks
 Closes the stream.
 
 ## See also

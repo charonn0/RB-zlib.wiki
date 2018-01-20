@@ -5,5 +5,5 @@
  Function IsOpen() As Boolean
 ```
 
-## Notes
+## Remarks
 Returns `True` if the compression state structure is valid.

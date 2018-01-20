@@ -4,5 +4,5 @@
 ```vbnet 
  Sub Close()
 ```
-## Notes
+## Remarks
 Closes the archive.

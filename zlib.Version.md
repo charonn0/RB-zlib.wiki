@@ -5,7 +5,7 @@
  Protected Function Version() As String
 ```
 
-## Notes
+## Remarks
 Returns the version string of zlib.
 
 ## See also

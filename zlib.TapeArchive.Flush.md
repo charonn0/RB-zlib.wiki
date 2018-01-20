@@ -5,5 +5,5 @@
  Sub Flush()
 ```
 
-## Notes
+## Remarks
 Flushes changes to the archive. The archive will be padded with zeroes as needed.

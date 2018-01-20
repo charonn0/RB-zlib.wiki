@@ -5,5 +5,5 @@
  Function CurrentName() As String
 ```
 
-## Notes
+## Remarks
 Returns the file name of the current entry in the archive.

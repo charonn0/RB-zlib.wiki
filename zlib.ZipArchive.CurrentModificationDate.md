@@ -5,5 +5,5 @@
  Function CurrentModificationDate() As Date
 ```
 
-## Notes
+## Remarks
 Returns the modification date of the current entry in the archive, or Nil if unavailable.

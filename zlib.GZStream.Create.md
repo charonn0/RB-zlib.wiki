@@ -13,7 +13,7 @@
 |CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
 |CompressionStrategy|Integer|Optional. The compression strategy for the stream.|
 
-## Notes
+## Remarks
 Creates a new gzip file and opens it for writing. 
 
 ## See also

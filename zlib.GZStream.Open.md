@@ -10,7 +10,7 @@
 |----|----|-------|
 |GZipFile|FolderItem|The existing gzip file to open|
 
-## Notes
+## Remarks
 Opens an existing gzip file for reading.
 
 ## See also

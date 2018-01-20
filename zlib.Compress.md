@@ -15,7 +15,7 @@
 ## Return value
 The compressed data.
 
-## Notes
+## Remarks
 Compresses the passed MemoryBlock. 
 
 ## See also

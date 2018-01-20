@@ -11,7 +11,7 @@
 |TARFile|FolderItem|The archive file to open.|
 |ReadWrite|Boolean|Optional. If specified, whether or not to open `TARFile` for writing.|
 
-## Notes
+## Remarks
 Opens an existing TAR archive and returns it.
 
 ## See also

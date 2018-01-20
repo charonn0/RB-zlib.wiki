@@ -6,7 +6,7 @@
  Function Deflate(ReadFrom As Readable, WriteTo As Writeable, Flushing As Integer = zlib.Z_NO_FLUSH, ReadCount As Integer = -1) As Boolean
 ```
 
-## Notes
+## Remarks
 There are two versions of this method:
 
 ### `Deflate(MemoryBlock, Integer) As MemoryBlock`

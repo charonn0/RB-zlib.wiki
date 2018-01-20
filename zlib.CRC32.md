@@ -15,7 +15,7 @@
 ## Return value
 The checksum value. You may pass this value as `LastCRC` on a subsequent call to continue processing.
 
-## Notes
+## Remarks
 This function computes a [CRC32](https://en.wikipedia.org/wiki/Cyclic_redundancy_check) checksum. You may continue processing from a previous call by passing the return value as `LastCRC`.
 
 For example:

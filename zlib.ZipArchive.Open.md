@@ -12,7 +12,7 @@
 |ReadWrite|Boolean|Optional. If `True`, the archive is opened for writing/appending.|
 |CompressionLevel|Integer|Optional. If `ReadWrite=True` then this is the default compression level for new entries.|
 
-## Notes
+## Remarks
 Opens an existing Zip archive and returns it.
 
 ## See also

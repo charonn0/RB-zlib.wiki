@@ -18,7 +18,7 @@
 ## Return value
 A new instance of ZStream, or Nil on error
 
-## Notes
+## Remarks
 Creates a compressed pipe from two endpoints, or a readable and writeable stream if both endpoints represent the same stream.
 
 ## See also

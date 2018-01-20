@@ -5,5 +5,5 @@
  Function CurrentType() As Integer
 ```
 
-## Notes
+## Remarks
 Returns the entry type of the current entry in the archive.

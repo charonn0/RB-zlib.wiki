@@ -25,7 +25,7 @@
 ## Return value
 Returns `True` if there were no errors writing to a `Writeable` or FolderItem; or, a `MemoryBlock` containing the decompressed data.
 
-## Notes
+## Remarks
 Decompresses data from the `Source` argument into the `Destination` argument; methods without a `Destination` argument return the decompressed data instead.
 
 Calling this method with the default parameters produces the same output as [`zlib.Uncompress`](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress). The difference is that the size of the input to this method is not limited by available memory whereas `zlib.Uncompress` has less memory overhead.

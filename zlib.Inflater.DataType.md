@@ -5,5 +5,5 @@
  Dim DataType As UInt32
  ```
 
-## Notes
+## Remarks
 The decoding state for `Inflate`.

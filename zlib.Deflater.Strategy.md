@@ -5,5 +5,5 @@
  Dim Strategy As Integer
  ```
 
-## Notes
+## Remarks
 Gets and sets the compression Strategy for the stream. Can be changed at any time.

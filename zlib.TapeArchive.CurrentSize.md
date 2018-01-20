@@ -5,5 +5,5 @@
  Function CurrentSize() As Integer
 ```
 
-## Notes
+## Remarks
 Returns the size in bytes of the current entry in the archive.

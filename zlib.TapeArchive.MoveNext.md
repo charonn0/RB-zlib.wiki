@@ -19,6 +19,6 @@
 |----|----|-------|
 |ExtractTo|Writeable|Optional. If specified, the stream to extract the current item into.|
 
-## Notes
+## Remarks
 Advances to the next file in the archive. If there are no more files then this method returns False. If a file or writeable stream is specified by the parameters then the data is extracted. Pass `Nil` to skip the current item.
 

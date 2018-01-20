@@ -14,7 +14,7 @@
 ## Return value
 Returns `True` if the operation was successful.
 
-## Notes
+## Remarks
 Creates or opens `OutputFile` as a [TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive) and appends the files specified by `ToArchive`.
 
 ## See also

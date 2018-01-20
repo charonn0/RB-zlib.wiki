@@ -20,7 +20,7 @@
 |FileName|String|The name of the file to append to the archive.|
 |FileData|Readable|A readable object that provides the data to be appended under `FileName`.|
 
-## Notes
+## Remarks
 Appends a file to the archive.
 
 ## See also

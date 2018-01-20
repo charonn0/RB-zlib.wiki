@@ -15,7 +15,7 @@
 ## Return value
 Returns `True` if the operation was successful.
 
-## Notes
+## Remarks
 Creates the `OutputFile` as a [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive) and appends the files specified by `ToArchive`.
 
 NOTE: This function currently does not create valid zip files. Some archivers will still be able to read the resulting archive, including this project's unzip features. This will be fixed before long.

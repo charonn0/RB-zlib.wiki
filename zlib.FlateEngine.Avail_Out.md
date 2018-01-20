@@ -5,5 +5,5 @@
  Function Avail_In() As UInt32
 ```
 
-## Notes
+## Remarks
 Returns the number of available bytes in the output.

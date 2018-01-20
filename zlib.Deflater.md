@@ -5,7 +5,7 @@
  Protected Class Deflater
 ```
 
-## Notes
+## Remarks
 This class performs compression of a stream. If you don't need low-level control over the compression process then the easier to use [ZStream class](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) should be preferred.
 
 ## Methods

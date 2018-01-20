@@ -5,5 +5,5 @@
  Sub Close()
 ```
 
-## Notes
+## Remarks
 Closes the stream. Any pending compressed output will be flushed.

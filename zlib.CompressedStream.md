@@ -6,7 +6,7 @@
  Aggregates Readable, Writeable
 ```
 
-## Notes
+## Remarks
 This represents a compression stream. 
 
 ## Methods

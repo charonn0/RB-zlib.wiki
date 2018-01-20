@@ -5,7 +5,7 @@
  Private Class FlateEngine
 ```
 
-## Notes
+## Remarks
 This class is the superclass of [`Inflater`](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater) and [`Deflater`](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).
 
 ## Methods

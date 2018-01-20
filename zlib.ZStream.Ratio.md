@@ -5,6 +5,6 @@
  Dim Ratio As Single
  ```
 
-## Notes
+## Remarks
 Gets the compression ratio so far for the stream. For example, a compression ratio of `50.0` means that the compressed stream is 50% the size of the uncompressed stream.
 

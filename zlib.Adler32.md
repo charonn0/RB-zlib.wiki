@@ -15,7 +15,7 @@
 ## Return value
 The checksum value. You may pass this value as `LastAdler` on a subsequent call to continue processing.
 
-## Notes
+## Remarks
 This function computes an [Adler32](https://en.wikipedia.org/wiki/Adler-32) checksum. You may continue processing from a previous call by passing the return value as `LastAdler`.
 
 For example:

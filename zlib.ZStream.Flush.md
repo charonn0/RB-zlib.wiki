@@ -6,7 +6,7 @@
  Sub Flush(Flushing As Integer)
 ```
 
-## Notes
+## Remarks
 Flushes the compression stream according to the `Flushing` parameter. If called on the `Writeable` interface then `Z_SYNC_FLUSH` is used as the `Flushing` parameter.
 
 The `Flushing` parameter may be one of the following:

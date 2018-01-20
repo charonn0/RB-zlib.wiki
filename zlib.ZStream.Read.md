@@ -14,7 +14,7 @@
 ## Return value
 The decompressed data. 
 
-## Notes
+## Remarks
 This method reads from the compressed stream. 
 
 If [`BufferedReading`](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading) is `True` (the default) then this method will read as many compressed bytes as are necessary  to produce exactly `count` decompressed bytes (or until [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF) if there are fewer than `count` decompressed bytes remaining in the stream). 

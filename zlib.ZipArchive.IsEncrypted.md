@@ -5,5 +5,5 @@
  Dim IsEncrypted As Boolean
 ```
 
-## Notes
+## Remarks
 Read-only, the archive's encryption status.

@@ -10,7 +10,7 @@
 |----|----|-------|
 |TARStream|BinaryStream|A stream containing TAR data.|
 
-## Notes
+## Remarks
 Creates a new instance of TapeArchive using the stream specified as `TarStream` as the archive.
 
 ## See also

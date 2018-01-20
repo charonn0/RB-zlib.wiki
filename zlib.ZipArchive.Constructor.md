@@ -10,7 +10,7 @@
 |----|----|-------|
 |ArchiveStream|BinaryStream|A stream containing zip data.|
 
-## Notes
+## Remarks
 Creates a new instance of ZipArchive using the stream specified as `ZipStream` as the archive. 
 
 ## See also

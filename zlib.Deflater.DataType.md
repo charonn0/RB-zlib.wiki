@@ -5,5 +5,5 @@
  Dim DataType As UInt32
  ```
 
-## Notes
+## Remarks
 zlib's best guess about the data type: binary or text.

@@ -5,7 +5,7 @@
  Function Inflate(Data As MemoryBlock) As MemoryBlock
  Function Inflate(ReadFrom As Readable, WriteTo As Writeable, ReadCount As Integer = -1) As Boolean
 ```
-## Notes
+## Remarks
 There are two versions of this method:
 
 ### `Inflate(MemoryBlock) As MemoryBlock`

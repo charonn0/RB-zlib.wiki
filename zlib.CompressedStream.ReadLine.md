@@ -14,5 +14,5 @@
 ## Return value
 The next line of decompressed text, including the EOL sequence.
 
-## Notes
+## Remarks
 Reads one line of decompressed text from the compressed stream. 

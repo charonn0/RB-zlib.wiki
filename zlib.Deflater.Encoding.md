@@ -5,5 +5,5 @@
  Dim Encoding As Integer
  ```
 
-## Notes
+## Remarks
 Gets the compression encoding (gzip, deflate, etc.) for the stream. 

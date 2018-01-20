@@ -23,7 +23,7 @@
 ## Return value
 Returns `True` if there were no errors writing to a `Writeable` or FolderItem; or, a `MemoryBlock` containing the compressed data.
 
-## Notes
+## Remarks
 Compresses data from the `Source` argument into the `Destination` argument using GZip; methods without a `Destination` argument return the compressed data instead.
 
 ## See also

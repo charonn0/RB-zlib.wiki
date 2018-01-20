@@ -10,5 +10,5 @@
 |----|----|-------|
 |Index|Integer|Optional. If specified, the archive index to start with.|
 
-## Notes
+## Remarks
 Resets the archive and moves the current index to the first entry or the entry specified by the Index parameter.

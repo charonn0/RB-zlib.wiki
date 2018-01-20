@@ -15,7 +15,7 @@
 ## Return value
 The decompressed data.
 
-## Notes
+## Remarks
 Decompresses the passed MemoryBlock. 
 
 If the decompressed size is known it may be passed as `ExpandedSize`. If `ExpandedSize` is not set then the decompression operation will be repeated with progressively larger output buffers until it succeeds.

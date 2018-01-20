@@ -5,7 +5,7 @@
  Protected Class ZipArchive
 ```
 
-## Notes
+## Remarks
 This class represents a Zip archive (.zip) file. You can use this class to enumerate and extract zip archives.
 
 ## Methods

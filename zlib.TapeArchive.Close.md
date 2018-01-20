@@ -4,5 +4,5 @@
 ```vbnet 
  Sub Close()
 ```
-## Notes
+## Remarks
 Flushes all changes and closes the archive.

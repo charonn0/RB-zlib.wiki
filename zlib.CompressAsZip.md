@@ -14,7 +14,7 @@
 ## Return value
 The resulting zip file, or `Nil` on error.
 
-## Notes
+## Remarks
 Compresses a directory into a zip file, including all subdirectories and files.
 
 ## See also

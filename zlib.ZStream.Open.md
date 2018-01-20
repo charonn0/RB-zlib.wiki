@@ -15,7 +15,7 @@
 ## Return value
 A new instance of ZStream, or Nil on error
 
-## Notes
+## Remarks
 Opens an existing compressed file or readable stream for decompression.
 
 ## See also

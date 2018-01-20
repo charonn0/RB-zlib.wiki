@@ -14,7 +14,7 @@
 ## Return value
 The decompressed data.
 
-## Notes
+## Remarks
 Reads `count` decompressed bytes from the compressed stream.
 
 ## See also

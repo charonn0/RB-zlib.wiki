@@ -5,5 +5,5 @@
  Dim ValidateChecksums As Boolean
 ```
 
-## Notes
+## Remarks
 If `True` (default), then the CRC32 checksum of file entries will validated during extraction.

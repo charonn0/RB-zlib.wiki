@@ -5,7 +5,7 @@
  Function CompressBound(DataLength As UInt32) As UInt32
 ```
 
-## Notes
+## Remarks
 Computes the upper bound of the compressed size after deflation of `DataLength` bytes. This allows you to determine the maximum number of bytes that the algorithm *might* produce in a worst-case scenario. 
 
 ## See also

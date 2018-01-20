@@ -5,5 +5,5 @@
  Dim ValidateChecksums As Boolean
 ```
 
-## Notes
+## Remarks
 If `True` then extraction will fail if the TAR checksum doesn't match.

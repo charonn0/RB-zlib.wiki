@@ -5,7 +5,7 @@
  Protected Class TapeArchive
 ```
 
-## Notes
+## Remarks
 This class represents a Tape Archive (.tar) file. You can use this class to create, enumerate, and extract tape archives.
 
 ## Methods
