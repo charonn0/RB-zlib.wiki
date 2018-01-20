@@ -14,7 +14,7 @@
 |ExtractTo|FolderItem|The local file to extract the current item into.|
 |Overwrite|Boolean|If `True`, existing local files will be overwritten.|
 
-### `MoveNext(Readable)`
+### `MoveNext(Writeable)`
 
 |Name|Type|Comment|
 |----|----|-------|
