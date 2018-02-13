@@ -25,9 +25,9 @@ The zip archive format does not forbid having two or more entries with identical
 
 ## Example
 ```vbnet
-  Dim zip As FolderItem = GetOpenFolderItem("") ' a zip archive file
-  Dim out As FolderItem = SelectFolder() ' the folder to extract into
-  Dim list() As FolderItem = zlib.ReadZip(zip, out)
+  Dim src As FolderItem = GetOpenFolderItem("") ' a zip archive file
+  Dim dst As FolderItem = SelectFolder() ' the folder to extract into
+  Dim list() As FolderItem = zlib.ReadZip(src, dst)
 ```
 
 ## See also
