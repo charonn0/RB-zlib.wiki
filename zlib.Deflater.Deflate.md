@@ -6,6 +6,22 @@
  Function Deflate(ReadFrom As Readable, WriteTo As Writeable, Flushing As Integer = zlib.Z_NO_FLUSH, ReadCount As Integer = -1) As Boolean
 ```
 
+## Parameters
+### `Deflate(MemoryBlock, Integer)`
+|Name|Type|Comment|
+|----|----|-------|
+|Data|`MemoryBlock`|The next chuck of data to compress.|
+|Flushing|`Integer`|Optional. If specified, whether (and how) pending output should be flushed.|
+
+### `Deflate(Readable, Writeable, Integer, Integer)`
+|Name|Type|Comment|
+|----|----|-------|
+|ReadFrom|[`Readable`](http://docs.xojo.com/index.php/Readable)|The stream from which to read uncompressed data.|
+|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|The stream to which compressed data will be written.|
+|Flushing|`Integer`|Optional. If specified, whether (and how) pending output should be flushed.|
+|ReadCount|`Integer`|Optional. If specified, the number of uncompressed bytes to read.|
+
+
 ## Remarks
 There are two versions of this method:
 
