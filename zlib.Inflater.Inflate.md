@@ -5,6 +5,20 @@
  Function Inflate(Data As MemoryBlock) As MemoryBlock
  Function Inflate(ReadFrom As Readable, WriteTo As Writeable, ReadCount As Integer = -1) As Boolean
 ```
+
+## Parameters
+### `Inflate(MemoryBlock)`
+|Name|Type|Comment|
+|----|----|-------|
+|Data|`MemoryBlock`|The next chuck of compressed data to decompress.|
+
+### `Inflate(Readable, Writeable, Integer)`
+|Name|Type|Comment|
+|----|----|-------|
+|ReadFrom|[`Readable`](http://docs.xojo.com/index.php/Readable)|The stream from which to read compressed data.|
+|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|The stream to which decompressed data will be written.|
+|ReadCount|`Integer`|Optional. If specified, the number of compressed bytes to read.|
+
 ## Remarks
 There are two versions of this method:
 
