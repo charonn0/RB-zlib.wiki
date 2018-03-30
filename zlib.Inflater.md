@@ -15,6 +15,7 @@ This class performs decompression of a `deflate` stream. If you don't need low-l
 * [Inflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Inflate)
 * [IsOpen](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.LastError)
+* [SyncToNextFlush](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.SyncToNextFlush)
 * [Total_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_In)
 * [Total_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_Out)
 
