@@ -18,3 +18,4 @@ This method reads compressed bytes from the input BinaryStream until a possible 
 
 ## See also
 * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).[SyncToNextFlush](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.SyncToNextFlush)
+* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
