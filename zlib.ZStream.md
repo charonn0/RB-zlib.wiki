@@ -27,6 +27,7 @@ This class implements the [CompressedStream](https://github.com/charonn0/RB-zlib
 * [ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
 * [ReadError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadError)
 * [ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadLine)
+* [Sync](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Sync)
 * [Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
 * [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteError)
 * [WriteLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteLine)
