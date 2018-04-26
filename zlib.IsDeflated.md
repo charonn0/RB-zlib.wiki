@@ -6,12 +6,19 @@
 ```
 
 ## Parameters
+
+### `IsDeflated(FolderItem) As Boolean`
 |Name|Type|Comment|
 |----|----|-------|
 |TargetFile|FolderItem|The file to examine|
 
+### `IsDeflated(MemoryBlock) As Boolean`
+|Name|Type|Comment|
+|----|----|-------|
+|Target|MemoryBlock|The memory to examine|
+
 ## Return value
-Returns `True` if the file is likely deflated.
+Returns `True` if the file/memory is likely deflated.
 
 ## See also
 * [zlib.IsGZipped](https://github.com/charonn0/RB-zlib/wiki/zlib.IsGZipped)
