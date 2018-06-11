@@ -11,7 +11,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |CompressionLevel|Integer|Optional. The compression level for the output. Valid levels are `0` (none), or `1`(fast) to `9`(best)|
-|CompressionStrategy|Integer|Optional. The compression strategy for the output.|
+|[CompressionStrategy](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Strategy)|Integer|Optional. The compression strategy for the output.|
 |Encoding|Integer|Optional. The type of compression.|
 |MemoryLevel|Integer|Optional. The memory level.|
 

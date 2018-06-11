@@ -11,7 +11,7 @@
 |OutputFile|FolderItem|Compressed data will be written to this file|
 |Append|Boolean|Optional. If `True` data will be appended to an existing `OutputFile`. If `False` (default) then an existing `OutputFile` is overwritten|
 |CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
-|CompressionStrategy|Integer|Optional. The compression strategy for the stream.|
+|[CompressionStrategy](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Strategy)|Integer|Optional. The compression strategy for the stream.|
 
 ## Remarks
 Creates a new gzip file and opens it for writing. 
