@@ -27,3 +27,4 @@
     * [Uncompress](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress)
     * [Version](https://github.com/charonn0/RB-zlib/wiki/zlib.Version)
     * [WriteTar](https://github.com/charonn0/RB-zlib/wiki/zlib.WriteTar)
+    * [WriteZip](https://github.com/charonn0/RB-zlib/wiki/zlib.WriteZip)
