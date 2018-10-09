@@ -80,5 +80,14 @@ If you already know the index of the file you want, you can use the [Reset](http
   If Not zip.MoveNext(extractto, True) And zip.LastError <> zlib.ERR_END_ARCHIVE Then MsgBox("Extract error!")
   zip.Close
 ```
+
+### Zip a directory
+This example creates a new zip archive by recursively compressing a directory structure:
+```vbnet
+  Dim zipfile As FolderItem = GetSaveFolderItem(FileTypes1.ApplicationZip, "") ' the zip file
+  Dim target As FolderItem = SelectFolder() '  the target folder
+  If Not zlib.ZipArchive.Create(zipfile, target) Then MsgBox("Zip error!")
+```
+
 ## See also
 * [zlib.ReadZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadZip)
