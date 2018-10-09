@@ -29,3 +29,5 @@
 ## Remarks
 Creates a new zip archive, optionally preserving the directory structure.
 
+## See also
+* [zlib.WriteZip](https://github.com/charonn0/RB-zlib/wiki/zlib.WriteZip)
