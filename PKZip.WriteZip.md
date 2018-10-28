@@ -1,28 +1,43 @@
-# [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).ZipWriter
+# [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).WriteZip
 
-## Class Declaration
+## Method Signatures
 ```vbnet
- Protected Class ZipWriter
+ Protected Function WriteZip(ToArchive() As FolderItem, OutputFile As FolderItem, RelativeRoot As FolderItem, Overwrite As Boolean = False, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As Boolean
+ Protected Function WriteZip(ToArchive As FolderItem, OutputFile As FolderItem, Overwrite As Boolean = False, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As Boolean
 ```
 
+## Parameters
+### `WriteZip(FolderItem(), FolderItem)`
+|Name|Type|Comment|
+|----|----|-------|
+|ToArchive|FolderItem array|A list of files and folders to be archived.|
+|OutputFile|FolderItem|The archive file.|
+|RelativeRoot|FolderItem|Optional. The root of the directory structure to recreate in the archive.|
+|Overwrite|Boolean|Optional. If `True` then the `OutputFile` is overwritten if it exists.|
+|CompressionLevel|Integer|Optional. A number between 1 and 9 controlling how aggressive the compression should be (or `0` for no compression).|
+
+
+### `WriteZip(FolderItem, FolderItem)`
+|Name|Type|Comment|
+|----|----|-------|
+|ToArchive|FolderItem|The directory to be recursively archived.|
+|OutputFile|FolderItem|The archive file.|
+|Overwrite|Boolean|Optional. If `True` then the `OutputFile` is overwritten if it exists.|
+|CompressionLevel|Integer|Optional. A number between 1 and 9 controlling how aggressive the compression should be (or `0` for no compression).|
+
+## Return value
+Returns `True` if the operation was successful.
+
 ## Remarks
-This class is used to create zip archives.
+Creates the `OutputFile` as a Zip archive containing the files specified by `ToArchive`.
 
-## Methods
-* [AppendDirectory](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.AppendDirectory)
-* [AppendEntry](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.AppendEntry)
-* [Commit](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.Commit)
-* [Constructor](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.Constructor)
-* [DeleteEntry](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.DeleteEntry)
-* [LastError](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.LastError)
-* [SetEntryComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryComment)
-* [SetEntryComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryComment)
-* [SetEntryCompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionLevel)
-* [SetEntryCompressionMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionMethod)
-* [SetEntryExtraData](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryExtraData)
-* [SetEntryModificationDate](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryModificationDate)
+## Example
+This example creates a new zip archive by recursively compressing a directory structure:
+```vbnet
+  Dim zipfile As FolderItem = GetSaveFolderItem(FileTypes1.ApplicationZip, "") ' the zip file
+  Dim target As FolderItem = SelectFolder() '  the target folder
+  If Not PKZip.WriteZip(target, zipfile) Then MsgBox("Zip error!")
+```
 
-
-## Properties
-* [ArchiveComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.ArchiveComment)
-* [CompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.CompressionLevel)
+## See also
+* [PKZip.ReadZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ReadZip)
