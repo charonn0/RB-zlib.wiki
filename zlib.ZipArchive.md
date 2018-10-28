@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).ZipArchive
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).ZipArchive ([Deprecated](https://github.com/charonn0/RB-zlib/wiki/PKZip))
 
 ## Class Declaration
 ```vbnet
@@ -6,6 +6,8 @@
 ```
 
 ## Remarks
+This class has been deprecated in favor of the [PKZip module](https://github.com/charonn0/RB-zlib/wiki/PKZip).
+
 This class represents a Zip archive (.zip) file. You can use this class to enumerate and extract zip archives.
 
 ## Methods
