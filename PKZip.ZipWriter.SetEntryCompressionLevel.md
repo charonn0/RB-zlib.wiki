@@ -1,0 +1,15 @@
+# [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter).SetEntryCompressionLevel
+
+## Method Signature
+```vbnet 
+ Sub SetEntryCompressionLevel(Path As String, CompressionLevel As Integer)
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Path|String|The entry to modify.|
+|CompressionLevel|Integer|The compression level to use on the entry.|
+
+## Remarks
+Sets the compression level to use on the current entry. 0=none; 1=fastest; 9=best.
