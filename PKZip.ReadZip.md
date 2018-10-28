@@ -21,7 +21,7 @@ This method extracts the specified zip archive into the output directory. The di
 
 If `Overwrite` is `False` and an existing _file_ is encountered then an IOException will be raised. Otherwise, the file will be overwritten
 
-The zip archive format does not forbid having two or more entries with identical names. If `Overwrite` is `False` (the default), then an IOException will be raised when a duplicate entry is encountered. If `Overwrite` is `True` then no exception is raised and each subsequent duplicate overwrites the previous one. To correctly process an archive with duplicate entries use the [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipArchive) class.
+The zip archive format does not forbid having two or more entries with identical names. If `Overwrite` is `False` (the default), then an IOException will be raised when a duplicate entry is encountered. If `Overwrite` is `True` then no exception is raised and each subsequent duplicate overwrites the previous one. To correctly process an archive with duplicate entries use the [ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader) class.
 
 ## Example
 ```vbnet
