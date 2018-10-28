@@ -5,7 +5,7 @@
     * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
     * [GZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream)
     * [TapeArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.TapeArchive)
-    * [ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive)
+    * [~ZipArchive~](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive)->[PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip)
     * [**ZStream**](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream)
   * Methods
     * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
@@ -28,3 +28,13 @@
     * [Version](https://github.com/charonn0/RB-zlib/wiki/zlib.Version)
     * [WriteTar](https://github.com/charonn0/RB-zlib/wiki/zlib.WriteTar)
     * [WriteZip](https://github.com/charonn0/RB-zlib/wiki/zlib.WriteZip)
+* [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip)
+  * Classes
+    * [ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader)
+    * [ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter)
+  * Methods
+    * [ListZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ListZip)
+    * [ReadZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ReadZip)
+    * [RepairZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.RepairZip)
+    * [TestZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.TestZip)
+    * [WriteZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.WriteZip)
