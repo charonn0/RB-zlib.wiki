@@ -16,7 +16,6 @@ This class is used to create zip archives.
 * [DeleteEntry](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.DeleteEntry)
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.LastError)
 * [SetEntryComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryComment)
-* [SetEntryComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryComment)
 * [SetEntryCompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionLevel)
 * [SetEntryCompressionMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionMethod)
 * [SetEntryExtraData](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryExtraData)
