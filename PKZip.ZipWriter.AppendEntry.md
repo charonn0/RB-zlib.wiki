@@ -23,7 +23,7 @@
 |ModifyDate|Date|Optional. The modification date of the entry.|
 
 ## Return value
-Returns the path of the directory within the archive.
+When given a `FolderItem` to append, this method returns the path of the item within the archive.
 
 ## Remarks
 Appends a file or directory to the archive.
