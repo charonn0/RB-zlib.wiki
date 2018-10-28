@@ -1,21 +1,28 @@
-# [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).ListZip
+# [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).ZipWriter
 
-## Method Signature
+## Class Declaration
 ```vbnet
- Protected Function ListZip(ZipFile As FolderItem) As String()
+ Protected Class ZipWriter
 ```
 
-## Parameters
-|Name|Type|Comment|
-|----|----|-------|
-|ZipFile|FolderItem|The archive file to read|
-
-## Return value
-An array of zero or more strings corresponding to the path & name of all files and directories in the zip archive.
-
 ## Remarks
-This method enumerates the specified zip archive and returns a list of file paths.
+This class is used to create zip archives.
 
-## See also
-* [PKZip.ReadZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ReadZip)
-* [PKZip.ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader)
+## Methods
+* [AppendDirectory](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.AppendDirectory)
+* [AppendEntry](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.AppendEntry)
+* [Commit](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.Commit)
+* [Constructor](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.Constructor)
+* [DeleteEntry](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.DeleteEntry)
+* [LastError](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.LastError)
+* [SetEntryComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryComment)
+* [SetEntryComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryComment)
+* [SetEntryCompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionLevel)
+* [SetEntryCompressionMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionMethod)
+* [SetEntryExtraData](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryExtraData)
+* [SetEntryModificationDate](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryModificationDate)
+
+
+## Properties
+* [ArchiveComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.ArchiveComment)
+* [CompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.CompressionLevel)
