@@ -25,3 +25,6 @@ This class is used to extract, test, and repair zip archives.
 * [CurrentSize](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentSize)
 * [CurrentUncompressedSize](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentUncompressedSize)
 * [ValidateChecksums](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.ValidateChecksums)
+
+## Shared Methods
+* [RepairZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.RepairZip)
