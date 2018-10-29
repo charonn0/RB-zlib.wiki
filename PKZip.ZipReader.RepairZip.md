@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet
- Protected Function RepairZip(ZipFile As FolderItem, RecoveryFile As FolderItem, Optional LogFile As FolderItem) As Boolean
+ Protected Shared Function RepairZip(ZipFile As FolderItem, RecoveryFile As FolderItem, Optional LogFile As FolderItem) As Boolean
 ```
 
 ## Parameters
