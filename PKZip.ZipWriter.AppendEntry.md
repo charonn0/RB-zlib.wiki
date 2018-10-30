@@ -4,6 +4,7 @@
 ```vbnet 
  Function AppendEntry(Entry As FolderItem, Optional RelativeRoot As FolderItem) As String
  Sub AppendEntry(Path As String, Data As Readable, Length As UInt32, ModifyDate As Date = Nil)
+ Sub AppendEntry(Path As String, Data As MemoryBlock, ModifyDate As Date = Nil)
 ```
 
 ## Parameters
@@ -20,6 +21,13 @@
 |Path|String|The archive path of the entry.|
 |Data|Readable|The stream to read file data from.|
 |Length|UInt32|The number of bytes to read from `Data`.|
+|ModifyDate|Date|Optional. The modification date of the entry.|
+
+### `AppendEntry(String, MemoryBlock, Date)`
+|Name|Type|Comment|
+|----|----|-------|
+|Path|String|The archive path of the entry.|
+|Data|MemoryBlock|The file data.|
 |ModifyDate|Date|Optional. The modification date of the entry.|
 
 ## Return value
