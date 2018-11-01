@@ -2,17 +2,16 @@
 
 ## Method Signature
 ```vbnet 
- Function AppendDirectory(Entry As FolderItem, Recursive As Boolean = True) As String
+ Sub AppendDirectory(Entry As FolderItem, RelativeRoot As FolderItem = Nil)
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Entry|FolderItem|The directory to append to the archive.|
-|Recursive|Boolean|Optional. If `True`, then sub-directories and files within the `Entry` directory will be appended too.|
-
-## Return value
-Returns the path of the directory within the archive.
+|RelativeRoot|FolderItem|Optional. The root directory of the archive (see remarks).|
 
 ## Remarks
 Appends a directory structure to the archive.
+
+The `RelativeRoot` parameter is used to generate file paths within the archive. If this parameter is `Nil` then the root directory of the archive is used (i.e. the contents of the `Entry` directory are put into the root instead of a new subdirectory.)
