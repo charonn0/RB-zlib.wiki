@@ -6,7 +6,28 @@
 ```
 
 ## Remarks
-This class is used to extract, test, and repair zip archives.
+This class reads a Zip archive. To create a new instance pass a MemoryBlock, BinaryStream, or FolderItem containing the archive to the `Constructor` method. The archive is processed one entry at a time, from the first entry to the last.
+
+Create a new instance, and access the "Current*" properties to read metadata of the current item in the archive.
+
+Call the `MoveNext` method to process the current item and then advance the selection to the next item in the archive. `MoveNext` will return True until an error occurs; note that this includes the end of the archive, so check `LastError` for details.
+
+### Example
+This example extracts a single file from an archive:
+```vbnet
+  Dim zipfile As FolderItem = GetOpenFolderItem("")
+  Dim zip As New PKZip.ZipReader(zipfile)
+  Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")
+  Dim output As BinaryStream = BinaryStream.Create(outputfile)
+  Do 
+    If zip.CurrentName = "path/to/the/file.txt" Then
+      Call zip.MoveNext(output)
+      Exit Do
+    End If
+  Loop Until Not zip.MoveNext(Nil)
+  output.Close
+  zip.Close
+```
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Close)
@@ -14,7 +35,6 @@ This class is used to extract, test, and repair zip archives.
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.LastError)
 * [MoveNext](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.MoveNext)
 * [Reset](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Reset)
-
 
 ## Properties
 * [ArchiveComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.ArchiveComment)
