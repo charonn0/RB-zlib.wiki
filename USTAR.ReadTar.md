@@ -1,21 +1,19 @@
-# [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).WriteTar
+# [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).ReadTar
 
 ## Method Signature
 ```vbnet
- Protected Function WriteTar(ToArchive() As FolderItem, OutputFile As FolderItem) As Boolean
+ Protected Function ReadTar(TarFile As FolderItem, ExtractTo As FolderItem, Overwrite As Boolean = False) As FolderItem()
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|ToArchive|FolderItem array|A list of files to be appended to the archive|
-|OutputFile|FolderItem|The archive file to which files should be appended.|
+|TarFile|FolderItem|The archive file to read|
+|ExtractTo|FolderItem|The directory to extract into|
+|Overwrite|Boolean|Optional. If `True`, the the the `ExtractTo` file is overwritten if it exists.|
 
 ## Return value
-Returns `True` if the operation was successful.
-
-## Remarks
-Creates a tape archive of the`ToArchive` array and writes it to the `OutputFile`.
+Returns an array of FolderItems corresponding to the extracted files.
 
 ## See also
-* [USTAR.ReadTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.ReadTar)
+* [USTAR.WriteTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.WriteTar)
