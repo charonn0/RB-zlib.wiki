@@ -1,0 +1,47 @@
+# [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).TarReader
+
+## Class Declaration
+```vbnet
+ Protected Class TarReader
+```
+
+## Remarks
+This class reads a tape archive. To create a new instance pass a `Readable` object containing the archive to the `Constructor` method. The archive is processed one entry at a time, from the first entry to the last.
+
+Create a new instance, and access the "Current*" properties to read metadata of the current item in the archive.
+
+Call the `MoveNext` method to process the current item and then advance the selection to the next item in the archive. `MoveNext` will return True until an error occurs; note that this includes the end of the archive, so check `LastError` for details.
+
+### Example
+This example extracts a single file from an archive:
+```vbnet
+  Dim tarfile As FolderItem = GetOpenFolderItem("")
+  Dim ts As BinaryStream = BinaryStream.Open(tarfile)
+  Dim tar As New USTAR.TarReader(ts)
+  Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")
+  Dim output As BinaryStream = BinaryStream.Create(outputfile)
+  Do 
+    If tar.CurrentName = "path/to/the/file.txt" Then
+      Call tar.MoveNext(output)
+      Exit Do
+    End If
+  Loop Until Not tar.MoveNext(Nil)
+  output.Close
+  tar.Close
+```
+
+## Methods
+* [Close](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.Close)
+* [Constructor](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.Constructor)
+* [LastError](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.LastError)
+* [MoveNext](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.MoveNext)
+
+## Properties
+* [CurrentChecksum](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentChecksum)
+* [CurrentFileSize](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentFileSize)
+* [CurrentGroup](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentGroup)
+* [CurrentMode](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentMode)
+* [CurrentModificationDate](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentModificationDate)
+* [CurrentName](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentName)
+* [CurrentOwner](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentOwner)
+* [CurrentType](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentType)
