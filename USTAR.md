@@ -17,5 +17,4 @@ Contains all methods, properties, classes, etc. relating to tape archives.
 ##  Methods
 
 * [ReadTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.ReadTar)
-* [RepairTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.RepairTar)
 * [WriteTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.WriteTar)
