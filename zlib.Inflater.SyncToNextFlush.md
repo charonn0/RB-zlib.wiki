@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet 
- Function SyncToNextFlush(ReadFrom As Readable, MaxCount As Integer = - 1) As Boolean
+ Function SyncToNextFlush(ReadFrom As Readable, MaxCount As Integer = -1) As Boolean
 ```
 
 ## Parameters
