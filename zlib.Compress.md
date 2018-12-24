@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Compress
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Compress ([Deprecated](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate))
 
 ## Method Signature
 ```vbnet
@@ -16,6 +16,8 @@
 The compressed data.
 
 ## Remarks
+This method has been deprecated in favor of the [zlib.Deflate](https://github.com/charonn0/RB-zlib/wiki/PKZip) method.
+
 Compresses the passed MemoryBlock. 
 
 ## See also
