@@ -1,5 +1,5 @@
 ## [Overview](https://github.com/charonn0/RB-zlib/wiki)
-* [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib) module
+* [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib)
   * Classes
     * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
     * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
@@ -20,10 +20,8 @@
     * [IsGZipped](https://github.com/charonn0/RB-zlib/wiki/zlib.IsGZipped)
     * [Uncompress](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress)
     * [Version](https://github.com/charonn0/RB-zlib/wiki/zlib.Version)
-
 ***
-
-* [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip) module (Zip archives) 
+* [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip) (Zip archives) 
   * Classes
     * [ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader)
     * [ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter)
@@ -34,10 +32,8 @@
     * [RepairZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.RepairZip)
     * [TestZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.TestZip)
     * [WriteZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.WriteZip)
-
 ***
-
-* [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR) module (TAR archives)
+* [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR) (TAR archives)
   * Classes
     * [TarReader](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader)
     * [TarWriter](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter)
