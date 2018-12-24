@@ -8,7 +8,6 @@
   * Methods
     * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
     * [Adler32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32Combine)
-    * [Compress](https://github.com/charonn0/RB-zlib/wiki/zlib.Compress)
     * [CRC32](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32)
     * [CRC32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.CRC32Combine)
     * [**Deflate**](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate)
@@ -18,7 +17,6 @@
     * [IsAvailable](https://github.com/charonn0/RB-zlib/wiki/zlib.IsAvailable)
     * [IsDeflated](https://github.com/charonn0/RB-zlib/wiki/zlib.IsDeflated)
     * [IsGZipped](https://github.com/charonn0/RB-zlib/wiki/zlib.IsGZipped)
-    * [Uncompress](https://github.com/charonn0/RB-zlib/wiki/zlib.Uncompress)
     * [Version](https://github.com/charonn0/RB-zlib/wiki/zlib.Version)
 ***
 * [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip) (Zip archives) 
