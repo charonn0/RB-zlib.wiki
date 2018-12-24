@@ -16,7 +16,7 @@
 The compressed data.
 
 ## Remarks
-This method has been deprecated in favor of the [zlib.Deflate](https://github.com/charonn0/RB-zlib/wiki/PKZip) method.
+This method has been deprecated in favor of the [zlib.Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate) method.
 
 Compresses the passed MemoryBlock. 
 
