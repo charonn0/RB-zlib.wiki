@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Uncompress
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Uncompress ([Deprecated](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflate))
 
 ## Method Signature
 ```vbnet
@@ -16,6 +16,8 @@
 The decompressed data.
 
 ## Remarks
+This method has been deprecated in favor of the [zlib.Inflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflate) method.
+
 Decompresses the passed MemoryBlock. 
 
 If the decompressed size is known it may be passed as `ExpandedSize`. If `ExpandedSize` is not set then the decompression operation will be repeated with progressively larger output buffers until it succeeds.
