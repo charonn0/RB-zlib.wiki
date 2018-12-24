@@ -16,6 +16,7 @@ Contains all methods, properties, classes, etc. relating to zip archives.
 
 ##  Methods
 
+* [IsZipped](https://github.com/charonn0/RB-zlib/wiki/PKZip.IsZipped)
 * [ListZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ListZip)
 * [ReadZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ReadZip)
 * [RepairZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.RepairZip)
