@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).IsZipped
+# [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).IsZipped
 
 ## Method Signature
 ```vbnet
@@ -14,5 +14,5 @@
 Returns `True` if the file is likely a Zip archive.
 
 ## See also
-* [zlib.ReadZip](https://github.com/charonn0/RB-zlib/wiki/zlib.ReadZip)
-* [zlib.ZipArchive](https://github.com/charonn0/RB-zlib/wiki/zlib.ZipArchive)
+* [PKZip.ReadZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ReadZip)
+* [PKZip.ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader)
