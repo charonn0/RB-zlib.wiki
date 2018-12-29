@@ -38,3 +38,4 @@ Create a new instance, and then use the `AppendDirectory` and/or `AppendEntry` m
 ## Properties
 * [ArchiveComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.ArchiveComment)
 * [CompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.CompressionLevel)
+* [CompressionMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.CompressionMethod)
