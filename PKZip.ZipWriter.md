@@ -11,9 +11,9 @@ This class is used to create zip archives.
 Create a new instance, and then use the `AppendDirectory` and/or `AppendEntry` methods to build the archive. When ready, call the `Commit` method to generate the archive and write it to a file or memory stream.
 
 ### Limitations
-The zip file format limits archives to 4GB, both overall and for individual compressed files. 
+The zip file format limits archives to 4GB, both overall and for individual compressed files. File names, including the path, are limited to 65535 bytes.
 
-It also limits the number of files in a single archive to 65535, however this class does not enforce the limit. Most zip readers (including the [ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader) class) ignore this limit and can handle archives with any number of files.
+The number of files in a single archive is technically limited to 65535, however this class does not enforce the limit. Most zip readers (including the [ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader) class) ignore this limit and can handle archives with any number of files.
 
 ## Example
 ```vbnet
