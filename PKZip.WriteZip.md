@@ -7,7 +7,7 @@
 ```
 
 ## Parameters
-### `WriteZip(FolderItem(), FolderItem)`
+### `WriteZip(FolderItem(), FolderItem, FolderItem, Boolean, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |ToArchive|FolderItem array|A list of files and folders to be archived.|
@@ -17,7 +17,7 @@
 |CompressionLevel|Integer|Optional. A number between 1 and 9 controlling how aggressive the compression should be (or `0` for no compression).|
 
 
-### `WriteZip(FolderItem, FolderItem)`
+### `WriteZip(FolderItem, FolderItem, Boolean, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |ToArchive|FolderItem|The directory to be recursively archived.|
