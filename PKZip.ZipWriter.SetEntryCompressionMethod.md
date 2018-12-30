@@ -12,4 +12,4 @@
 |CompressionMethod|Integer|The compression method to use on the entry.|
 
 ## Remarks
-Sets the compression level to use on the current entry. 0=none; 8=deflate
+Sets the compression level to use on the current entry. This can be `METHOD_NONE`(0) or `METHOD_DEFLATE`(8) (zlib required). Other methods supported by the zip format are not implemented here (see also [RB-bzip2](https://github.com/charonn0/RB-bzip2)).
