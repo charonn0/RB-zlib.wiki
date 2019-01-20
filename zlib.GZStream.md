@@ -6,6 +6,9 @@
  Implements zlib.CompressedStream
 ```
 
+### Note
+This class is not included in the master branch. See the [GZStream branch](https://github.com/charonn0/RB-zlib/tree/GZStream) if you need it.
+
 ## Remarks
 This represents a gzip file. Each instance may be used either for reading(decompression) or writing(compression) but not both. This class permits [seeking](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Position) within gzip files, a feature not available from the otherwise superior [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) class.
 
