@@ -11,7 +11,7 @@
 |Index|Integer|The archive index to start reading at.|
 
 ## Return value
-Returns `True` if extraction succeeded and the next item is ready. The last entry will return `False` and set `ZipReader.LastError` to `ERR_END_ARCHIVE`.
+Returns `True` if the operation succeeded. 
 
 ## Remarks
-Advances to the next entry in the archive. If there are no more entries then this method returns False. If a file or writeable stream is specified by the parameters then the data is extracted. Pass `Nil` to skip the current item.
+This method moves the current selection to the specified index.
