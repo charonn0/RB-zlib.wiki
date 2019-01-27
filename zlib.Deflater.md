@@ -14,7 +14,6 @@ This class performs compression of a stream. If you don't need low-level control
 * [CompressBound](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.CompressBound)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Constructor)
 * [Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Deflate)
-* [IsOpen](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.LastError)
 * [Prime](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Prime)
 * [Reset](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Reset)
@@ -27,6 +26,7 @@ This class performs compression of a stream. If you don't need low-level control
 * [DataType](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.DataType)
 * [Dictionary](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Dictionary)
 * [Encoding](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Encoding)
+* [IsOpen](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
 * [Level](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Level)
 * [Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Strategy)
 
