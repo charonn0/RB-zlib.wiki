@@ -1,8 +1,8 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[FlateEngine](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine).IsOpen
 
-## Method Signature
+## Property declaration
 ```vbnet 
- Function IsOpen() As Boolean
+ Dim IsOpen As Boolean
 ```
 
 ## Remarks
