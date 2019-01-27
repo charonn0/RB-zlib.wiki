@@ -23,6 +23,7 @@ This class implements the [CompressedStream](https://github.com/charonn0/RB-zlib
 * [IsReadable](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsReadable)
 * [IsWriteable](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsWriteable)
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.LastError)
+* [Lookahead](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Lookahead)
 * [Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
 * [ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
 * [ReadError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadError)
