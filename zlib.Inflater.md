@@ -13,7 +13,6 @@ This class performs decompression of a `deflate` stream. If you don't need low-l
 * [Avail_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_Out)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Constructor)
 * [Inflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Inflate)
-* [IsOpen](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.LastError)
 * [SyncToNextFlush](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.SyncToNextFlush)
 * [Total_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_In)
@@ -23,6 +22,7 @@ This class performs decompression of a `deflate` stream. If you don't need low-l
 * [DataType](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.DataType)
 * [Dictionary](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Dictionary)
 * [Encoding](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Encoding)
+* [IsOpen](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
 
 ## Example
 This example gunzips a string:
