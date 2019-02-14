@@ -3,7 +3,7 @@
 ## Class Declaration
 ```vbnet
  Protected Class GZStream
- Implements zlib.CompressedStream
+ Implements Readable,Writeable
 ```
 
 ### Note
@@ -34,6 +34,3 @@ This represents a gzip file. Each instance may be used either for reading(decomp
 ## Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Create)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.GZStream.Open)
-
-## See also
-* [CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream)

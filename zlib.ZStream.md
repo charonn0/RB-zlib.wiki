@@ -3,7 +3,7 @@
 ## Class Declaration
 ```vbnet
  Protected Class ZStream
- Implements zlib.CompressedStream
+ Implements Readable,Writeable
 ```
 
 ## Remarks
@@ -13,7 +13,7 @@ A ZStream has a reference to a `Writeable` object to which all compressed output
 
 Typically, when compressing you only specify the output stream and when decompressing only the input stream. However both may be used simultaneously. This can be useful if you need to read and write both compressed and uncompressed bytes from a single stream (e.g. a zip stream), or to create one end of a (de)compressed "pipe" by using two distinct streams.
 
-This class implements the [CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream), [Readable](http://docs.xojo.com/index.php/Readable), and [Writeable](http://docs.xojo.com/index.php/Writeable) class interfaces.
+This class implements the [Readable](http://docs.xojo.com/index.php/Readable) and [Writeable](http://docs.xojo.com/index.php/Writeable) class interfaces.
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Close)
@@ -57,6 +57,3 @@ This example creates an in-memory compression stream by calling [Constructor(Mem
   compressor.Write("Hello, world!")
   compressor.Close
 ```
-
-## See also
-* [CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream)
