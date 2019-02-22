@@ -14,4 +14,4 @@
 Returns `True` if extraction succeeded and the next item is ready. The last entry will return `False` and set `TarReader.LastError` to `ERR_END_ARCHIVE`.
 
 ## Remarks
-Advances to the next entry in the archive. If there are no more entries then this method returns False. If a file or writeable stream is specified by the parameters then the data is extracted. Pass `Nil` to skip the current item.
+Advances to the next entry in the archive. If there are no more entries then this method returns False. If a non-Nil writeable stream is specified by the parameters then the data is extracted. Pass `Nil` to skip the current item.
