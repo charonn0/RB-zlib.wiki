@@ -32,7 +32,6 @@ The number of files in a single archive is technically limited to 65535, however
 * [Commit](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.Commit)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.Constructor)
 * [DeleteEntry](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.DeleteEntry)
-* [LastError](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.LastError)
 * [SetEntryComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryComment)
 * [SetEntryCompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionLevel)
 * [SetEntryCompressionMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionMethod)
