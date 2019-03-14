@@ -32,6 +32,7 @@ This example extracts a single file from an archive:
 ## Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Close)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Constructor)
+* [Count](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Count)
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.LastError)
 * [MoveNext](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.MoveNext)
 * [Reset](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Reset)
