@@ -12,6 +12,4 @@
 |RelativeRoot|FolderItem|Optional. The root directory of the archive (see remarks).|
 
 ## Remarks
-Appends a directory structure to the archive.
-
-The `RelativeRoot` parameter is used to generate file paths within the archive. If this parameter is `Nil` then the root directory of the archive is used (i.e. the contents of the `Entry` directory are put into the root instead of a new subdirectory.)
+Adds the directory represented by the Entry parameter to the archive. If `RelativeRoot` is specified then the entry and all subdirectories and files within it will be stored as a sub directory (named as `Entry.Name`) of the archive root. If `RelativeRoot` is not specified then all subdirectories and files within the `Entry` directory are added to the archive root rather than in a subdirectory.
