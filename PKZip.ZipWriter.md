@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class is used to create zip archives.
+This class is used to create zip archives. It provides more granular control of the zipping process than the [PKZip.WriteZip[(https://github.com/charonn0/RB-zlib/wiki/PKZip.WriteZip) utility method does.
 
 Create a new instance, and then use the `AppendDirectory` and/or `AppendEntry` methods to build the archive. When ready, call the `Commit` method to generate the archive and write it to a file or memory stream.
 
