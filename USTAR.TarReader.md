@@ -37,7 +37,6 @@ This example extracts a single file from an archive:
 * [MoveNext](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.MoveNext)
 
 ## Properties
-* [CurrentChecksum](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentChecksum)
 * [CurrentFileSize](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentFileSize)
 * [CurrentGroup](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentGroup)
 * [CurrentMode](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentMode)
