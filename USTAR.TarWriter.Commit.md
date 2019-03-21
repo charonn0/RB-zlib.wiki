@@ -20,4 +20,4 @@
 |Overwrite|Boolean|Optional. If `True`, then the `WriteTo` FolderItem is overwritten if it exists.|
 
 ## Remarks
-Writes all entries to the archive file or stream.
+Writes all entries to the archive file or stream. Pass an instance of ZStream to compress the archive.
