@@ -12,4 +12,4 @@
 |CompressionLevel|Integer|The compression level to use on the entry.|
 
 ## Remarks
-Sets the compression level to use on the specified entry. 0=none; 1=fastest; 9=best.
+Sets the compression level to use on the specified entry, overriding the archive default. 0=none; 1=fastest; 9=best. 
