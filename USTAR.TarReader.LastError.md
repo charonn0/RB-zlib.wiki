@@ -1,9 +1,10 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).[TarReader](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader).LastError
 
-## Method Signatures
+## Property Declaration
 ```vbnet 
- Function LastError() As Integer
+ Dim LastError As Int32
 ```
 
 ## Remarks
-Returns the most recent error code.
+Returns the most recent error while reading the archive. Check this value if [MoveNext](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.MoveNext) returns `False`.
+  
