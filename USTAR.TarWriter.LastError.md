@@ -1,8 +1,8 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).[TarWriter](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter).LastError
 
-## Method Signatures
+## Property Declaration
 ```vbnet 
- Function LastError() As Integer
+ Dim LastError As Int32
 ```
 
 ## Remarks
