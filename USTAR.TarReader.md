@@ -33,7 +33,6 @@ This example extracts a single file from an archive:
 ## Methods
 * [Close](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.Close)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.Constructor)
-* [LastError](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.LastError)
 * [MoveNext](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.MoveNext)
 
 ## Properties
@@ -44,4 +43,5 @@ This example extracts a single file from an archive:
 * [CurrentName](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentName)
 * [CurrentOwner](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentOwner)
 * [CurrentType](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentType)
+* [LastError](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.LastError)
 * [ValidateChecksums](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.ValidateChecksums)
