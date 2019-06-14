@@ -27,8 +27,10 @@ Create a new instance, and then use the `AppendDirectory` and/or `AppendEntry` m
 * [Commit](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter.Commit)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter.Constructor)
 * [DeleteEntry](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter.DeleteEntry)
-* [LastError](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter.LastError)
 * [SetEntryModificationDate](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter.SetEntryModificationDate)
+
+## Properties
+* [LastError](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter.LastError)
 
 ## See also
 * [USTAR.WriteTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.WriteTar)
