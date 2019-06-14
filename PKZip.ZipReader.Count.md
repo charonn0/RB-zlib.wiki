@@ -1,9 +1,9 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader).Count
 
-## Method Signatures
+## Property Declaration
 ```vbnet 
- Function Count() As Integer
+ Dim Count As UInt32
 ```
 
 ## Remarks
-Returns the number of entries purported to exist in the archive (this can be wrong.)
+The number of entries purported to exist in the archive (this can be wrong.)
