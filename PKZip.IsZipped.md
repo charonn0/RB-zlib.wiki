@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |TargetFile|FolderItem|The file to examine|
-|ScanStructure|Boolean|Optional. If `True` then the archive is checked for consistency. This does not verify the contents of the archive, only the structure of the file itself.|
+|ScanStructure|Boolean|Optional. If `True` then the archive is checked for consistency. This does not verify the contents of the archive, only the structure of the archive itself.|
 
 ## Return value
 Returns `True` if the file is likely a Zip archive. 
