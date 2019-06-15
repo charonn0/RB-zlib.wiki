@@ -8,10 +8,11 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Index|Integer|The archive index to start reading at.|
+|Index|Integer|The archive index to move to.|
 
 ## Return value
 Returns `True` if the operation succeeded. 
 
 ## Remarks
-This method moves the current selection to the specified index.
+Repositions the "current" item to the specified `Index`. The first item is at index zero. Pass `-1` to perform a consistency check on the file structure; this check verifies that the file appears to be a properly formatted zip file, but doesn't verify the integrity of the files stored within (See [PKZip.TestZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.TestZip) for that.)
+  
