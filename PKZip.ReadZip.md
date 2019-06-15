@@ -10,8 +10,8 @@
 |----|----|-------|
 |ZipFile|FolderItem|The archive file to read.|
 |ExtractTo|FolderItem|The directory to extract into.|
-|Overwrite|Boolean|If `True`, existing local files will be overwritten.|
-|VerifyCRC|Boolean|If `True`, the CRC32 checksum of each file will be verified.|
+|Overwrite|Boolean|Optional. If `True`, existing local files will be overwritten.|
+|VerifyCRC|Boolean|Optional. If `True`, the CRC32 checksum of each file will be verified.|
 
 ## Return value
 An array of zero or more FolderItems corresponding to the extracted files & directories. 
