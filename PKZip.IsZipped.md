@@ -2,16 +2,17 @@
 
 ## Method Signature
 ```vbnet
- Function IsZipped(Extends TargetFile As FolderItem) As Boolean
+ Function IsZipped(Extends TargetFile As FolderItem, ScanStructure As Boolean = False) As Boolean
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |TargetFile|FolderItem|The file to examine|
+|ScanStructure|Boolean|Optional. If `True` then the archive is checked for consistency. This does not verify the contents of the archive, only the structure of the file itself.|
 
 ## Return value
-Returns `True` if the file is likely a Zip archive.
+Returns `True` if the file is likely a Zip archive. 
 
 ## See also
 * [PKZip.ReadZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ReadZip)
