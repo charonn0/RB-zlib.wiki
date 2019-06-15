@@ -36,12 +36,13 @@ This example extracts a single file from an archive:
 * [MoveNext](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.MoveNext)
 
 ## Properties
-* [CurrentFileSize](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentFileSize)
+* [~~CurrentFileSize~~](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentFileSize)
 * [CurrentGroup](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentGroup)
 * [CurrentMode](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentMode)
 * [CurrentModificationDate](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentModificationDate)
 * [CurrentName](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentName)
 * [CurrentOwner](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentOwner)
+* [CurrentSize](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentSize)
 * [CurrentType](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentType)
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.LastError)
 * [ValidateChecksums](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.ValidateChecksums)
