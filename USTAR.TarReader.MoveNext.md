@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet 
- Function MoveNext(ExtractTo As Writeable = Nil) As Boolean
+ Function MoveNext(ExtractTo As Writeable) As Boolean
 ```
 
 ## Parameters
