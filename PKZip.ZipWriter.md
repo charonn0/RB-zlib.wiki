@@ -15,6 +15,8 @@ The zip file format limits archives to 4GB, both overall and for individual comp
 
 The number of files in a single archive is technically limited to 65535, however this class does not enforce the limit. Most zip readers (including the [ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader) class) ignore this limit and can handle archives with any number of files.
 
+The zip format does not forbid having two or more entries with identical names, however this class does not support creating such archives.
+
 ## Example
 ```vbnet
   Dim zip As New PKZip.ZipWriter
