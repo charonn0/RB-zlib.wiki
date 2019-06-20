@@ -7,13 +7,13 @@
 ```
 
 ## Parameters
-### `AppendEntry(BinaryStream)`
+### `Commit(BinaryStream)`
 |Name|Type|Comment|
 |----|----|-------|
-|WriteTo|Writeable|The stream to write the archive to.|
+|WriteTo|BinaryStream|The stream to write the archive to.|
 
 
-### `AppendEntry(String, Readable, UInt32, Date)`
+### `Commit(FolderItem, Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
 |WriteTo|FolderItem|The file to write the archive to.|
