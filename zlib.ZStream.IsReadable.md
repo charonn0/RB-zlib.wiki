@@ -1,11 +1,11 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).IsReadable
 
-## Method Signature
+## Property declaration
 ```vbnet 
- Function IsReadable() As Boolean
+ Dim IsReadable As Boolean
 ```
 
-## Return value
+## Remarks
 Returns True if the stream is in decompression mode.
 
 ## See also
