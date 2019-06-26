@@ -1,11 +1,11 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).IsWriteable
 
-## Method Signature
+## Property declaration
 ```vbnet 
- Function IsWriteable() As Boolean
+ Dim IsWriteable As Boolean
 ```
 
-## Return value
+## Remarks
 Returns True if the stream is in compression mode.
 
 ## See also
