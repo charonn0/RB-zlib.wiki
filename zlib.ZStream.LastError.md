@@ -1,9 +1,9 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).LastError
 
-## Method Signature
+## Property declaration
 ```vbnet 
- Function LastError() As Integer
+ Dim LastError As Int32
 ```
 
-## Return value
+## Remarks
 Returns the most recent zlib error code.
