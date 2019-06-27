@@ -24,5 +24,6 @@ If `BufferedReading` is `False` then exactly `count` compressed bytes are read a
 ## See also
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadLine)
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
+* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Lookahead](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Lookahead)
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF)
 * [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
