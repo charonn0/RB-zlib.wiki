@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Gets the archive's comment, if any.
+The comment for the whole archive, if one exists.
