@@ -6,6 +6,8 @@
 ```
 
 ## Remarks
+_Note: For basic archive reading/writing see the [ReadZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ReadZip) and [WriteZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.WriteZip) utility methods._
+
 This class reads a Zip archive. To create a new instance pass a MemoryBlock, BinaryStream, or FolderItem containing the archive to the `Constructor` method. The archive is processed one entry at a time, from the first entry to the last.
 
 Create a new instance, and access the "Current*" properties to read metadata of the current item in the archive.
