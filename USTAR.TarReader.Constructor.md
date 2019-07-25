@@ -3,12 +3,14 @@
 ## Method Signature
 ```vbnet 
  Sub Constructor(TARStream As Readable)
+ Sub Constructor(TarStream As FolderItem)
+ Sub Constructor(TarData As MemoryBlock)
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|TARStream|Readable|The archive stream to read from.|
+|TARStream|Readable, FolderItem, or MemoryBlock|The archive stream to read from.|
 
 ## Remarks
-Constructs a TARStream from any Readable object.
+Constructs a TARStream from a file, memory block, or any Readable object.
