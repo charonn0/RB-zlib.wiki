@@ -4,7 +4,7 @@
 ```vbnet 
  Sub Constructor(TARStream As Readable)
  Sub Constructor(TarStream As FolderItem)
- Sub Constructor(TarData As MemoryBlock)
+ Sub Constructor(TarStream As MemoryBlock)
 ```
 
 ## Parameters
