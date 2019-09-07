@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Data|String|The data to be compressed|
-|EOL|String|Optional. If specified the EOL sequence to use|
+|EOL|String|Optional. If specified, the EOL sequence to use|
 
 ## Remarks
 Writes `Data` to the compressed stream, followed by an EOL sequence.
