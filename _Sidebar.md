@@ -35,6 +35,7 @@
     * [TarReader](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader)
     * [TarWriter](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter)
   * Methods
+    * [IsTarred](https://github.com/charonn0/RB-zlib/wiki/USTAR.IsTarred)
     * [ListTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.ListTar)
     * [ReadTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.ReadTar)
     * [WriteTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.WriteTar)
