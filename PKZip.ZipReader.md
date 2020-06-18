@@ -42,6 +42,7 @@ This example extracts a single file from an archive:
 * [CompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CompressionLevel)
 * [Count](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Count)
 * [CurrentIndex](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentIndex)
+* [CurrentMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentMethod)
 * [CurrentModificationDate](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentModificationDate)
 * [CurrentName](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentName)
 * [CurrentSize](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentSize)
