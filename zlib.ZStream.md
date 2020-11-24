@@ -11,7 +11,7 @@ This represents a deflate stream. Depending on the initialization options this c
 
 A ZStream has a reference to a `Writeable` object to which all compressed output is ultimately written; this is the "output stream". A corresponding `Readable` object is the ultimate source for all compressed input; this is the "input stream".
 
-Typically, when compressing you only specify the output stream and when decompressing only the input stream. However both may be used simultaneously. This can be useful if you need to read and write both compressed and uncompressed bytes from a single stream (e.g. a zip stream), or to create one end of a (de)compressed "pipe" by using two distinct streams.
+Typically, when compressing you only specify the output stream and when decompressing only the input stream. However both may be used simultaneously and independently, for example if reading/writing compressed data to/from a socket.
 
 This class implements the [Readable](http://docs.xojo.com/index.php/Readable) and [Writeable](http://docs.xojo.com/index.php/Writeable) class interfaces.
 
