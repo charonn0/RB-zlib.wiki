@@ -35,3 +35,6 @@ When given a `FolderItem` to append, this method returns the path of the item wi
 
 ## Remarks
 Appends a file or directory to the archive.
+
+## See also
+* [ZipWriter.AppendDirectory](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.AppendDirectory)
