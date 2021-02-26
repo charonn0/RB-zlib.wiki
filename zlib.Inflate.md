@@ -19,8 +19,8 @@
 |Source|`FolderItem`, `Readable`, or `MemoryBlock`|The data to decompress|
 |Destination|`FolderItem` or `Writeable`|The file or stream to which decompressed data should be written. Methods which return a `MemoryBlock` do not have this parameter|
 |Overwrite|`Boolean`|If `True`, the `Destination` FolderItem will be overwritten if it exists. Only those methods with FolderItem destinations have this parameter|
-|Dictionary|`MemoryBlock`|Optional, if specified the dictionary used by the compressor|
-|Encoding|`Integer`|Optional, if specified the type of compression used by the compressor|
+|Dictionary|`MemoryBlock`|Optional. If specified, the dictionary used by the compressor|
+|Encoding|`Integer`|Optional. If specified, the type of compression used by the compressor|
 
 ## Return value
 Returns `True` if there were no errors writing to a `Writeable` or FolderItem; or, a `MemoryBlock` containing the decompressed data.
