@@ -12,4 +12,4 @@
 |Comment|String|The comment. To remove a previously set comment pass the empty string.|
 
 ## Remarks
-Adds or updates the entry comment string. Comments may be no longer than 64KB. 
+Adds or updates the entry comment string. Comments must not exceed 64KB in length. 
