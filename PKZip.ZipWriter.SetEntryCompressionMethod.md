@@ -12,7 +12,7 @@
 |CompressionMethod|Integer|The compression method to use on the entry.|
 
 ## Remarks
-Sets the compression level to use on the entry specified by `Path`. Supported methods are:
+Sets the compression level to use on the entry specified by `Path`. This overrides [ZipWriter.CompressionMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.CompressionMethod). Supported methods are:
 
 * `METHOD_NONE`(0)
 * `METHOD_DEFLATE`(8) (zlib required)
