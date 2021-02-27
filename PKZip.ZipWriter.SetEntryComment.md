@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Path|String|The entry to be commented upon.|
-|Comment|String|The comment.|
+|Comment|String|The comment. To remove a previously set comment pass the empty string.|
 
 ## Remarks
-Adds or updates the entry comment string. Comments may be no longer than 64KB.
+Adds or updates the entry comment string. Comments may be no longer than 64KB. 
