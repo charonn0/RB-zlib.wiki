@@ -6,7 +6,11 @@
 ```
 
 ## Remarks
-Sets the default compression method to use when writing the archive. This can be `METHOD_NONE`(0) or `METHOD_DEFLATE`(8) (zlib required). Other methods supported by the zip format are not implemented here (see also [RB-bzip2](https://github.com/charonn0/RB-bzip2)).
+Sets the default compression method to use when writing the archive. Supported methods are:
+
+* `METHOD_NONE`(0)
+* `METHOD_DEFLATE`(8) (zlib required)
+* `METHOD_BZIP2`(12) ([bzip2](https://github.com/charonn0/RB-bzip2) required)
 
 ## See also
 * [ZipWriter.SetEntryCompressionMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionMethod)
