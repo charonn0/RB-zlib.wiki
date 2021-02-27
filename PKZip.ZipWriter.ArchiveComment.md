@@ -6,5 +6,5 @@
 ```
 
 ## Remarks
-Sets the archive comment.
+Sets the archive comment. Comments must not exceed 64KB in length.
 
