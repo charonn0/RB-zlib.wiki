@@ -9,6 +9,18 @@
 
 Contains all methods, properties, classes, etc. relating to tape archives.
 
+This module can be used by itself or in concert with one or more compression modules. 
+
+|Compression module|Enabler|Default|Comment|
+|----|----|----|-------|
+|[zlib](https://github.com/charonn0/RB-zlib/wiki/zlib) (part of _this_ project)|`USTAR.USE_ZLIB`|`True`|For gzip or deflate compression.|
+|[BZip2](https://github.com/charonn0/RB-bzip2) (maintained separately)|`USTAR.USE_BZIP`|`False`|For BZip2 compression|
+|[LZMA](https://github.com/charonn0/RB-liblzma) (maintained separately)|`USTAR.USE_LZMA`|`False`|For XZ compression.|
+
+To enable a compression module set its "enabler" constant to `True` and import the module into your project along with this module. 
+
+To use this module by itself without compression set all "enabler" constants to `False`.
+
 ##  Classes
 
 * [TarReader](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader)
