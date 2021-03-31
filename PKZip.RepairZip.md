@@ -16,4 +16,4 @@
 Returns `True` if the operation was successful.
 
 ## Remarks
-This method extracts the `ZipFile` using less-efficient and/or more resilient and forgiving techniques. If the `RecoveryFile` is a directory then the archive is extracted to that directory. Otherwise the archive is extracted to a temporary folder and the re-zipped into a new archive.
+This method extracts the `ZipFile` using less-efficient and/or more resilient and forgiving techniques. If the `RecoveryFile` is a directory then the archive is extracted to that directory. Otherwise the archive is extracted to a temporary folder and then re-zipped into a new archive.
