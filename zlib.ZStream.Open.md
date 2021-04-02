@@ -10,7 +10,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |InputStream|Readable, FolderItem|The existing deflate stream to open|
-|Encoding|Integer|Optional. The type of compression.|
+|Encoding|Integer|Optional. The [type](https://github.com/charonn0/RB-zlib/wiki/zlib#stream-encoding) of compression.|
 
 ## Return value
 A new instance of ZStream, or Nil on error
