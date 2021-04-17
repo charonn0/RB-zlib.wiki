@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).CreatePipe
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).CreatePipe (Deprecated)
 
 ## Method Signature
 ```vbnet 
@@ -19,6 +19,8 @@
 A new instance of ZStream, or Nil on error
 
 ## Remarks
+**This method has been deprecated; do not use.** Users needing equivalent functionality should create a custom subclass of `ZStream` and call its [protected constructors](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Constructor#protected-constructors) instead.
+
 Creates a compressed pipe from two endpoints, or a readable and writeable stream if both endpoints represent the same stream.
 
 ## See also
