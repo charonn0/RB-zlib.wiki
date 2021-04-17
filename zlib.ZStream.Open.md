@@ -28,7 +28,7 @@ Dim gzipstream As zlib.ZStream
 
 ' Create the file and then the compression stream
 filestream = BinaryStream.Create(outfile)
-gzipstream = zlib.ZStream.Create(filestream, zlib.Z_DEFAULT_COMPRESSION, zlib.Z_DEFAULT_STRATEGY, zlib.GZIP_ENCODING)
+gzipstream = zlib.ZStream.Create(filestream, zlib.Z_DEFAULT_COMPRESSION, zlib.GZIP_ENCODING)
 For i As Integer = 0 To 9
   gzipstream.Write("This text will be compressed using gzip!")
 Next
