@@ -1,21 +1,26 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Constructor
 
 ## Method Signatures
-```vbnet 
- Sub Constructor(Source As MemoryBlock,  CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, CompressionStrategy As Integer = zlib.Z_DEFAULT_STRATEGY, Encoding As Integer = zlib.Z_DETECT, MemoryLevel As Integer = zlib.DEFAULT_MEM_LVL)
- Sub Constructor(Source As BinaryStream, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, CompressionStrategy As Integer = zlib.Z_DEFAULT_STRATEGY, Encoding As Integer = zlib.Z_DETECT, MemoryLevel As Integer = zlib.DEFAULT_MEM_LVL)
+```xojo
+ // General purpose constructors
+ Sub Constructor(Source As MemoryBlock,  CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.Z_DETECT)
+ Sub Constructor(Source As BinaryStream, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.Z_DETECT)
+
+ // Constructors available to subclasses
  Protected Sub Constructor(Engine As zlib.Deflater, Destination As Writeable)
  Protected Sub Constructor(Engine As zlib.Inflater, Source As Readable)
+
+ // Deprecated constructors
+ //Sub Constructor(Source As MemoryBlock,  CompressionLevel As Integer, CompressionStrategy As Integer, Encoding As Integer, MemoryLevel As Integer) // DEPRECATED
+ //Sub Constructor(Source As BinaryStream, CompressionLevel As Integer, CompressionStrategy As Integer, Encoding As Integer, MemoryLevel As Integer) // DEPRECATED
 ```
 ## Parameters
-#### `Constructor(MemoryBlock or BinaryStream, Integer, Integer, Integer, Integer)`
+#### `Constructor(MemoryBlock or BinaryStream, Integer, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |Source|`MemoryBlock`, `BinaryStream`|A zero-length MemoryBlock or BinaryStream to use for output, or a >0 length MemoryBlock or BinaryStream to use for input|
 |CompressionLevel|Integer|Optional. The compression level for the output. Valid levels are `1`(fast) to `9`(best)|
-|[CompressionStrategy](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Strategy)|Integer|Optional. The compression strategy for the output.|
-|Encoding|Integer|Optional. The type of compression.|
-|MemoryLevel|Integer|Optional. The memory level.|
+|Encoding|Integer|Optional. The type of compression. One of `DEFLATE_ENCODING`, `GZIP_ENCODING`, or `RAW_ENCODING`. Other values are possible for special cases; refer to the zlib documentation on the "windowBits" parameter for details.|
 
 #### `Protected Constructor(zlib.Deflater, Writeable)`
 |Name|Type|Comment|
