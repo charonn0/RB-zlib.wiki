@@ -21,3 +21,28 @@ A new instance of ZStream, or Nil on error
 
 ## Remarks
 Creates a new deflate stream for writing. Compressed data will be written to the `OutputStream` object.
+
+## Example
+This example demonstrates how to use the `ZStream.Open` and `ZStream.Create` shared methods in concert with the built-in `BinaryStream` class to read and write a gzip-compressed text file on the user's desktop.
+
+```xojo
+  Dim output As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
+  Dim stream As BinaryStream = BinaryStream.Create(output)
+  Dim z As zlib.ZStream = zlib.ZStream.Create(stream, zlib.Z_DEFAULT_COMPRESSION, zlib.Z_DEFAULT_STRATEGY, zlib.GZIP_ENCODING)
+  z.Write("This text will be compressed using gzip!")
+  z.Close()
+  stream.Close()
+  
+  stream = BinaryStream.Open(output)
+  z = zlib.ZStream.Open(stream, zlib.GZIP_ENCODING)
+  Dim s As String
+  Do Until z.EOF
+    s = z.Read(1024 * 64)
+  Loop
+  z.Close
+  stream.Close
+  
+  MsgBox(s)
+```
+
+
