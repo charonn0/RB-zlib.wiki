@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader).Constructor
 
 ## Method Signatures
-```vbnet 
+```xojo 
  Sub Constructor(ZipData As MemoryBlock, Force As Boolean = False)
  Sub Constructor(ZipStream As BinaryStream, Force As Boolean = False)
  Sub Constructor(ZipStream As FolderItem, Force As Boolean = False)

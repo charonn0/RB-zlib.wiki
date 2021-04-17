@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).ReadZip
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function ReadZip(ZipFile As FolderItem, ExtractTo As FolderItem, Overwrite As Boolean = False, VerifyCRC As Boolean = True) As FolderItem()
 ```
 
@@ -22,7 +22,7 @@ This method extracts the specified zip archive into the output directory. The di
 The zip archive format does not forbid having two or more entries with identical names. If `Overwrite` is `False` (the default), then an IOException will be raised when a duplicate entry is encountered. If `Overwrite` is `True` then no exception is raised and each subsequent duplicate overwrites the previous one. To correctly process an archive with duplicate entries use the [ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader) class.
 
 ## Example
-```vbnet
+```xojo
   Dim src As FolderItem = GetOpenFolderItem("") ' a zip archive file
   Dim dst As FolderItem = SelectFolder() ' the folder to extract into
   Dim list() As FolderItem = PKZip.ReadZip(src, dst)

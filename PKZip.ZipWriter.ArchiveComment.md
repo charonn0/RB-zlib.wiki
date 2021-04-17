@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter).ArchiveComment
 
 ## Property Declaration
-```vbnet 
+```xojo 
  Dim ArchiveComment As String
 ```
 

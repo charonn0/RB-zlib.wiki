@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).ListTar
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function ListTar(TarFile As FolderItem) As String()
 ```
 

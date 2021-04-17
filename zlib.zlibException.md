@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).zlibException
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class zlibException
  Inherits RuntimeException
 ```

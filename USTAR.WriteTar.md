@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).WriteTar
 
 ## Method Signatures
-```vbnet
+```xojo
  Protected Function WriteTar(ToArchive() As FolderItem, OutputFile As FolderItem, Optional RelativeRoot As FolderItem, Overwrite As Boolean = False, CompressionLevel As Integer) As Boolean
  Protected Function WriteTar(RootDirectory As FolderItem, OutputFile As FolderItem, Overwrite As Boolean = False, CompressionLevel As Integer) As Boolean
 ```

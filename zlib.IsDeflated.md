@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).IsDeflated
 
 ## Method Signature
-```vbnet
+```xojo
  Function IsDeflated(Extends TargetFile As FolderItem) As Boolean
 ```
 

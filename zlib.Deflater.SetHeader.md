@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).SetHeader
 
 ## Method Signatures
-```vbnet 
+```xojo 
  Function SetHeader(HeaderStruct As zlib.gz_headerp) As Boolean
 ```
 

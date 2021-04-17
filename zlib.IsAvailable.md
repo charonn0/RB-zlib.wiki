@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).IsAvailable
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function IsAvailable() As Boolean
 ```
 

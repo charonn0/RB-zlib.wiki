@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).IsReadable
 
 ## Property declaration
-```vbnet 
+```xojo 
  Dim IsReadable As Boolean
 ```
 

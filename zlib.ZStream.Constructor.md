@@ -45,7 +45,7 @@ To use the protected constructors create a custom subclass of `ZStream` and use 
 ## Example
 This example creates a ZStream from a zero-length MemoryBlock and writes(compresses) as string into it, then it creates a second ZStream for reading the compressed string:
 
-```vbnet
+```xojo
   Dim data As New MemoryBlock(0)
   Dim z As New zlib.ZStream(data)
   z.Write("Hello, world!")

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).LastError
 
 ## Property declaration
-```vbnet 
+```xojo 
  Dim LastError As Int32
 ```
 

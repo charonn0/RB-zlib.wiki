@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).[TarReader](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader).CurrentType
 
 ## Property Declaration
-```vbnet 
+```xojo 
  Dim CurrentType As String
 ```
 

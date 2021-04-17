@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Deflater
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class Deflater
 ```
 
@@ -33,7 +33,7 @@ This class represents a compression stream. If you don't need low-level control 
 ## Example
 This example gzips a string:
 
-```vbnet
+```xojo
   Dim def As New zlib.Deflater(zlib.Z_BEST_COMPRESSION, zlib.Z_DEFAULT_STRATEGY, zlib.GZIP_ENCODING, zlib.DEFAULT_MEM_LVL)
   Dim compressed As String = def.Deflate("Hello, world!", zlib.Z_FINISH)
 ```

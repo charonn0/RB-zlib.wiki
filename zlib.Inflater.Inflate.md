@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Inflate
 
 ## Method Signatures
-```vbnet 
+```xojo 
  Function Inflate(Data As MemoryBlock) As MemoryBlock
  Function Inflate(ReadFrom As Readable, WriteTo As Writeable, ReadCount As Integer = -1) As Boolean
 ```

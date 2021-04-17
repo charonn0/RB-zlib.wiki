@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).[TarReader](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader).CurrentOwner
 
 ## Property Declaration
-```vbnet 
+```xojo 
  Dim CurrentOwner As Integer
 ```
 

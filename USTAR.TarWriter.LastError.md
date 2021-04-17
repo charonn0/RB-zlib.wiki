@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).[TarWriter](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter).LastError
 
 ## Property Declaration
-```vbnet 
+```xojo 
  Dim LastError As Int32
 ```
 

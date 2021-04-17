@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).TarReader
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class TarReader
 ```
 
@@ -16,7 +16,7 @@ Call the `MoveNext` method to process the current item and then advance the sele
 
 ### Example
 This example extracts a single file from an archive:
-```vbnet
+```xojo
   Dim tarfile As FolderItem = GetOpenFolderItem("")
   Dim ts As BinaryStream = BinaryStream.Open(tarfile)
   Dim tar As New USTAR.TarReader(ts)

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).SyncToNextFlush
 
 ## Method Signature
-```vbnet 
+```xojo 
  Function SyncToNextFlush(ReadFrom As Readable, MaxCount As Integer = -1) As Boolean
 ```
 

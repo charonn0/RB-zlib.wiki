@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter).AppendEntry
 
 ## Method Signatures
-```vbnet 
+```xojo 
  Function AppendEntry(Entry As FolderItem, Optional RelativeRoot As FolderItem) As String
  Sub AppendEntry(Path As String, Data As Readable, Length As UInt32, ModifyDate As Date = Nil)
  Sub AppendEntry(Path As String, Data As MemoryBlock, ModifyDate As Date = Nil)

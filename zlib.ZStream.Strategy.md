@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Strategy
 
 ## Property declaration
-```vbnet 
+```xojo 
  Dim Strategy As Integer
  ```
 

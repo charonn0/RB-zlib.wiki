@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader).MoveNext
 
 ## Method Signature
-```vbnet 
+```xojo 
  Function MoveNext(ExtractTo As Writeable) As Boolean
 ```
 

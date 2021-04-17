@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).TarWriter
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class TarWriter
 ```
 
@@ -11,7 +11,7 @@ This class is used to create tape archives.
 Create a new instance, and then use the `AppendDirectory` and/or `AppendEntry` methods to build the archive. When ready, call the `Commit` method to generate the archive and write it to a file or memory stream.
 
 ## Example
-```vbnet
+```xojo
   Dim tar As New USTAR.TarWriter
   Call tar.AppendEntry(GetOpenFolderItem("")) '  add a file to the archive root
   tar.AppendDirectory(SelectFolder) '  recursively add contents of directory to archive root

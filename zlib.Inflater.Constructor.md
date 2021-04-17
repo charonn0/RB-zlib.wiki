@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Constructor
 
 ## Method Signature
-```vbnet 
+```xojo 
  Sub Constructor(Encoding As Integer = zlib.DEFLATE_ENCODING)
  Sub Constructor(CopyStream As zlib.Inflater)
 ```

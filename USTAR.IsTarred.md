@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).IsTarred
 
 ## Method Signature
-```vbnet
+```xojo
  Function IsTarred(Extends TargetFile As FolderItem) As Boolean
  Function IsTarred(Extends Target As MemoryBlock) As Boolean
 ```

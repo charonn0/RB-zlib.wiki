@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Compress ([Deprecated](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflate))
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function Compress(Data As MemoryBlock, CompressionLevel As Integer = Z_DEFAULT_COMPRESSION, DataSize As Integer = -1) As MemoryBlock
 ```
 

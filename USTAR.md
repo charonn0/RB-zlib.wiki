@@ -1,7 +1,7 @@
 # USTAR
 
 ## Module declaration
-```vbnet
+```xojo
  Module USTAR
 ```
 

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).IsGZipped
 
 ## Method Signatures
-```vbnet
+```xojo
  Function IsGZipped(Extends TargetFile As FolderItem) As Boolean
  Function IsGZipped(Extends Target As MemoryBlock) As Boolean
 ```

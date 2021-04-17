@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Read
 
 ## Method Signature
-```vbnet 
+```xojo 
  Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
 ```
 

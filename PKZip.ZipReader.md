@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).ZipReader
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class ZipReader
 ```
 
@@ -16,7 +16,7 @@ Call the `MoveNext` method to process the current item and then advance the sele
 
 ### Example
 This example extracts a single file from an archive:
-```vbnet
+```xojo
   Dim zipfile As FolderItem = GetOpenFolderItem("")
   Dim zip As New PKZip.ZipReader(zipfile)
   Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")

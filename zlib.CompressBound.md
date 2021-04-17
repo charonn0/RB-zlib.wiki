@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CompressBound
 
 ## Method Signatures
-```vbnet 
+```xojo 
  Function CompressBound(DataLength As UInt32) As UInt32
 ```
 

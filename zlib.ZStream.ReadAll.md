@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).ReadAll
 
 ## Method Signature
-```vbnet 
+```xojo 
  Function ReadAll(encoding As TextEncoding = Nil) As String
 ```
 

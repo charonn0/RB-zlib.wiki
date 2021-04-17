@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).WriteZip
 
 ## Method Signatures
-```vbnet
+```xojo
  Protected Function WriteZip(ToArchive() As FolderItem, OutputFile As FolderItem, RelativeRoot As FolderItem, Overwrite As Boolean = False, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As Boolean
  Protected Function WriteZip(ToArchive As FolderItem, OutputFile As FolderItem, Overwrite As Boolean = False, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION) As Boolean
 ```
@@ -33,7 +33,7 @@ Creates the `OutputFile` as a Zip archive containing the files specified by `ToA
 
 ## Example
 This example creates a new zip archive by recursively compressing a directory structure:
-```vbnet
+```xojo
   Dim zipfile As FolderItem = GetSaveFolderItem(FileTypes1.ApplicationZip, "") ' the zip file
   Dim target As FolderItem = SelectFolder() '  the target folder
   If Not PKZip.WriteZip(target, zipfile) Then MsgBox("Zip error!")

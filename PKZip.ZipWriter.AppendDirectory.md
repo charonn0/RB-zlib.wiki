@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter).AppendDirectory
 
 ## Method Signature
-```vbnet 
+```xojo 
  Sub AppendDirectory(Entry As FolderItem, RelativeRoot As FolderItem = Nil)
 ```
 

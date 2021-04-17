@@ -1,7 +1,7 @@
 # zlib
 
 ## Module declaration
-```vbnet
+```xojo
  Module zlib
 ```
 

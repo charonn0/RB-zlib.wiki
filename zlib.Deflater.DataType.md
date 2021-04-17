@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).DataType
 
 ## Property declaration
-```vbnet 
+```xojo 
  Dim DataType As UInt32
  ```
 

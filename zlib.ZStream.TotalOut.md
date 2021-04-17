@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).TotalOut
 
 ## Property declaration
-```vbnet 
+```xojo 
  Dim TotalOut As UInt32
  ```
 

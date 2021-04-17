@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter).Commit
 
 ## Method Signatures
-```vbnet 
+```xojo 
  Sub Commit(WriteTo As BinaryStream)
  Sub Commit(WriteTo As FolderItem, Overwrite As Boolean = False)
 ```

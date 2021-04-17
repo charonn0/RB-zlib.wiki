@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader).CurrentSize
 
 ## Property Declaration
-```vbnet 
+```xojo 
  Dim CurrentSize As UInt32
 ```
 

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Level
 
 ## Property declaration
-```vbnet 
+```xojo 
  Dim Level As Integer
  ```
 

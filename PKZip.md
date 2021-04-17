@@ -1,7 +1,7 @@
 # PKZip
 
 ## Module declaration
-```vbnet
+```xojo
  Module PKZip
 ```
 

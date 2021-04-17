@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CRC32Combine
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function CRC32Combine(CRC1 As UInt32, CRC2 As UInt32, Length2 As UInt32) As UInt32
 ```
 
@@ -20,7 +20,7 @@ For two sequences of bytes, `seq1` and `seq2` with lengths `len1` and `len2`, [C
 
 For example:
 
-```vbnet
+```xojo
   Dim seq1 As String = "Hello, "
   Dim seq2 As String = "World!"
   Dim crc1 As UInt32 = zlib.CRC32(seq1)

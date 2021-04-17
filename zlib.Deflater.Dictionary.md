@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Dictionary
 
 ## Property declaration
-```vbnet 
+```xojo 
  Dim Dictionary As MemoryBlock
  ```
 
