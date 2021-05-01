@@ -10,7 +10,7 @@
 |----|----|-------|
 |ZipFile|FolderItem|The archive file to read.|
 |ExtractTo|FolderItem|The directory to extract into.|
-|Overwrite|Boolean|Optional. If `True`, existing files in the `ExtractTo` folder will be overwritten.|
+|Overwrite|Boolean|Optional. If `True`, existing files in the `ExtractTo` directory will be overwritten.|
 |VerifyCRC|Boolean|Optional. If `True`, the CRC32 checksum of each file will be verified.|
 
 ## Return value
