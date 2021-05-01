@@ -20,11 +20,27 @@ The zip format does not forbid having two or more entries with identical names, 
 ## Example
 ```xojo
   Dim zip As New PKZip.ZipWriter
-  Call zip.AppendEntry(GetOpenFolderItem("")) '  add a file to the archive root
-  Dim dir As FolderItem = SelectFolder
-  zip.AppendDirectory(dir) '  recursively add contents of directory to archive root
-  zip.AppendDirectory(dir, dir.Parent) ' recursively add a directory and its contents to archive root
-  zip.DeleteEntry("path/to/be/deleted.txt") ' delete an entry
+  zip.ArchiveComment = "This is an archive comment."
+
+  ' Add a file to the archive root
+  Dim path As String = zip.AppendEntry(GetOpenFolderItem("")) 
+  zip.SetEntryCompressionLevel(path, 9) ' use max compression for this entry
+  zip.SetEntryComment(path, "This is an entry comment.")
+
+  ' recursively add contents of directory to archive root
+  Dim dir As FolderItem = SelectFolder()
+  zip.AppendDirectory(dir)
+
+  ' recursively add a directory and its contents to archive root
+  zip.AppendDirectory(dir, dir.Parent)
+
+  ' add a file from memory
+  zip.AppendEntry("path/to/be/added.txt", "Hello, world! This is the content of the file.")
+
+  ' delete an entry
+  zip.DeleteEntry("path/to/be/deleted.txt")
+  
+  ' finish
   zip.Commit(SpecialFolder.Desktop.Child("test.zip"))
 ```
 
