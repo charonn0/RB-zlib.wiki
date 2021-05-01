@@ -37,8 +37,11 @@ The zip format does not forbid having two or more entries with identical names, 
   ' add a file from memory
   zip.AppendEntry("path/to/be/added.txt", "Hello, world! This is the content of the file.")
 
-  ' delete an entry
+  ' delete a file
   zip.DeleteEntry("path/to/be/deleted.txt")
+
+  ' delete a directory and its contents
+  zip.DeleteEntry("path/to/be/deleted/")
   
   ' finish
   zip.Commit(SpecialFolder.Desktop.Child("test.zip"))
