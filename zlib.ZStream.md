@@ -45,7 +45,6 @@ This class implements the [Readable](http://docs.xojo.com/index.php/Readable) an
 
 ## Shared Methods
 * [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
-* [~~CreatePipe~~](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.CreatePipe)
 * [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
 
 ## Example
