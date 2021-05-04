@@ -32,7 +32,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Engine|[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)|An instance of `Inflater` that is ready to receive compressed input.|
-|Source|Readable|The stream from which compressed bytes are to be read.|
+|Source|Readable|The stream from which compressed input is to be read.|
 
 ## Remarks
 Constructs a ZStream from the `Source` MemoryBlock or BinaryStream. If the `Source` as a MemoryBlock has a `Size` of zero, or as a BinaryStream its `Length` is equal to its `Position`, then compressed data will be written to the `Source`; otherwise, the `Source` will be used as input to be decompressed.
