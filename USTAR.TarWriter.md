@@ -12,12 +12,25 @@ Create a new instance, and then use the `AppendDirectory` and/or `AppendEntry` m
 
 ## Example
 ```xojo
-  Dim tar As New USTAR.TarWriter
-  Call tar.AppendEntry(GetOpenFolderItem("")) '  add a file to the archive root
-  tar.AppendDirectory(SelectFolder) '  recursively add contents of directory to archive root
-  Dim dir As FolderItem = SelectFolder
-  tar.AppendDirectory(dir, dir.Parent) ' recursively add a directory and its contents to archive root
-  tar.DeleteEntry("path/to/the/file.txt") ' delete an entry
+  Dim tar As New USTAR.TarWriter()
+  
+  ' Add a file to the archive root
+  Call tar.AppendEntry(GetOpenFolderItem(""))
+  
+  ' recursively add contents of directory to archive root
+  Dim dir As FolderItem = SelectFolder()
+  tar.AppendDirectory(dir)
+  
+  ' recursively add a directory and its contents to archive root
+  tar.AppendDirectory(dir, dir.Parent)
+  
+  ' delete a file
+  tar.DeleteEntry("path/to/be/deleted.txt")
+  
+  ' delete a directory and its contents
+  tar.DeleteEntry("path/to/be/deleted/")
+  
+  ' finish
   tar.Commit(SpecialFolder.Desktop.Child("test.tar"))
 ```
 
