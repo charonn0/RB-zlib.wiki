@@ -52,7 +52,7 @@ This example creates an in-memory compression stream by calling [Constructor(Mem
 
 ```xojo
   Dim output As New MemoryBlock(0)
-  Dim compressor As New zlib.ZStream(output, zlib.Z_BEST_COMPRESSION, zlib.Z_DEFAULT_STRATEGY, zlib.GZIP_ENCODING)
+  Dim compressor As New zlib.ZStream(output, zlib.Z_BEST_COMPRESSION, zlib.GZIP_ENCODING)
   compressor.Write("Hello, world!")
   compressor.Close
 ```
