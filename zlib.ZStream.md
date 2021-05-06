@@ -56,3 +56,22 @@ This example creates an in-memory compression stream by calling [Constructor(Mem
   compressor.Write("Hello, world!")
   compressor.Close
 ```
+
+This example reads raw compressed bytes from a `BinaryStream` that also has sections of uncompressed bytes. `BufferedReading` is set to `False` because we need the `ZStream` to read exactly the number of bytes we tell it to. 
+
+```xojo
+  Dim binstream As BinaryStream = BinaryStream.Open(GetOpenFolderItem(""))
+  Dim decompressor As zlib.ZStream = zlib.ZStream.Open(binstream, zlib.RAW_ENCODING)
+  decompressor.BufferedReading = False
+  
+  Dim uncompressedpart1, uncompressedpart2, compressedpart1, compressedpart2 As String
+  ' read raw bytes
+  uncompressedpart1 = binstream.Read(LengthOfUncompressedPart1)
+  ' read compressed bytes
+  compressedpart1 = decompressor.Read(LengthOfCompressedPart1)
+  ' read some more raw bytes
+  uncompressedpart2 = binstream.Read(LengthOfUncompressedPart2)
+  ' read some more compressed bytes
+  compressedpart2 = decompressor.Read(LengthOfCompressedPart2)
+  'etc.
+```
