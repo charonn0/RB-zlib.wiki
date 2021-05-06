@@ -3,7 +3,7 @@
   * Classes
     * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
     * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
-    * [**ZStream**](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream)
+    * [**ZStream**](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) ☜ 
   * Methods
     * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
     * [Adler32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32Combine)
@@ -25,10 +25,10 @@
   * Methods
     * [IsZipped](https://github.com/charonn0/RB-zlib/wiki/PKZip.IsZipped)
     * [ListZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ListZip)
-    * [ReadZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ReadZip)
+    * [ReadZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.ReadZip) ☜
     * [RepairZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.RepairZip)
     * [TestZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.TestZip)
-    * [WriteZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.WriteZip)
+    * [WriteZip](https://github.com/charonn0/RB-zlib/wiki/PKZip.WriteZip) ☜
 ***
 * [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR) (TAR archives)
   * Classes
@@ -37,5 +37,5 @@
   * Methods
     * [IsTarred](https://github.com/charonn0/RB-zlib/wiki/USTAR.IsTarred)
     * [ListTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.ListTar)
-    * [ReadTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.ReadTar)
-    * [WriteTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.WriteTar)
+    * [ReadTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.ReadTar) ☜
+    * [WriteTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.WriteTar) ☜
