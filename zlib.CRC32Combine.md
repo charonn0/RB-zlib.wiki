@@ -18,7 +18,7 @@ The combined checksum value. You may pass this value as `CRC1` on a subsequent c
 ## Remarks
 For two sequences of bytes, `seq1` and `seq2` with lengths `len1` and `len2`, [CRC32](https://en.wikipedia.org/wiki/Cyclic_redundancy_check) checksums `crc1` and `crc2` were calculated. This function computes the CRC32 checksum of `seq1` and `seq2` concatenated, using only `crc1`, `crc2`, and `len2`. 
 
-For example:
+In other words:
 
 ```xojo
   Dim seq1 As String = "Hello, "
