@@ -15,19 +15,20 @@ Create a new instance, and access the "Current*" properties to read metadata of 
 Call the `MoveNext` method to process the current item and then advance the selection to the next item in the archive. `MoveNext` will return True until an error occurs; note that this includes reaching the end of the archive, so check `LastError` for details.
 
 ### Example
-This example extracts a single file from an archive:
+This example scans through the archive until it finds a file with a specific name and then it extracts only that file:
 ```xojo
-  Dim tarfile As FolderItem = GetOpenFolderItem("")
-  Dim ts As BinaryStream = BinaryStream.Open(tarfile)
+  Dim tarfile As FolderItem = GetOpenFolderItem("") ' the tape archive to read
+  Dim ts As BinaryStream = BinaryStream.Open(tarfile) ' can also be a zlib.ZStream for gzipped archives
   Dim tar As New USTAR.TarReader(ts)
-  Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")
+  Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")e
   Dim output As BinaryStream = BinaryStream.Create(outputfile)
   Do 
     If tar.CurrentName = "path/to/the/file.txt" Then
+      ' we found the file. Extract it into the output stream
       Call tar.MoveNext(output)
-      Exit Do
+      Exit Do ' done
     End If
-  Loop Until Not tar.MoveNext(Nil)
+  Loop Until Not tar.MoveNext(Nil) ' skip extraction and load the next entry
   output.Close
   tar.Close
 ```
