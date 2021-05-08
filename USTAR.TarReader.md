@@ -20,7 +20,7 @@ This example scans through the archive until it finds a file with a specific nam
   Dim tarfile As FolderItem = GetOpenFolderItem("") ' the tape archive to read
   Dim ts As BinaryStream = BinaryStream.Open(tarfile) ' can also be a zlib.ZStream for gzipped archives
   Dim tar As New USTAR.TarReader(ts)
-  Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")e
+  Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")
   Dim output As BinaryStream = BinaryStream.Create(outputfile)
   Do 
     If tar.CurrentName = "path/to/the/file.txt" Then
