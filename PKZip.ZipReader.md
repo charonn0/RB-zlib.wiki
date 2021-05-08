@@ -15,18 +15,19 @@ Create a new instance, and access the "Current*" properties to read metadata of 
 Call the `MoveNext` method to process the current item and then advance the selection to the next item in the archive. `MoveNext` will return True until an error occurs; note that reaching the end of the archive is technically an error, so check `LastError` for details.
 
 ### Example
-This example extracts a single file from an archive:
+This example scans through the archive until it finds a file with a specific name and then it extracts only that file:
 ```xojo
-  Dim zipfile As FolderItem = GetOpenFolderItem("")
+  Dim zipfile As FolderItem = GetOpenFolderItem("") ' the zip archive to read
   Dim zip As New PKZip.ZipReader(zipfile)
   Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")
   Dim output As BinaryStream = BinaryStream.Create(outputfile)
   Do 
     If zip.CurrentName = "path/to/the/file.txt" Then
+      ' we found the file. Extract it into the output stream
       Call zip.MoveNext(output)
-      Exit Do
+      Exit Do ' done
     End If
-  Loop Until Not zip.MoveNext(Nil)
+  Loop Until Not zip.MoveNext(Nil) ' skip extraction and load the next entry
   output.Close
   zip.Close
 ```
