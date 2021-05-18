@@ -34,7 +34,7 @@ Creates the `OutputFile` as a Zip archive containing the files specified by `ToA
 ## Example
 This example creates a new zip archive by recursively compressing a directory structure:
 ```xojo
-  Dim zipfile As FolderItem = GetSaveFolderItem(FileTypes1.ApplicationZip, "") ' the zip file
+  Dim zipfile As FolderItem = GetSaveFolderItem("", "output.zip") ' the zip file
   Dim target As FolderItem = SelectFolder() '  the target folder
   If Not PKZip.WriteZip(target, zipfile) Then MsgBox("Zip error!")
 ```
