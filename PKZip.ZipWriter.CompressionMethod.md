@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Sets the default compression method to use when writing the archive. Supported methods are:
+Sets the default [compression method](https://github.com/charonn0/RB-zlib/wiki/PKZip#remarks) to use when writing the archive. Supported methods are:
 
 * `METHOD_NONE`(0)
 * `METHOD_DEFLATE`(8) (zlib required)
