@@ -13,8 +13,6 @@ Instances of ZStream can be created directly from a `BinaryStream` or `MemoryBlo
 
 A ZStream has a reference to a `Writeable` object to which all compressed output is ultimately written; this is the "output stream". Another reference is held to a `Readable` object which is the ultimate source for all compressed input; this is the "input stream". Typically, when compressing you only specify the output stream and when decompressing only the input stream.
 
-The `Open()` shared method accepts an input stream to read from. The `Create()` shared method accepts an output stream to write to. The `Constructor()` method interprets a zero-length `MemoryBlock` or `BinaryStream` as an output stream, and otherwise as an input stream.
-
 This class implements the [Readable](http://docs.xojo.com/index.php/Readable) and [Writeable](http://docs.xojo.com/index.php/Writeable) class interfaces.
 
 ## Methods
