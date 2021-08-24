@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```xojo 
- Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
+ Function Read(Count As Integer, encoding As TextEncoding = Nil) As String Implements Readable.Read
 ```
 
 ## Parameters
