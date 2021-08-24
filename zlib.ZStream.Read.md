@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Count|Integer|The number of bytes to read (see notes)|
+|Count|Integer|The number of bytes to read (see remarks)|
 |encoding|TextEncoding|Optional. The encoding of the decompressed data|
 
 ## Return value
