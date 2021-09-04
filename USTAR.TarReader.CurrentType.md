@@ -2,8 +2,8 @@
 
 ## Property Declaration
 ```xojo 
- Dim CurrentType As String
+ Dim CurrentType As USTAR.EntryType
 ```
 
 ## Remarks
-The TAR entry type of the current entry.
+The [type](https://github.com/charonn0/RB-zlib/wiki/USTAR.EntryType) of the current entry.
