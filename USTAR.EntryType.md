@@ -23,5 +23,5 @@ These are the supported entry types when reading tape archives.
 |`Symlink`|A symbolic link to a file or directory.|
 |`Block`|A block device file.|
 |`FIFO`|A first-in-first-out stream, such as a socket or pipe.|
-|`Unknown`|An unrecognized file system entity.|
+|`Unknown`|An unrecognized, unsupported, or invalid entry type.|
 
