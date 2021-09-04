@@ -30,3 +30,8 @@ To use this module by itself without compression set all "enabler" constants to 
 
 * [ReadTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.ReadTar)
 * [WriteTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.WriteTar)
+
+
+##  Enumerations
+
+* [EntryType](https://github.com/charonn0/RB-zlib/wiki/USTAR.EntryType)
