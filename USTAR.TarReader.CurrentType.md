@@ -6,4 +6,7 @@
 ```
 
 ## Remarks
-The [type](https://github.com/charonn0/RB-zlib/wiki/USTAR.EntryType) of the current entry.
+The type of the current entry.
+
+## See also
+* [USTAR.EntryType](https://github.com/charonn0/RB-zlib/wiki/USTAR.EntryType)
