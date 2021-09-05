@@ -8,6 +8,7 @@ Protected Enum EntryType
     Link
     Symlink
     Block
+    Character
     FIFO
     Unknown
 ```
@@ -22,6 +23,7 @@ These are the supported entry types when reading tape archives.
 |`Link`|A hard link to a file or directory.|
 |`Symlink`|A symbolic link to a file or directory.|
 |`Block`|A block device file.|
+|`Character`|A character device file.|
 |`FIFO`|A first-in-first-out stream, such as a socket or a pipe.|
 |`Unknown`|An unrecognized, unsupported, or invalid entry type.|
 
