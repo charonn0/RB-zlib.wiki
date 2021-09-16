@@ -27,3 +27,5 @@ These are the supported entry types when reading tape archives.
 |`FIFO`|A first-in-first-out stream, such as a socket or a pipe.|
 |`Unknown`|An unrecognized, unsupported, or invalid entry type.|
 
+## See also
+* [TarReader.CurrentType](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentType)
