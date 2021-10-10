@@ -36,7 +36,6 @@ This example scans through the archive until it finds a file with a specific nam
 * [Close](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Close)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Constructor)
 * [MoveNext](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.MoveNext)
-* [MoveNext](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.MoveNext)
 * [MoveToPath](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.MoveToPath)
 * [Reset](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Reset)
 
