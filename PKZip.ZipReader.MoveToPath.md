@@ -23,10 +23,14 @@ If the `PathName` was not found then the reader's position is returned to where 
 This example extracts a specific file from an archive and writes it to the user's desktop:
 
 ```xojo
-  Dim z As New PKZip.ZipReader(SpecialFolder.Desktop.Child("file.zip"))
-  If z.MoveToPath("path/to/the/file.txt") Then
-    Dim bs As BinaryStream = BinaryStream.Create(SpecialFolder.Desktop.Child("file.txt"))
-    If Not z.MoveNext(bs) Then MsgBox("Error!")
-    bs.Close
+  Dim zipfile As FolderItem = GetOpenFolderItem("") ' the zip archive to read
+  Dim zip As New PKZip.ZipReader(zipfile)
+  If zip.MoveToPath("path/to/the/file.txt") Then
+    ' we found the file. Extract it into the output stream
+    Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")
+    Dim output As BinaryStream = BinaryStream.Create(outputfile)
+    Call zip.MoveNext(output)
+    output.Close
   End If
+  zip.Close
 ```
