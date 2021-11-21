@@ -21,4 +21,4 @@ The `Flushing` parameter may be one of the following:
 |`Z_FINISH`|Processing is finished and all remaining output is written to the output stream.|
 
 ## See also
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
+* [ZStream.Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
