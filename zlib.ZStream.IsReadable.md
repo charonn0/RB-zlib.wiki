@@ -9,4 +9,4 @@
 Returns True if the stream is in decompression mode.
 
 ## See also
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[IsWriteable](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsWriteable)
+* [ZStream.IsWriteable](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsWriteable)
