@@ -14,5 +14,5 @@
 Writes `Text` to the compressed stream. 
 
 ## See also
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
+* [ZStream.Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
+* [ZStream.Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
