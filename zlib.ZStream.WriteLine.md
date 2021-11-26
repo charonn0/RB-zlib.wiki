@@ -15,5 +15,5 @@
 Writes `Data` to the compressed stream, followed by an EOL sequence.
 
 ## See also
-* [ZStream.Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
+* [ZStream.Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
 * [ZStream.Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
