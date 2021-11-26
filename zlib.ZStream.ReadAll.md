@@ -17,6 +17,6 @@ The entirety of the decompressed stream. If the entire decompressed stream will 
 Reads and decompresses the stream from the current position until [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF).
 
 ## See also
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadLine)
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
+* [ZStream.Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
+* [ZStream.ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadLine)
+* [ZStream.Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
