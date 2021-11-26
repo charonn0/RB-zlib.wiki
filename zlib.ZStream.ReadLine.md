@@ -18,5 +18,5 @@ The next line of decompressed text, including the EOL sequence.
 Reads one line of decompressed text from the compressed stream. [ZStream.BufferedReading](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading) MUST be `True` otherwise an `IOException` will be raised.
 
 ## See also
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
+* [ZStream.Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
+* [ZStream.ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
