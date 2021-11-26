@@ -22,8 +22,8 @@ If [`BufferedReading`](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Buf
 If `BufferedReading` is `False` then exactly `count` compressed bytes are read and fed into the decompressor. Any decompressed output is returned: depending on the size of the read request and the state of the decompressor this method might return zero bytes. A zero-length return value does not indicate an error or the end of the stream; continue to `Read` from the stream until [EOF=True](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF).
 
 ## See also
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadLine)
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Lookahead](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Lookahead)
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF)
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
+* [ZStream.ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadLine)
+* [ZStream.ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
+* [ZStream.Lookahead](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Lookahead)
+* [ZStream.EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF)
+* [ZStream.Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
