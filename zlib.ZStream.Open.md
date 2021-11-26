@@ -49,5 +49,5 @@ MsgBox(s)
   ```
 
 ## See also
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
+* [ZStream.Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
+* [ZStream.Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
