@@ -13,4 +13,4 @@ The compression level controls the tradeoff between compression speed and compre
 Changes to this property will affect subsequent calls to [Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write). Input from previous calls to `Write` which have already been fed to the compressor but not yet emitted as output will use the previous Level.
 
 ## See also
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Strategy)
+* [ZStream.Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Strategy)
