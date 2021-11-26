@@ -9,4 +9,4 @@
 Returns `True` if zlib reports an error.
 
 ## See also
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).[WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteError)
+* [ZStream.WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteError)
