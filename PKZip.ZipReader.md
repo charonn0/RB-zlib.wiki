@@ -43,6 +43,7 @@ This example scans through the archive until it finds a file with a specific nam
 * [ArchiveComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.ArchiveComment)
 * [CompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CompressionLevel)
 * [Count](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.Count)
+* [CurrentDataOffset](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentDataOffset)
 * [CurrentIndex](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentIndex)
 * [CurrentMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentMethod)
 * [CurrentModificationDate](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader.CurrentModificationDate)
