@@ -24,7 +24,7 @@ This example generates a Dictionary representing a zip archive file. The Diction
     entry.Value("size") = zip.CurrentSize
     entries.Value(zip.CurrentName) = entry
   Loop Until Not zip.MoveNext(Nil)
-  zip.Close
+  zip.Close()
   
   ' re-open the archive file for raw reading
   Dim binstream As BinaryStream = BinaryStream.Open(zipfile)
@@ -53,4 +53,5 @@ This example generates a Dictionary representing a zip archive file. The Diction
     ' and store it in the Dictionary
     entry.Value("content") = data
   Next
+  binstream.Close()
 ```
