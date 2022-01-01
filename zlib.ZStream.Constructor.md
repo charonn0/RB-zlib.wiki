@@ -9,10 +9,6 @@
  // Constructors available to subclasses
  Protected Sub Constructor(Engine As zlib.Deflater, Destination As Writeable)
  Protected Sub Constructor(Engine As zlib.Inflater, Source As Readable)
-
- // Deprecated constructors
- //Sub Constructor(Source As MemoryBlock,  CompressionLevel As Integer, CompressionStrategy As Integer, Encoding As Integer, MemoryLevel As Integer) // DEPRECATED
- //Sub Constructor(Source As BinaryStream, CompressionLevel As Integer, CompressionStrategy As Integer, Encoding As Integer, MemoryLevel As Integer) // DEPRECATED
 ```
 ## Parameters
 #### `Constructor(MemoryBlock or BinaryStream, Integer, Integer)`
