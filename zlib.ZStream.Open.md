@@ -9,7 +9,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|InputStream|Readable, FolderItem|The existing deflate stream to open|
+|InputStream|Readable, FolderItem|The file or stream to decompress from.|
 |Encoding|Integer|Optional. The [type](https://github.com/charonn0/RB-zlib/wiki/zlib#stream-encoding) of compression.|
 
 ## Return value
