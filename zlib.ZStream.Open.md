@@ -13,10 +13,10 @@
 |Encoding|Integer|Optional. The [type](https://github.com/charonn0/RB-zlib/wiki/zlib#stream-encoding) of compression.|
 
 ## Return value
-A new instance of ZStream, or Nil on error
+A new instance of ZStream.
 
 ## Remarks
-Opens a compressed file or readable stream for decompression.
+Opens a compressed file or readable stream for decompression. On error an exception will be raised.
 
 ## Example
 This example demonstrates how to use the `ZStream.Open` and `ZStream.Create` shared methods in concert with the built-in `BinaryStream` class to read and write a gzip-compressed text file on the user's desktop.
