@@ -7,7 +7,7 @@
 
 ## Remarks
 
-Contains all methods, properties, classes, etc. relating to tape archives.
+Contains all methods, properties, classes, etc. for handling _Unix Standard TAR_ (USTAR) archives.
 
 This module can be used by itself or in concert with one or more compression modules. 
 
