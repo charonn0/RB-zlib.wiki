@@ -13,6 +13,7 @@ This class reads a Zip archive. To create a new instance pass a MemoryBlock, Bin
 Create a new instance, and access the "Current*" properties to read metadata of the current item in the archive.
 
 Call the `MoveNext` method to process the current item and then advance the selection to the next item in the archive. `MoveNext` will return True until an error occurs; note that reaching the end of the archive is technically an error, so check `LastError` for details.
+![Structure of a zip file](https://user-images.githubusercontent.com/585485/157152371-2516a646-8ac9-4af3-af09-beeb3d812020.png)
 
 ### Example
 This example scans through the archive until it finds a file with a specific name and then it extracts only that file:
