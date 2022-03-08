@@ -10,9 +10,12 @@ _Note: For basic archive reading/writing see the [ReadZip](https://github.com/ch
 
 This class reads a Zip archive. To create a new instance pass a MemoryBlock, BinaryStream, or FolderItem containing the archive to the `Constructor` method. The archive is processed one entry at a time, from the first entry to the last.
 
-Create a new instance, and access the "Current*" properties to read metadata of the current item in the archive.
+Create a new instance, and access the `CurrentName`, etc. properties to read metadata of the current item in the archive. Call the `MoveNext` method to process the current item and then advance the selection to the next item in the archive. `MoveNext` will return True until an error occurs; note that reaching the end of the archive is technically an error, so check `LastError` for details.
 
-Call the `MoveNext` method to process the current item and then advance the selection to the next item in the archive. `MoveNext` will return True until an error occurs; note that reaching the end of the archive is technically an error, so check `LastError` for details.
+### What?
+
+OK, so a little explanation is in order. A zip file is a sequence of files, each file is composed of a metadata block and a filedata block. The metadata block of `file 1` is automatically read by the Constructor method so that the `CurrentName`, etc. properties can be populated. This positions the input BinaryStream at the beginning of the filedata block of `file 1`. When you call `MoveNext` the filedata block of `file 1` is read into the the output stream (supplied as a parameter to `MoveNext`), and then the metadata block of `file 2` is read into the `CurrentName`, etc. properties. `file 2` then becomes the "current" item, and will be extracted on the next call to `MoveNext`.
+
 ![Structure of a zip file](https://user-images.githubusercontent.com/585485/157152371-2516a646-8ac9-4af3-af09-beeb3d812020.png)
 
 ### Example
