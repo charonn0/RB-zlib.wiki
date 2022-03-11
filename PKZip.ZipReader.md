@@ -16,7 +16,7 @@ Create a new instance, and access the `CurrentName`, etc. properties to read met
 
 OK, so a little explanation is in order. A zip file is a sequence of files; each file is composed of a metadata block and a filedata block. The metadata block of `file 1` is automatically read by the Constructor method so that the `CurrentName`, etc. properties can be populated. This positions the input BinaryStream at the beginning of the filedata block of `file 1`. 
 
-When `MoveNext` is called, the filedata block of `file 1` is read into the the output parameter, and then the `file 2` metadata block is read into the `CurrentName`, etc. properties. This positions the input BinaryStream at the beginning of the `file 2` filedata block, all set for the next call to `MoveNext`.
+When `MoveNext` is called the filedata block of `file 1` is read into the the output parameter **and** the metadata block of `file 2` is read into the `CurrentName`, etc. properties. This positions the input BinaryStream at the beginning of the filedata block of `file 2`, all set for the next call to `MoveNext`.
 
 ![Structure of a zip file](https://user-images.githubusercontent.com/585485/157152371-2516a646-8ac9-4af3-af09-beeb3d812020.png)
 
