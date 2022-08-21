@@ -31,10 +31,10 @@
 |ModifyDate|Date|Optional. The modification date of the entry.|
 
 ## Return value
-When given a `FolderItem` to append, this method returns the path of the item within the archive.
+When given a `FolderItem` to append, this method returns the path of the item within the archive. If `RelativeRoot` is specified then the entry is stored in the archive using a path that is relative to `RelativeRoot`. If `RelativeRoot` is not specified then the entry is added to the archive root directly.
 
 ## Remarks
-Appends a file or directory to the archive.
+Appends a file or directory to the archive. Note that directory contents are not added; use `ZipWriter.AppendDirectory` for that.
 
 ## See also
 * [ZipWriter.AppendDirectory](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.AppendDirectory)
