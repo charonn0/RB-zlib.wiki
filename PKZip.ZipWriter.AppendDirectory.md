@@ -2,7 +2,8 @@
 
 ## Method Signature
 ```xojo 
- Sub AppendDirectory(Entry As FolderItem, RelativeRoot As FolderItem = Nil)
+      Sub AppendDirectory(Entry As FolderItem, RelativeRoot As FolderItem = Nil)
+ Function AppendDirectory(Entry As FolderItem, RelativeRoot As FolderItem = Nil) As String
 ```
 
 ## Parameters
@@ -11,8 +12,11 @@
 |Entry|FolderItem|The directory to append to the archive.|
 |RelativeRoot|FolderItem|Optional. The root directory of the archive (see remarks).|
 
+## Return value
+The version that returns a value returns the path of the added directory within the archive. If the `RelativeRoot` parameter is not specified then then the return value is the empty string.
+
 ## Remarks
-Adds the directory represented by the `Entry` parameter to the archive. If `RelativeRoot` is specified then the `Entry` and all subdirectories and files within it will be stored as a sub directory (named as `Entry.Name`) of the archive root. If `RelativeRoot` is not specified then all subdirectories and files within the `Entry` directory are added to the archive root rather than in a subdirectory.
+Recursively adds the directory represented by the `Entry` parameter to the archive. If `RelativeRoot` is specified then files/subdirectories are stored in the archive using paths relative to `RelativeRoot`. If `RelativeRoot` is not specified then all files/subdirectories are added to the archive root directly.
 
 For example, assume you have a directory with four items:
 
@@ -23,3 +27,6 @@ For example, assume you have a directory with four items:
        |-File3
 
 Calling `AppendDirectory(SubDir)` will add `File1`, `File2`, and `File3` to the root of the zip archive. Calling `AppendDirectory(SubDir, Root)` will add a directory, named "Subdir" and containing the three files, to the root of the zip archive.
+
+## See also
+* [ZipWriter.AppendEntry](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.AppendEntry)
