@@ -44,8 +44,8 @@ Dim s As String
 Do Until gzipstream.EOF
   s = gzipstream.Read(1024 * 64)
 Loop
-gzipstream.Close
-filestream.Close
+gzipstream.Close()
+filestream.Close()
 
 MsgBox(s)
   ```
