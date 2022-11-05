@@ -1,5 +1,5 @@
 ## [Overview](https://github.com/charonn0/RB-zlib/wiki)
-* [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib)
+* [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib) (General compression)
   * Classes
     * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
     * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
