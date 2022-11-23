@@ -23,12 +23,13 @@ This class represents a compression stream. If you don't need low-level control 
 * [Tune](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Tune)
 
 ## Properties
-* [DataType](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.DataType)
-* [Dictionary](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Dictionary)
-* [Encoding](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Encoding)
-* [IsOpen](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
-* [Level](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Level)
-* [Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Strategy)
+* [DataType As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.DataType)
+* [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Dictionary)
+* [Encoding As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Encoding)
+* [IsOpen As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
+* [Level As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Level)
+* [Pending As Single](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Pending)
+* [Strategy As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Strategy)
 
 ## Example
 This example gzips a string:
