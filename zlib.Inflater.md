@@ -13,16 +13,17 @@ This class represents a decompression stream. If you don't need low-level contro
 * [Avail_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_Out)
 * [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Constructor)
 * [Inflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Inflate)
+* [InflateMark](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.InflateMark)
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.LastError)
 * [SyncToNextFlush](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.SyncToNextFlush)
 * [Total_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_In)
 * [Total_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_Out)
 
 ## Properties
-* [DataType](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.DataType)
-* [Dictionary](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Dictionary)
-* [Encoding](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Encoding)
-* [IsOpen](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
+* [DataType As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.DataType)
+* [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Dictionary)
+* [Encoding As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Encoding)
+* [IsOpen As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
 
 ## Example
 This example gunzips a string:
