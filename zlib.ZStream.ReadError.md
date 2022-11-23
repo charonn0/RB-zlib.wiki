@@ -6,7 +6,7 @@
 ```
 
 ## Return value
-Returns `True` if zlib reports an error.
+Returns `True` if the source Readable object or zlib report an error.
 
 ## See also
 * [ZStream.WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteError)
