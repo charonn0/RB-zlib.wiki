@@ -33,8 +33,10 @@ This class implements the [Readable](http://docs.xojo.com/index.php/Readable) an
 
 ## Properties
 * [BufferedReading As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading)
+* [Deflater As zlib.Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Deflater)
 * [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Dictionary)
 * [Encoding As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Encoding)
+* [Inflater As zlib.Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Inflater)
 * [IsReadable As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsReadable)
 * [IsWriteable As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsWriteable)
 * [LastError As Int32](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.LastError)
