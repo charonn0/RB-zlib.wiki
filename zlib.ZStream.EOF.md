@@ -1,8 +1,9 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).EOF
 
-## Method Signature
+## Method Signatures
 ```xojo 
  Function EOF() As Boolean
+ Private Function EndOfFile() As Boolean ' Xojo 2019r2 and newer
 ```
 
 ## Return value
