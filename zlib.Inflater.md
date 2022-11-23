@@ -24,6 +24,7 @@ This class represents a decompression stream. If you don't need low-level contro
 * [DataType As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.DataType)
 * [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Dictionary)
 * [Encoding As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Encoding)
+* [IgnoreChecksums As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.IgnoreChecksums)
 * [IsOpen As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.IsOpen)
 
 ## Example
