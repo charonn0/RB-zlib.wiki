@@ -15,6 +15,7 @@ This class represents a decompression stream. If you don't need low-level contro
 * [Inflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Inflate)
 * [InflateMark](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.InflateMark)
 * [LastError](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.LastError)
+* [Reset](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Reset)
 * [SyncToNextFlush](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.SyncToNextFlush)
 * [Total_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_In)
 * [Total_Out](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Total_Out)
