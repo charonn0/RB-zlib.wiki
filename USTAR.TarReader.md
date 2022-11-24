@@ -41,6 +41,7 @@ This example scans through the archive until it finds a file with a specific nam
 ## Properties
 * [~~CurrentFileSize~~](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentFileSize)
 * [CurrentGroup](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentGroup)
+* [CurrentLinkTarget](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentLinkTarget)
 * [CurrentMode](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentMode)
 * [CurrentModificationDate](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentModificationDate)
 * [CurrentName](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader.CurrentName)
