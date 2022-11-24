@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Constructs a new TarWriter.
+Constructs a new empty TarWriter.
