@@ -12,4 +12,4 @@
 |ModDate|Date|The modification date for the entry.|
 
 ## Remarks
-Sets the modification date for the entry. When not specified the modification date will be the current date.
+Sets the modification date for the entry. When not specified the modification date will be the current date. The zip date format has a year range of 1980-2099, a resolution of 2 seconds, and no time zone.
