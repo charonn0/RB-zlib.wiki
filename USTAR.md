@@ -31,6 +31,7 @@ To use this module by itself without compression set all "enabler" constants to 
 * [IsTarred](https://github.com/charonn0/RB-zlib/wiki/USTAR.IsTarred)
 * [ListTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.ListTar)
 * [ReadTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.ReadTar)
+* [TestTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.TestTar)
 * [WriteTar](https://github.com/charonn0/RB-zlib/wiki/USTAR.WriteTar)
 
 
