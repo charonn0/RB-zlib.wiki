@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-The compression level that was used on the current entry. 0=none; 1=fastest; 9=best.
+The compression level that was used on the current entry. Some archivers do not fill in this information. 0=none; 1=fastest; 9=best.
