@@ -14,4 +14,4 @@
 Returns `True` if the operation was successful.
 
 ## Remarks
-This method tests the integrity of the `ZipFile`.
+Extracts the archive while discarding all output. If the operation completes without error then the archive is not corrupt.
