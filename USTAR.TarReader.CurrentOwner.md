@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-The owner ID of the current entry.
+The user ID of the current entry.
