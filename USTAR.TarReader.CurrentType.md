@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-The type of the current entry.
+Returns a member of the `EntryType` enum, indicating the type of entry (file, ' directory, symlink, etc.)
 
 ## See also
 * [USTAR.EntryType](https://github.com/charonn0/RB-zlib/wiki/USTAR.EntryType)
