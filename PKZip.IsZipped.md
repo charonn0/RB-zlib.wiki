@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).IsZipped
 
 ## Method Signature
-```xojo
+```realbasic
  Function IsZipped(Extends TargetFile As FolderItem, ScanStructure As Boolean = False) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Write
 
 ## Method Signature
-```xojo 
+```realbasic 
  Sub Write(Text As String)
 ```
 

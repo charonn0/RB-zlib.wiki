@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Tune
 
 ## Method Signatures
-```xojo 
+```realbasic 
  Function Tune(GoodLength As Integer, MaxLazy As Integer, NiceLength As Integer, MaxChain As Integer) As Boolean
 ```
 

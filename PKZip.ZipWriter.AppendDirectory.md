@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter).AppendDirectory
 
 ## Method Signature
-```xojo 
+```realbasic 
       Sub AppendDirectory(Entry As FolderItem, RelativeRoot As FolderItem = Nil)
  Function AppendDirectory(Entry As FolderItem, RelativeRoot As FolderItem = Nil) As String
 ```

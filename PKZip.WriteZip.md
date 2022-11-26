@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).WriteZip
 
 ## Method Signatures
-```xojo
+```realbasic
  Protected Function WriteZip(ToArchive() As FolderItem, OutputStream As BinaryStream, RelativeRoot As FolderItem, CompressionLevel As Integer = 6, CompressionMethod As Integer = -1) As Boolean
  Protected Function WriteZip(ToArchive() As FolderItem, OutputFile As FolderItem, RelativeRoot As FolderItem, Overwrite As Boolean = False, CompressionLevel As Integer = 6, CompressionMethod As Integer = -1) As Boolean
  Protected Function WriteZip(ToArchive As FolderItem, OutputStream As BinaryStream, CompressionLevel As Integer = 6, CompressionMethod As Integer = -1) As Boolean
@@ -57,7 +57,7 @@ If the `ToArchive` parameter is an array of FolderItems then those items are add
 
 ## Example
 This example creates a new zip archive by recursively compressing a directory structure:
-```xojo
+```realbasic
   Dim zipfile As FolderItem = GetSaveFolderItem("", "output.zip") ' the zip file
   Dim target As FolderItem = SelectFolder() '  the target folder
   If Not PKZip.WriteZip(target, zipfile) Then MsgBox("Zip error!")

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Encoding
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim Encoding As Integer
  ```
 

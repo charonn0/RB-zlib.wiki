@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Encoding
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim Encoding As Integer
  ```
 

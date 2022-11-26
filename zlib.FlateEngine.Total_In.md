@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[FlateEngine](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine).Total_In
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function Total_In() As UInt32
 ```
 

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Adler32Combine
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function Adler32Combine(Adler1 As UInt32, Adler2 As UInt32, Length2 As UInt32) As UInt32
 ```
 
@@ -20,7 +20,7 @@ For two sequences of bytes, `seq1` and `seq2` with lengths `len1` and `len2`, [A
 
 In other words:
 
-```xojo
+```realbasic
   Dim seq1 As String = "Hello, "
   Dim seq2 As String = "World!"
   Dim a1 As UInt32 = zlib.Adler32(seq1)

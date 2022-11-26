@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).Reset
 
 ## Method Signature
-```xojo 
+```realbasic 
  Sub Reset(Encoding As Integer = 0)
 ```
 

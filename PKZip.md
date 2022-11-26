@@ -1,7 +1,7 @@
 # PKZip
 
 ## Module declaration
-```xojo
+```realbasic
  Module PKZip
 ```
 

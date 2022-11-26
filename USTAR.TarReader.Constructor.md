@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).[TarReader](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader).Constructor
 
 ## Method Signatures
-```xojo 
+```realbasic 
  Sub Constructor(TarStream As Readable)
  Sub Constructor(TarStream As FolderItem)
  Sub Constructor(TarStream As MemoryBlock)

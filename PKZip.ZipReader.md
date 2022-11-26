@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).ZipReader
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class ZipReader
 ```
 
@@ -22,7 +22,7 @@ When `MoveNext` is called the filedata block of `file 1` is read into the the ou
 
 ### Example
 This example scans through the archive until it finds a file with a specific name and then it extracts only that file:
-```xojo
+```realbasic
   Dim zipfile As FolderItem = GetOpenFolderItem("") ' the zip archive to read
   Dim zip As New PKZip.ZipReader(zipfile)
   Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")

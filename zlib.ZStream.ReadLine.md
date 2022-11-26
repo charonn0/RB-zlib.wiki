@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).ReadLine
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function ReadLine(encoding As TextEncoding = Nil, EOL As String = "") As String
 ```
 

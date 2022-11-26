@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader).MoveToPath
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function MoveToPath(PathName As String, Index As Integer = 0) As Boolean
 ```
 
@@ -22,7 +22,7 @@ If the `PathName` was not found then the reader's position is returned to where 
 ## Example
 This example extracts a specific file from an archive and writes it to the user's desktop:
 
-```xojo
+```realbasic
   Dim zipfile As FolderItem = GetOpenFolderItem("") ' the zip archive to read
   Dim zip As New PKZip.ZipReader(zipfile)
   If zip.MoveToPath("path/to/the/file.txt") Then

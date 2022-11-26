@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Adler32
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function Adler32(NewData As MemoryBlock, LastAdler As UInt32 = 0, NewDataSize As Integer = -1) As UInt32
 ```
 
@@ -20,7 +20,7 @@ This function computes an [Adler32](https://en.wikipedia.org/wiki/Adler-32) chec
 
 For example:
 
-```xojo
+```realbasic
  Dim a1 As UInt32 = zlib.Adler32("Hello, ")
  Dim a2 As UInt32 = zlib.Adler32("World!", a1) ' continue from a1
  If zlib.Adler32("Hello, World!") = a2 Then 

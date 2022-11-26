@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CRC32
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function CRC32(NewData As MemoryBlock, LastCRC As UInt32 = 0, NewDataSize As Integer = -1) As UInt32
 ```
 
@@ -20,7 +20,7 @@ This function computes a [CRC32](https://en.wikipedia.org/wiki/Cyclic_redundancy
 
 For example:
 
-```xojo
+```realbasic
  Dim c1 As UInt32 = zlib.CRC32("Hello, ")
  Dim c2 As UInt32 = zlib.CRC32("World!", c1) ' continue from c1
  If zlib.CRC32("Hello, World!") = c2 Then 

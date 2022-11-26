@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Sync
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function Sync(MaxCount As Integer = -1) As Boolean
 ```
 

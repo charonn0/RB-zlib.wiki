@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).TotalOut
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim TotalOut As UInt32
  ```
 

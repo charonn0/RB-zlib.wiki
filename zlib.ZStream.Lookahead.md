@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Lookahead
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function Lookahead(encoding As TextEncoding = Nil) As String
 ```
 

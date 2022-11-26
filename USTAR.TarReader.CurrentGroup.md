@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).[TarReader](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader).CurrentGroup
 
 ## Property Declaration
-```xojo 
+```realbasic 
  Dim CurrentGroup As Integer
 ```
 

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Encoding
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim Encoding As Integer
  ```
 

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Deflate
 
 ## Method Signatures
-```xojo
+```realbasic
  Protected Function Deflate(Source As FolderItem,  Destination As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Overwrite As Boolean = False, Encoding As Integer = zlib.DEFLATE_ENCODING) As Boolean
  Protected Function Deflate(Source As FolderItem,  Destination As Writeable,  CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.DEFLATE_ENCODING) As Boolean
  Protected Function Deflate(Source As MemoryBlock, Destination As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Overwrite As Boolean = False, Encoding As Integer = zlib.DEFLATE_ENCODING) As Boolean
@@ -30,13 +30,13 @@ Compresses data from the `Source` argument into the `Destination` argument; meth
 
 ## Examples
 Compress a string into a string:
-```xojo
+```realbasic
   Dim data As String = "hello, world!"
   Dim deflated As String = zlib.Deflate(data)
 ```
 
 Compress a string into a file:
-```xojo
+```realbasic
   Dim data As String = "hello, world!"
   Dim deflated As FolderItem = SpecialFolder.Desktop.Child("example.bin")
   If Not zlib.Deflate(data, deflated) Then
@@ -45,7 +45,7 @@ Compress a string into a file:
 ```
 
 Compress a file into a string:
-```xojo
+```realbasic
   Dim data As FolderItem = SpecialFolder.Desktop.Child("example.bin")
   Dim deflated As String = zlib.Deflate(data)
 ```

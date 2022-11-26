@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter).CompressionMethod
 
 ## Property Declaration
-```xojo 
+```realbasic 
  Dim CompressionMethod As Integer
 ```
 

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Level
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim Level As Integer
  ```
 

@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Version
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function Version() As String
 ```
 

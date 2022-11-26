@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Inflater
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class Inflater
 ```
 
@@ -30,7 +30,7 @@ This class represents a decompression stream. If you don't need low-level contro
 ## Example
 This example gunzips a string:
 
-```xojo
+```realbasic
   Dim gzstring As String ' assume a gzipped string 
   Dim inf As New zlib.Inflater(zlib.GZIP_ENCODING)
   Dim uncompressed As String = inf.Inflate(gzstring)

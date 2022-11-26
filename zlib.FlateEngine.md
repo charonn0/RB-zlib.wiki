@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).FlateEngine
 
 ## Class Declaration
-```xojo
+```realbasic
  Private Class FlateEngine
 ```
 

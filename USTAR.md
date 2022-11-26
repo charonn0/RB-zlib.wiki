@@ -1,7 +1,7 @@
 # USTAR
 
 ## Module declaration
-```xojo
+```realbasic
  Module USTAR
 ```
 

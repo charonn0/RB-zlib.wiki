@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).ListZip
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function ListZip(ZipFile As FolderItem) As String()
 ```
 

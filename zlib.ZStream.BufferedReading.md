@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).BufferedReading
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim BufferedReading As Boolean
  ```
 

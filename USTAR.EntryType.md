@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).EntryType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum EntryType
     File
     Directory

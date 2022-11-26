@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader).CurrentDataOffset
 
 ## Property Declaration
-```xojo 
+```realbasic 
  Dim CurrentDataOffset As UInt64
 ```
 
@@ -11,7 +11,7 @@ Returns the offset in the stream where the current item's compressed data begins
 ## Example
 This example generates a Dictionary representing a zip archive file. The Dictionary uses the full path of each entry as the key and stores another dictionary of metadata under each key. It then uses these metadata entries to decompress the actual entry and stores the results as a MemoryBlock back into the metadata Dictionary.
 
-```xojo
+```realbasic
   Dim zipfile As FolderItem = GetOpenFolderItem("") ' the zip archive to examine
   Dim zip As New PKZip.ZipReader(zipfile)
   Dim entries As New Dictionary

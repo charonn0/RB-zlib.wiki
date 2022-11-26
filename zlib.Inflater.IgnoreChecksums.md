@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).IgnoreChecksums
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim IgnoreChecksums As Boolean
  ```
 

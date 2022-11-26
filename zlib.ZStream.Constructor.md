@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Constructor
 
 ## Method Signatures
-```xojo
+```realbasic
  // General purpose constructors
  Sub Constructor(Source As MemoryBlock,  CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.Z_DETECT)
  Sub Constructor(Source As BinaryStream, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.Z_DETECT)
@@ -41,7 +41,7 @@ To use the protected constructors create a custom subclass of `ZStream` and use 
 ## Example
 This example creates a ZStream from a zero-length MemoryBlock and writes(compresses) as string into it, then it creates a second ZStream for reading the compressed string:
 
-```xojo
+```realbasic
   Dim data As New MemoryBlock(0)
   Dim z As New zlib.ZStream(data)
   z.Write("Hello, world!")

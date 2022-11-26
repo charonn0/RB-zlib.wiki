@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).ZipWriter
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class ZipWriter
 ```
 
@@ -18,7 +18,7 @@ The number of files in a single archive is technically limited to 65535, however
 The zip format does not forbid having two or more entries with identical names, however this class does not support creating such archives.
 
 ## Example
-```xojo
+```realbasic
   Dim zip As New PKZip.ZipWriter
   zip.ArchiveComment = "This is an archive comment."
 

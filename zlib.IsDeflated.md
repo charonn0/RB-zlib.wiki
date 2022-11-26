@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).IsDeflated
 
 ## Method Signature
-```xojo
+```realbasic
  Function IsDeflated(Extends TargetFile As FolderItem) As Boolean
 ```
 

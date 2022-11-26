@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).[TarWriter](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter).AppendEntry
 
 ## Method Signatures
-```xojo 
+```realbasic 
  Function AppendEntry(Entry As FolderItem, Optional RelativeRoot As FolderItem) As String
  Sub AppendEntry(Path As String, Data As MemoryBlock, ModifyDate As Date = Nil)
  Sub AppendEntry(Path As String, Data As Readable, Length As UInt32, ModifyDate As Date = Nil, Mode As Permissions = Nil)

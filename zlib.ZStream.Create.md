@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Create
 
 ## Method Signatures
-```xojo
+```realbasic
  Shared Function Create(OutputStream As Writeable,  CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.DEFLATE_ENCODING) As zlib.ZStream
  Shared Function Create(OutputStream As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Overwrite As Boolean = False, Encoding As Integer = zlib.DEFLATE_ENCODING) As zlib.ZStream
 ```
@@ -23,7 +23,7 @@ Creates a new deflate stream for writing. Compressed data will be written to the
 ## Example
 This example demonstrates how to use the `ZStream.Open` and `ZStream.Create` shared methods in concert with the built-in `BinaryStream` class to read and write a gzip-compressed text file on the user's desktop.
 
-```xojo
+```realbasic
 Dim outfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
 Dim filestream As BinaryStream
 Dim gzipstream As zlib.ZStream

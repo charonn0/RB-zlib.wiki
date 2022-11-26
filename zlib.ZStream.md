@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).ZStream
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class ZStream
  Implements Readable,Writeable
 ```
@@ -53,7 +53,7 @@ This class implements the [Readable](http://docs.xojo.com/index.php/Readable) an
 ## Example
 This example creates an in-memory compression stream by calling [Constructor(MemoryBlock)](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Constructor), and writes some data that will be compressed using GZip at maximum compression:
 
-```xojo
+```realbasic
   Dim output As New MemoryBlock(0)
   Dim compressor As New zlib.ZStream(output, zlib.Z_BEST_COMPRESSION, zlib.GZIP_ENCODING)
   compressor.Write("Hello, world!")
@@ -62,7 +62,7 @@ This example creates an in-memory compression stream by calling [Constructor(Mem
 
 This example reads raw compressed bytes from a `BinaryStream` that also has sections of uncompressed bytes. `BufferedReading` is set to `False` because we need the `ZStream` to read exactly the number of bytes we tell it to. 
 
-```xojo
+```realbasic
   Dim binstream As BinaryStream = BinaryStream.Open(GetOpenFolderItem(""))
   Dim decompressor As zlib.ZStream = zlib.ZStream.Open(binstream, zlib.RAW_ENCODING)
   decompressor.BufferedReading = False

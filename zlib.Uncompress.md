@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).Uncompress ([Deprecated](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflate))
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function Uncompress(Data As MemoryBlock, ExpandedSize As Integer = -1, DataSize As Integer = -1) As MemoryBlock
 ```
 

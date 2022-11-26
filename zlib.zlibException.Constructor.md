@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[zlibException](https://github.com/charonn0/RB-zlib/wiki/zlib.zlibException).Constructor
 
 ## Method Signature
-```xojo 
+```realbasic 
  Sub Constructor(ErrorCode As Integer)
 ```
 

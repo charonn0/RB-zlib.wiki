@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Pending
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim Pending As Single
  ```
 

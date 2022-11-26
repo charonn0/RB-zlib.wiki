@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).GUnZip
 
 ## Method Signatures
-```xojo
+```realbasic
  Protected Function GUnZip(Source As FolderItem, Destination As FolderItem, Overwrite As Boolean = False) As Boolean
  Protected Function GUnZip(Source As FolderItem, Destination As Writeable) As Boolean
  Protected Function GUnZip(Source As MemoryBlock, Destination As FolderItem, Overwrite As Boolean = False) As Boolean

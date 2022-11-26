@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).[TarWriter](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter).AppendDirectory
 
 ## Method Signature
-```xojo 
+```realbasic 
  Sub AppendDirectory(Entry As FolderItem, RelativeRoot As FolderItem = Nil)
 ```
 

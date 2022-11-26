@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).[TarReader](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader).MoveNext
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function MoveNext(ExtractTo As Writeable) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # zlib
 
 ## Module declaration
-```xojo
+```realbasic
  Module zlib
 ```
 

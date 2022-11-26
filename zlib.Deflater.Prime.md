@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).Prime
 
 ## Method Signatures
-```xojo 
+```realbasic 
  Function Prime(Bits As Integer, Value As Integer) As Boolean
 ```
 

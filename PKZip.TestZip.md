@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).TestZip
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function TestZip(ZipFile As FolderItem) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [USTAR](https://github.com/charonn0/RB-zlib/wiki/USTAR).TestTar
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function TestTar(TarFile As FolderItem) As Boolean
 ```
 

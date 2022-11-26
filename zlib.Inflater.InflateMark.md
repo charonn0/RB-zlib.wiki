@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater).InflateMark
 
 ## Method Signatures
-```xojo 
+```realbasic 
  Function InflateMark() As UInt32
 ```
 

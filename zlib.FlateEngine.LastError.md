@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[FlateEngine](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine).LastError
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function LastError() As Integer
 ```
 

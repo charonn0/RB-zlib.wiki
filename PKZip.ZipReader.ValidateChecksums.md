@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader).ValidateChecksums
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim ValidateChecksums As Boolean
 ```
 

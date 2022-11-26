@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader).LastError
 
 ## Property Declaration
-```xojo 
+```realbasic 
  Dim LastError As Int32
 ```
 

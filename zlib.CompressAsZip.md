@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CompressAsZip
 
 ## Method Signature
-```xojo
+```realbasic
  Function CompressAsZip(Extends Root As FolderItem, Optional OutputFile As FolderItem) As FolderItem
 ```
 

@@ -1,7 +1,7 @@
 # [PKZip](https://github.com/charonn0/RB-zlib/wiki/PKZip).[ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter).SetEntryCompressionLevel
 
 ## Method Signature
-```xojo 
+```realbasic 
  Sub SetEntryCompressionLevel(Path As String, CompressionLevel As Integer)
 ```
 

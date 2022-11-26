@@ -1,7 +1,7 @@
 # [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[FlateEngine](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine).Avail_In
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function Avail_In() As UInt32
 ```
 
