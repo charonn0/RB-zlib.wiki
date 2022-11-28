@@ -2,11 +2,11 @@
 
 ## Method Signatures
 ```realbasic
- // General purpose constructors
+ ' General purpose constructors
  Sub Constructor(Source As MemoryBlock,  CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.Z_DETECT)
  Sub Constructor(Source As BinaryStream, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.Z_DETECT)
 
- // Constructors available to subclasses
+ ' Constructors available to subclasses
  Protected Sub Constructor(Engine As zlib.Deflater, Destination As Writeable)
  Protected Sub Constructor(Engine As zlib.Inflater, Source As Readable)
 ```
