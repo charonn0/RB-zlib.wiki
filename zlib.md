@@ -2,7 +2,7 @@
 
 ## Module declaration
 ```realbasic
- Module zlib
+ Protected Module zlib
 ```
 
 ## Remarks
