@@ -23,6 +23,7 @@ To use this module by itself without compression set all "enabler" constants to 
 
 ##  Classes
 
+* [TarException](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarException)
 * [TarReader](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarReader)
 * [TarWriter](https://github.com/charonn0/RB-zlib/wiki/USTAR.TarWriter)
 
