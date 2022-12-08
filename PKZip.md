@@ -22,6 +22,7 @@ To use this module by itself without compression set all "enabler" constants to 
 
 ##  Classes
 
+* [ZipException](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipException)
 * [ZipReader](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipReader)
 * [ZipWriter](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter)
 
