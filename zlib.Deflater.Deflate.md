@@ -11,14 +11,14 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Data|`MemoryBlock`|The next chunk of data to compress.|
-|Flushing|`Integer`|Optional. If specified, indicates whether (and how) pending output should be flushed ([see remarks](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Deflate/_edit#flushing).)|
+|Flushing|`Integer`|Optional. If specified, indicates whether (and how) pending output should be flushed ([see remarks](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Deflate#flushing).)|
 
 ### `Deflate(Readable, Writeable, Integer, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |ReadFrom|[`Readable`](http://docs.xojo.com/index.php/Readable)|The stream from which to read uncompressed data.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|The stream to which compressed data will be written.|
-|Flushing|`Integer`|Optional. If specified, indicates whether (and how) pending output should be flushed ([see remarks](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Deflate/_edit#flushing).)|
+|Flushing|`Integer`|Optional. If specified, indicates whether (and how) pending output should be flushed ([see remarks](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Deflate#flushing).)|
 |ReadCount|`Integer`|Optional. If specified, the number of uncompressed bytes to read.|
 
 
