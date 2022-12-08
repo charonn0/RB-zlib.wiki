@@ -10,16 +10,6 @@ This exception type will be raised if a required zlib function call returns an e
 
 ## Error numbers
 
-### Archive errors
-|Name|Number|Comment|
-|----|------|-------|
-|ERR_NOT_ZIPPED|`-200`|The archive is not zipped.|
-|ERR_INVALID_ENTRY|`-201`|The archive entry is corrupt.|
-|ERR_END_ARCHIVE|`-202`|The archive contains no additional entries.|
-|ERR_UNSUPPORTED_COMPRESSION|`-203`|The archive entry uses a non-standard compression algorithm.|
-|ERR_CHECKSUM_MISMATCH|`-204`|The archive entry failed verification.|
-
-### zlib errors
 |Name|Number|Comment|
 |----|------|-------|
 |Z_NEED_DICT|`2`|The stream is compressed with a custom dictionary.|
