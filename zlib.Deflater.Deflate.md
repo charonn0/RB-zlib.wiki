@@ -11,14 +11,14 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Data|`MemoryBlock`|The next chunk of data to compress.|
-|Flushing|`Integer`|Optional. If specified, indicates whether (and how) pending output should be flushed.|
+|Flushing|`Integer`|Optional. If specified, indicates whether (and how) pending output should be flushed ([see remarks](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Deflate/_edit#flushing).)|
 
 ### `Deflate(Readable, Writeable, Integer, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |ReadFrom|[`Readable`](http://docs.xojo.com/index.php/Readable)|The stream from which to read uncompressed data.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|The stream to which compressed data will be written.|
-|Flushing|`Integer`|Optional. If specified, indicates whether (and how) pending output should be flushed.|
+|Flushing|`Integer`|Optional. If specified, indicates whether (and how) pending output should be flushed ([see remarks](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Deflate/_edit#flushing).)|
 |ReadCount|`Integer`|Optional. If specified, the number of uncompressed bytes to read.|
 
 
@@ -37,6 +37,7 @@ In both versions the unprocessed portion of the input is retained by the compres
 
 If the compressor needed more uncompressed bytes than were provided then zero bytes will be emitted and `Avail_Out` will be `>0`. Call `Deflate` again with more uncompressed bytes until `Avail_Out=0`. If there are no more uncompressed bytes then call `Deflate` with zero uncompressed bytes (or specify `Nil` as the `ReadFrom` parameter) and `Z_FINISH` as the `Flushing` parameter.
 
+### Flushing
 The `Flushing` parameter may be one of the following constants
 |Name|Comment|
 |----|-------|
