@@ -2,7 +2,7 @@
 
 ## Module declaration
 ```realbasic
- Module USTAR
+ Protected Module USTAR
 ```
 
 ## Remarks
