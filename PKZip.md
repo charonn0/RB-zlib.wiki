@@ -2,7 +2,7 @@
 
 ## Module declaration
 ```realbasic
- Module PKZip
+ Protected Module PKZip
 ```
 
 ## Remarks
