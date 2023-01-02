@@ -7,7 +7,7 @@
 
 ## Remarks
 
-Contains all methods, properties, classes, etc. relating to zip archives.
+Contains all methods, properties, classes, etc. relating to zip archives. (The "PK" in "PKZip" refers to the format's creator, Phil Katz.)
 
 This module can be used by itself or in concert with one or more compression modules. 
 
