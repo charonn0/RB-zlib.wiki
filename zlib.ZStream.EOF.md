@@ -2,8 +2,8 @@
 
 ## Method Signatures
 ```realbasic 
- Function EOF() As Boolean
- Private Function EndOfFile() As Boolean ' Xojo 2019r2 and newer
+ Function EOF() As Boolean Implements Readable.EOF
+ Private Function EndOfFile() As Boolean Implements Readable.EndOfFile ' Xojo 2019r2 and newer
 ```
 
 ## Return value
