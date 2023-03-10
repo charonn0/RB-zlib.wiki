@@ -1,4 +1,5 @@
 ## [Overview](https://github.com/charonn0/RB-zlib/wiki)
+<sup>Entry-level points of interest denoted by "☜"</sup>
 * [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib) (Compression and decompression)
   * Classes
     * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
