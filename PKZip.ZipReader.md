@@ -24,18 +24,20 @@ When `MoveNext` is called the filedata block of `file 1` is read into the the ou
 This example scans through the archive until it finds a file with a specific name and then it extracts only that file:
 ```realbasic
   Dim zipfile As FolderItem = GetOpenFolderItem("") ' the zip archive to read
-  Dim zip As New PKZip.ZipReader(zipfile)
-  Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")
-  Dim output As BinaryStream = BinaryStream.Create(outputfile)
-  Do 
+  Dim zip As New PKZip.ZipReader(zipfile) ' read the metadata of the first entry
+  Do
     If zip.CurrentName = "path/to/the/file.txt" Then
-      ' we found the file. Extract it into the output stream
+      ' the current entry is the one we want
+      Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")
+      Dim output As BinaryStream = BinaryStream.Create(outputfile)
+      ' extract the filedata of the current item
       Call zip.MoveNext(output)
+      output.Close()
       Exit Do ' done
     End If
-  Loop Until Not zip.MoveNext(Nil) ' skip extraction and load the next entry
-  output.Close
-  zip.Close
+    ' the current entry is not the one we want. Skip the filedata and load the next entry's metadata
+  Loop Until Not zip.MoveNext(Nil)
+  zip.Close()
 ```
 
 ## Methods
