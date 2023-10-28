@@ -56,6 +56,7 @@ The zip format does not forbid having two or more entries with identical names, 
 * [SetEntryComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryComment)
 * [SetEntryCompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionLevel)
 * [SetEntryCompressionMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryCompressionMethod)
+* [SetEntryContent](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryContent)
 * [SetEntryExtraData](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryExtraData)
 * [SetEntryModificationDate](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.SetEntryModificationDate)
 
