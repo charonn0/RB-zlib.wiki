@@ -64,3 +64,8 @@ The zip format does not forbid having two or more entries with identical names, 
 * [ArchiveComment](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.ArchiveComment)
 * [CompressionLevel](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.CompressionLevel)
 * [CompressionMethod](https://github.com/charonn0/RB-zlib/wiki/PKZip.ZipWriter.CompressionMethod)
+
+## Constants
+### `Protected Const OUTPUT_SEEKABLE = True`
+
+In cases where it's not possible to seek backwards in the output stream the zip spec supports storing certain metadata in an optional 'footer' that follows compressed data instead of in the regular 'header' that precedes it. This is not really useful to us, but if for some reason you need to generate archives with the optional entry footers you can set this constant to `False`
