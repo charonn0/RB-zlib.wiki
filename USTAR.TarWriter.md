@@ -15,7 +15,8 @@ Create a new instance, and then use the `AppendDirectory` and/or `AppendEntry` m
   Dim tar As New USTAR.TarWriter()
   
   ' Add a file to the archive root
-  Call tar.AppendEntry(GetOpenFolderItem(""))
+  Dim file As FolderItem = GetOpenFolderItem("")
+  Call tar.AppendEntry(file)
   
   ' recursively add contents of directory to archive root
   Dim dir As FolderItem = SelectFolder()
