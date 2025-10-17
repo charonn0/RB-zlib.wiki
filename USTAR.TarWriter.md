@@ -32,7 +32,8 @@ Create a new instance, and then use the `AppendDirectory` and/or `AppendEntry` m
   tar.DeleteEntry("path/to/be/deleted/")
   
   ' finish
-  tar.Commit(SpecialFolder.Desktop.Child("test.tar"))
+  Dim output As FolderItem = SpecialFolder.Desktop.Child("test.tar")
+  tar.Commit(output)
 ```
 
 ## Methods
