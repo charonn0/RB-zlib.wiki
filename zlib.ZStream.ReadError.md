@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).ReadError
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).ReadError
 
 ## Method Signature
 ```realbasic 
@@ -9,4 +9,4 @@
 Returns `True` if the source Readable object or zlib report an error.
 
 ## See also
-* [ZStream.WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteError)
+* [CompressedStream.WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.WriteError)

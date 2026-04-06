@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).EOF
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).EOF
 
 ## Method Signatures
 ```realbasic 
@@ -10,4 +10,4 @@
 Returns `True` if the compressed stream has no more data. If the stream is not opened for reading/decompression then this method will always return `False`.
 
 ## See also
-* [ZStream.Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
+* [CompressedStream.Read](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Read)

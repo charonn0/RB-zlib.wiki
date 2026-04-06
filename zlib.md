@@ -14,7 +14,7 @@ Contains all methods, properties, classes, etc. relating to zlib.
 * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
 * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
 * [zlibException](https://github.com/charonn0/RB-zlib/wiki/zlib.zlibException)
-* [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream)
+* [CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream)
 
 
 ##  Methods

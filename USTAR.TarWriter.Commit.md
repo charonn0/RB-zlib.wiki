@@ -20,4 +20,4 @@
 |Overwrite|Boolean|Optional. If `True`, then the `WriteTo` FolderItem is overwritten if it exists.|
 
 ## Remarks
-Writes all entries to the archive file or stream. When writing to a FolderItem the archive is not compressed. Pass an instance of [ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) (typically configured to use GZip encoding) to compress the archive.
+Writes all entries to the archive file or stream. When writing to a FolderItem the archive is not compressed. Pass an instance of [CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream) (typically configured to use GZip encoding) to compress the archive.

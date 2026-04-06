@@ -41,7 +41,7 @@ This example generates a Dictionary representing a zip archive file. The Diction
     Case 0 ' no compression
       zipstream = binstream 
     Case 8 ' deflate compression
-      Dim decompressor As zlib.ZStream = zlib.ZStream.Open(binstream, zlib.RAW_ENCODING)
+      Dim decompressor As CompressedStream = CompressedStream.Open(binstream, zlib.RAW_ENCODING)
       decompressor.BufferedReading = False
       zipstream = decompressor
     Else

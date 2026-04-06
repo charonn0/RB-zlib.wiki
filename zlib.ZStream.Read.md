@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Read
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).Read
 
 ## Method Signature
 ```realbasic 
@@ -17,13 +17,13 @@ The decompressed data.
 ## Remarks
 This method reads from the compressed stream. 
 
-If [`BufferedReading`](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading) is `True` (the default) then this method will return exactly `Count` _**decompressed**_ bytes (unless there are fewer than `Count` decompressed bytes remaining in the stream).
+If [`BufferedReading`](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.BufferedReading) is `True` (the default) then this method will return exactly `Count` _**decompressed**_ bytes (unless there are fewer than `Count` decompressed bytes remaining in the stream).
 
-If `BufferedReading` is `False` then exactly `Count` _**compressed**_ bytes are read and fed into the decompressor. Any decompressed output is returned: depending on the size of the read request and the state of the decompressor this method might return zero bytes. A zero-length return value does not indicate an error or the end of the stream; continue to `Read` from the stream until [EOF=True](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF).
+If `BufferedReading` is `False` then exactly `Count` _**compressed**_ bytes are read and fed into the decompressor. Any decompressed output is returned: depending on the size of the read request and the state of the decompressor this method might return zero bytes. A zero-length return value does not indicate an error or the end of the stream; continue to `Read` from the stream until [EOF=True](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.EOF).
 
 ## See also
-* [ZStream.ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadLine)
-* [ZStream.ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
-* [ZStream.Lookahead](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Lookahead)
-* [ZStream.EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF)
-* [ZStream.Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
+* [CompressedStream.ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.ReadLine)
+* [CompressedStream.ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.ReadAll)
+* [CompressedStream.Lookahead](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Lookahead)
+* [CompressedStream.EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.EOF)
+* [CompressedStream.Open](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Open)

@@ -1,70 +1,70 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).ZStream
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).CompressedStream
 
 ## Class Declaration
 ```realbasic
- Protected Class ZStream
+ Global Class CompressedStream
  Implements Readable,Writeable
 ```
 
 ## Remarks
-A ZStream is a compressed data stream. Depending on the initialization options it can read or write DEFLATE-compressed streams, with or without zlib or gzip style headers/footers.
+A CompressedStream is a compressed data stream. Depending on the initialization options it can read or write DEFLATE-compressed streams, with or without zlib or gzip style headers/footers.
 
-Instances of ZStream can be created directly from a `BinaryStream` or `MemoryBlock` by passing it to the `Constructor()` method, or from other kinds of objects through the `Open()` and `Create()` shared methods.
+Instances of CompressedStream can be created directly from a `BinaryStream` or `MemoryBlock` by passing it to the `Constructor()` method, or from other kinds of objects through the `Open()` and `Create()` shared methods.
 
-A ZStream has a reference to a `Writeable` object to which all compressed output is ultimately written; this is the "output stream". Another reference is held to a `Readable` object which is the ultimate source for all compressed input; this is the "input stream". Typically, when compressing you only specify the output stream and when decompressing only the input stream.
+A CompressedStream has a reference to a `Writeable` object to which all compressed output is ultimately written; this is the "output stream". Another reference is held to a `Readable` object which is the ultimate source for all compressed input; this is the "input stream". Typically, when compressing you only specify the output stream and when decompressing only the input stream.
 
 This class implements the [Readable](http://docs.xojo.com/index.php/Readable) and [Writeable](http://docs.xojo.com/index.php/Writeable) class interfaces.
 
 ## Methods
-* [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Close)
-* [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Constructor)
-* [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.EOF)
-* [Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
-* [Lookahead](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Lookahead)
-* [Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
-* [ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
-* [ReadError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadError)
-* [ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadLine)
-* [Reset](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Reset)
-* [Sync](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Sync)
-* [Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
-* [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteError)
-* [WriteLine](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.WriteLine)
+* [Close](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Close)
+* [Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Constructor)
+* [EOF](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.EOF)
+* [Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Flush)
+* [Lookahead](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Lookahead)
+* [Read](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Read)
+* [ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.ReadAll)
+* [ReadError](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.ReadError)
+* [ReadLine](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.ReadLine)
+* [Reset](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Reset)
+* [Sync](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Sync)
+* [Write](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Write)
+* [WriteError](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.WriteError)
+* [WriteLine](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.WriteLine)
 
 ## Properties
-* [BufferedReading As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading)
-* [Deflater As zlib.Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Deflater)
-* [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Dictionary)
-* [Encoding As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Encoding)
-* [Inflater As zlib.Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Inflater)
-* [IsReadable As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsReadable)
-* [IsWriteable As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsWriteable)
-* [LastError As Int32](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.LastError)
-* [Level As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Level)
-* [Ratio As Single](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Ratio)
-* [Strategy As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Strategy)
-* [TotalIn As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.TotalIn)
-* [TotalOut As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.TotalOut)
+* [BufferedReading As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.BufferedReading)
+* [Deflater As zlib.Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Deflater)
+* [Dictionary As MemoryBlock](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Dictionary)
+* [Encoding As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Encoding)
+* [Inflater As zlib.Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Inflater)
+* [IsReadable As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.IsReadable)
+* [IsWriteable As Boolean](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.IsWriteable)
+* [LastError As Int32](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.LastError)
+* [Level As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Level)
+* [Ratio As Single](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Ratio)
+* [Strategy As Integer](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Strategy)
+* [TotalIn As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.TotalIn)
+* [TotalOut As UInt32](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.TotalOut)
 
 ## Shared Methods
-* [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
-* [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Open)
+* [Create](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Create)
+* [Open](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Open)
 
 ## Example
-This example creates an in-memory compression stream by calling [Constructor(MemoryBlock)](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Constructor), and writes some data that will be compressed using GZip at maximum compression:
+This example creates an in-memory compression stream by calling [Constructor(MemoryBlock)](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Constructor), and writes some data that will be compressed using GZip at maximum compression:
 
 ```realbasic
   Dim output As New MemoryBlock(0)
-  Dim compressor As New zlib.ZStream(output, zlib.Z_BEST_COMPRESSION, zlib.GZIP_ENCODING)
+  Dim compressor As New CompressedStream(output, zlib.Z_BEST_COMPRESSION, zlib.GZIP_ENCODING)
   compressor.Write("Hello, world!")
   compressor.Close
 ```
 
-This example reads raw compressed bytes from a `BinaryStream` that also has sections of uncompressed bytes. `BufferedReading` is set to `False` because we need the `ZStream` to read exactly the number of bytes we tell it to. 
+This example reads raw compressed bytes from a `BinaryStream` that also has sections of uncompressed bytes. `BufferedReading` is set to `False` because we need the `CompressedStream` to read exactly the number of bytes we tell it to. 
 
 ```realbasic
   Dim binstream As BinaryStream = BinaryStream.Open(GetOpenFolderItem(""))
-  Dim decompressor As zlib.ZStream = zlib.ZStream.Open(binstream, zlib.RAW_ENCODING)
+  Dim decompressor As CompressedStream = CompressedStream.Open(binstream, zlib.RAW_ENCODING)
   decompressor.BufferedReading = False
   
   Dim uncompressedpart1, uncompressedpart2, compressedpart1, compressedpart2 As String

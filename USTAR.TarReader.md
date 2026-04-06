@@ -18,7 +18,7 @@ Call the `MoveNext` method to process the current item and then advance the sele
 This example scans through the archive until it finds a file with a specific name and then it extracts only that file:
 ```realbasic
   Dim tarfile As FolderItem = GetOpenFolderItem("") ' the tape archive to read
-  Dim ts As BinaryStream = BinaryStream.Open(tarfile) ' can also be a zlib.ZStream for gzipped archives
+  Dim ts As BinaryStream = BinaryStream.Open(tarfile) ' can also be a CompressedStream for gzipped archives
   Dim tar As New USTAR.TarReader(ts)
   Dim outputfile As FolderItem = SpecialFolder.Desktop.Child("file.txt")
   Dim output As BinaryStream = BinaryStream.Create(outputfile)

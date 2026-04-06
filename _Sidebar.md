@@ -4,7 +4,7 @@
   * Classes
     * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
     * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
-    * [**ZStream**](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream) ☜ 
+    * [**CompressedStream**](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream) ☜ 
   * Methods
     * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)
     * [Adler32Combine](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32Combine)

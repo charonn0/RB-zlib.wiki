@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Write
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).Write
 
 ## Method Signature
 ```realbasic 
@@ -14,5 +14,5 @@
 Writes `Text` to the compressed stream. 
 
 ## See also
-* [ZStream.Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
-* [ZStream.Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
+* [CompressedStream.Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Flush)
+* [CompressedStream.Create](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Create)

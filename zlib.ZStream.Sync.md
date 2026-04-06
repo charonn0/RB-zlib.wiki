@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Sync
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).Sync
 
 ## Method Signature
 ```realbasic 
@@ -22,4 +22,4 @@ If no flush point was found before reaching the `MaxCount` or EOF, the `Position
 
 ## See also
 * [Inflater.SyncToNextFlush](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.SyncToNextFlush)
-* [ZStream.Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
+* [CompressedStream.Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Flush)

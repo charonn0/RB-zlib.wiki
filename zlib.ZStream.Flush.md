@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Flush
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).Flush
 
 ## Method Signature
 ```realbasic 
@@ -17,8 +17,8 @@ The `Flushing` parameter may be one of the following:
 |`Z_SYNC_FLUSH`|All pending output is flushed to the output stream and the output is aligned on a byte boundary.|
 |`Z_PARTIAL_FLUSH`|All pending output is flushed to the output stream but the output is not aligned to a byte boundary.|
 |`Z_BLOCK`|A deflate block is completed and written to the output stream but the output is not aligned on a byte boundary.|
-|`Z_FULL_FLUSH`|Like `Z_SYNC_FLUSH`, and the compression state is reset so that decompression can restart from this point with [ZStream.Sync](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Sync).|
-|`Z_FINISH`|Processing is finished and all remaining output is written to the output stream. Equivalent to calling [ZStream.Close](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Close).|
+|`Z_FULL_FLUSH`|Like `Z_SYNC_FLUSH`, and the compression state is reset so that decompression can restart from this point with [CompressedStream.Sync](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Sync).|
+|`Z_FINISH`|Processing is finished and all remaining output is written to the output stream. Equivalent to calling [CompressedStream.Close](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Close).|
 
 ## See also
-* [ZStream.Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
+* [CompressedStream.Write](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Write)

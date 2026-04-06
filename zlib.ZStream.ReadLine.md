@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).ReadLine
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).ReadLine
 
 ## Method Signature
 ```realbasic 
@@ -15,8 +15,8 @@
 The next line of decompressed text, including the EOL sequence.
 
 ## Remarks
-Reads one line of decompressed text from the compressed stream. [ZStream.BufferedReading](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.BufferedReading) MUST be `True` otherwise an `IOException` will be raised.
+Reads one line of decompressed text from the compressed stream. [CompressedStream.BufferedReading](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.BufferedReading) MUST be `True` otherwise an `IOException` will be raised.
 
 ## See also
-* [ZStream.Read](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Read)
-* [ZStream.ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.ReadAll)
+* [CompressedStream.Read](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Read)
+* [CompressedStream.ReadAll](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.ReadAll)

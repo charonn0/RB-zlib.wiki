@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).WriteLine
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).WriteLine
 
 ## Method Signature
 ```realbasic 
@@ -15,5 +15,5 @@
 Writes `Data` to the compressed stream, followed by an EOL sequence.
 
 ## See also
-* [ZStream.Write](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Write)
-* [ZStream.Create](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Create)
+* [CompressedStream.Write](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Write)
+* [CompressedStream.Create](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Create)

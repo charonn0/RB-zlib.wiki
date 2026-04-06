@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Reset
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).Reset
 
 ## Method Signature
 ```realbasic 
@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Resets the ZStream to its original state.
+Resets the CompressedStream to its original state.

@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).Close
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).Close
 
 ## Method Signature
 ```realbasic 
@@ -9,4 +9,4 @@
 Closes the stream. Any pending compressed output will be flushed with the `Z_FINISH` flag.
 
 ## See also
-* [ZStream.Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.Flush)
+* [CompressedStream.Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Flush)

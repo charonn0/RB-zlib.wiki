@@ -1,4 +1,4 @@
-# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[ZStream](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream).IsReadable
+# [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib).[CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream).IsReadable
 
 ## Property declaration
 ```realbasic 
@@ -9,4 +9,4 @@
 Returns True if the stream is in decompression mode.
 
 ## See also
-* [ZStream.IsWriteable](https://github.com/charonn0/RB-zlib/wiki/zlib.ZStream.IsWriteable)
+* [CompressedStream.IsWriteable](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.IsWriteable)
