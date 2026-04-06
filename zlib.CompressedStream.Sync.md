@@ -21,5 +21,5 @@ This method reads compressed bytes from the input stream until a possible full f
 If no flush point was found before reaching the `MaxCount` or EOF, the `Position` property of the BinaryStream is returned to its original value and this method returns `False`.
 
 ## See also
-* [Inflater.SyncToNextFlush](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.SyncToNextFlush)
+* [Decompressor.SyncToNextFlush](https://github.com/charonn0/RB-zlib/wiki/zlib.Decompressor.SyncToNextFlush)
 * [CompressedStream.Flush](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.Flush)

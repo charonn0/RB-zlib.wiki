@@ -7,8 +7,8 @@
  Sub Constructor(Source As BinaryStream, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.Z_DETECT)
 
  ' Constructors available to subclasses
- Protected Sub Constructor(Engine As zlib.Deflater, Destination As Writeable)
- Protected Sub Constructor(Engine As zlib.Inflater, Source As Readable)
+ Protected Sub Constructor(Engine As zlib.Compressor, Destination As Writeable)
+ Protected Sub Constructor(Engine As zlib.Decompressor, Source As Readable)
 ```
 ## Parameters
 #### `Constructor(MemoryBlock or BinaryStream, Integer, Integer)`
@@ -18,16 +18,16 @@
 |CompressionLevel|Integer|Optional. The compression level for the output. Valid levels are `1`(fast) to `9`(best)|
 |Encoding|Integer|Optional. The type of compression. One of `DEFLATE_ENCODING`, `GZIP_ENCODING`, or `RAW_ENCODING`. Other values are possible for special cases; refer to the zlib documentation on the "windowBits" parameter for details.|
 
-#### `Protected Constructor(zlib.Deflater, Writeable)`
+#### `Protected Constructor(zlib.Compressor, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
-|Engine|[Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)|An instance of `Deflater` that is ready to receive uncompressed input.|
+|Engine|[Compressor](https://github.com/charonn0/RB-zlib/wiki/zlib.Compressor)|An instance of `Compressor` that is ready to receive uncompressed input.|
 |Destination|Writeable|The stream to which compressed output will be written.|
 
-#### `Protected Constructor(zlib.Inflater, Readable)`
+#### `Protected Constructor(zlib.Decompressor, Readable)`
 |Name|Type|Comment|
 |----|----|-------|
-|Engine|[Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)|An instance of `Inflater` that is ready to receive compressed input.|
+|Engine|[Decompressor](https://github.com/charonn0/RB-zlib/wiki/zlib.Decompressor)|An instance of `Decompressor` that is ready to receive compressed input.|
 |Source|Readable|The stream from which compressed input is to be read.|
 
 ## Remarks

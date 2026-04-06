@@ -11,8 +11,8 @@ Contains all methods, properties, classes, etc. relating to zlib.
 
 ##  Classes
 
-* [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
-* [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
+* [Compressor](https://github.com/charonn0/RB-zlib/wiki/zlib.Compressor)
+* [Decompressor](https://github.com/charonn0/RB-zlib/wiki/zlib.Decompressor)
 * [zlibException](https://github.com/charonn0/RB-zlib/wiki/zlib.zlibException)
 * [CompressedStream](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream)
 
@@ -51,7 +51,7 @@ Used in creating a compressed stream to indicate the compression level.
   * `Z_NO_COMPRESSION=0`
 
 ### Compression strategies
-Used in creating a compressed stream to indicate the compression strategy. See: [Deflater.Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Strategy)
+Used in creating a compressed stream to indicate the compression strategy. See: [Compressor.Strategy](https://github.com/charonn0/RB-zlib/wiki/zlib.Compressor.Strategy)
   * `Z_DEFAULT_STRATEGY`
   * `Z_FILTERED`
   * `Z_FIXED`
@@ -59,7 +59,7 @@ Used in creating a compressed stream to indicate the compression strategy. See: 
   * `Z_RLE`
 
 ### Flush modes
-Used in writing a compressed stream to indicate whether and how pending output should be flushed. See: [Deflater.Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Deflate)
+Used in writing a compressed stream to indicate whether and how pending output should be flushed. See: [Compressor.Deflate](https://github.com/charonn0/RB-zlib/wiki/zlib.Compressor.Deflate)
   * `Z_FINISH`
   * `Z_BLOCK`
   * `Z_FULL_FLUSH`
@@ -69,14 +69,14 @@ Used in writing a compressed stream to indicate whether and how pending output s
   * `Z_TREES`
 
 ### Datatype guesses
-Indicates zlib's guess as to the kind of data being processed. See: [Deflater.DataType](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.DataType)
+Indicates zlib's guess as to the kind of data being processed. See: [Compressor.DataType](https://github.com/charonn0/RB-zlib/wiki/zlib.Compressor.DataType)
   * `Z_ASCII`
   * `Z_BINARY`
   * `Z_TEXT`
   * `Z_UNKNOWN`
   
 ### Miscellaneous
-  * `DEFAULT_MEM_LVL` See: [Deflater.Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater.Constructor)
-  * `Z_DEFLATED` See: `Deflater.Constructor`
-  * `Z_NEED_DICT` See: [Inflater.Dictionary](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater.Dictionary)
+  * `DEFAULT_MEM_LVL` See: [Compressor.Constructor](https://github.com/charonn0/RB-zlib/wiki/zlib.Compressor.Constructor)
+  * `Z_DEFLATED` See: `Compressor.Constructor`
+  * `Z_NEED_DICT` See: [Decompressor.Dictionary](https://github.com/charonn0/RB-zlib/wiki/zlib.Decompressor.Dictionary)
 

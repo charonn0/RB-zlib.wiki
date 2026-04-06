@@ -2,8 +2,8 @@
 <sup>Entry-level points of interest denoted by "☜"</sup>
 * [zlib](https://github.com/charonn0/RB-zlib/wiki/zlib) (Compression and decompression)
   * Classes
-    * [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater)
-    * [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater)
+    * [Compressor](https://github.com/charonn0/RB-zlib/wiki/zlib.Compressor)
+    * [Decompressor](https://github.com/charonn0/RB-zlib/wiki/zlib.Decompressor)
     * [**CompressedStream**](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream) ☜ 
   * Methods
     * [Adler32](https://github.com/charonn0/RB-zlib/wiki/zlib.Adler32)

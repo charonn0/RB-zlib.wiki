@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class is the superclass of [`Inflater`](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater) and [`Deflater`](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater).
+This class is the superclass of [`Decompressor`](https://github.com/charonn0/RB-zlib/wiki/zlib.Decompressor) and [`Compressor`](https://github.com/charonn0/RB-zlib/wiki/zlib.Compressor).
 
 ## Methods
 * [Avail_In](https://github.com/charonn0/RB-zlib/wiki/zlib.FlateEngine.Avail_In)

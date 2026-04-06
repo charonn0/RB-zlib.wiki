@@ -2,11 +2,11 @@
 
 ## Property declaration
 ```realbasic 
- Dim Inflater As zlib.Inflater
+ Dim Inflater As zlib.Decompressor
  ```
 
 ## Remarks
-When in decompression/read mode, this property will return a reference to the [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater) instance that is actually doing the decompression.
+When in decompression/read mode, this property will return a reference to the [Decompressor](https://github.com/charonn0/RB-zlib/wiki/zlib.Decompressor) instance that is actually doing the decompression.
 
 ## See also
 * [CompressedStream.IsReadable](https://github.com/charonn0/RB-zlib/wiki/zlib.CompressedStream.IsWriteable)

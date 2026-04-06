@@ -56,17 +56,17 @@ The string will be processed through the compressor and written to the `output` 
   MsgBox(z.ReadAll) ' read the decompressed string
 ```
 
-### Inflater and Deflater classes
-The third and final way to use zlib is through the [Inflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Inflater) and [Deflater](https://github.com/charonn0/RB-zlib/wiki/zlib.Deflater) classes. These classes provide a low-level wrapper to the zlib API. All compression and decompression done using the `CompressedStream` class or the utility methods is ultimately carried out by an instance of `Deflater` and `Inflater`, respectively.
+### Compressor and Decompressor classes
+The third and final way to use zlib is through the [Compressor](https://github.com/charonn0/RB-zlib/wiki/zlib.Compressor) [Decompressor](https://github.com/charonn0/RB-zlib/wiki/zlib.Decompressor) classes. These classes provide a low-level wrapper to the zlib API. All compression and decompression done using the `CompressedStream` class or the utility methods is ultimately carried out by an instance of `Compressor` and `Decompressor`, respectively.
 
 ```realbasic
-  Dim d As New zlib.Deflater()
-  Dim data As MemoryBlock = d.Deflate("H")
-  data = data + d.Deflate("el")
-  data = data + d.Deflate("lo", zlib.Z_FINISH)
+  Dim d As New zlib.Compressor()
+  Dim data As MemoryBlock = d.Process"H")
+  data = data + d.Process("el")
+  data = data + d.Process("lo", zlib.Z_FINISH)
   
-  Dim i As New zlib.Inflater()
-  data = i.Inflate(data)
+  Dim i As New zlib.Decompressor()
+  data = i.Process(data)
   MsgBox(data)
 ```
 
