@@ -10,7 +10,7 @@
 ### `Process(MemoryBlock)`
 |Name|Type|Comment|
 |----|----|-------|
-|Data|`MemoryBlock`|The next chuck of compressed data to decompress.|
+|Data|`MemoryBlock`|The next chunk of compressed data to decompress.|
 
 ### `Process(Readable, Writeable, Integer)`
 |Name|Type|Comment|
