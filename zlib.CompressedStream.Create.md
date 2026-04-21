@@ -2,15 +2,14 @@
 
 ## Method Signatures
 ```realbasic
- Shared Function Create(OutputStream As Writeable,  CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.DEFLATE_ENCODING) As zlib.CompressedStream
- Shared Function Create(OutputStream As FolderItem, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Overwrite As Boolean = False, Encoding As Integer = zlib.DEFLATE_ENCODING) As zlib.CompressedStream
+ Shared Function Create(OutputStream As Writeable, Encoding As Integer = zlib.DEFLATE_ENCODING) As zlib.CompressedStream
+ Shared Function Create(OutputStream As FolderItem, Overwrite As Boolean = False, Encoding As Integer = zlib.DEFLATE_ENCODING) As zlib.CompressedStream
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |OutputStream|`Writeable`, `FolderItem`|Compressed output will be written to this object|
-|CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
 |Overwrite|Boolean|Optional. If `True`, the `OutputStream` FolderItem is overwritten if it exists.|
 |Encoding|Integer|Optional. The [type](https://github.com/charonn0/RB-zlib/wiki/zlib#stream-encoding) of compression.|
 
@@ -30,7 +29,7 @@ Dim gzipstream As CompressedStream
 
 ' Create the file and then the compression stream
 filestream = BinaryStream.Create(outfile)
-gzipstream = CompressedStream.Create(filestream, zlib.Z_DEFAULT_COMPRESSION, zlib.GZIP_ENCODING)
+gzipstream = CompressedStream.Create(filestream, zlib.GZIP_ENCODING)
 For i As Integer = 0 To 9
   gzipstream.Write("This text will be compressed using gzip!")
 Next
