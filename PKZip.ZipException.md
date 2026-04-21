@@ -13,7 +13,7 @@ This exception type will be raised if a required zip processing method fails. Th
 ### Error numbers
 |Name|Number|Comment|
 |----|------|-------|
-|ERR_NOT_ZIPPED|`-200`|The file or stream is not recognized as zip archive.|
+|ERR_NOT_ZIPPED|`-200`|The file or stream is not recognized as a zip archive.|
 |ERR_INVALID_ENTRY|`-201`|The archive entry is corrupt.|
 |ERR_END_ARCHIVE|`-202`|The archive contains no further entries.|
 |ERR_UNSUPPORTED_COMPRESSION|`-203`|The archive entry uses a non-standard compression algorithm.|
