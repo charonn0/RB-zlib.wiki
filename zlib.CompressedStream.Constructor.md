@@ -3,19 +3,18 @@
 ## Method Signatures
 ```realbasic
  ' General purpose constructors
- Sub Constructor(Source As MemoryBlock,  CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.Z_DETECT)
- Sub Constructor(Source As BinaryStream, CompressionLevel As Integer = zlib.Z_DEFAULT_COMPRESSION, Encoding As Integer = zlib.Z_DETECT)
+ Sub Constructor(Source As MemoryBlock, Encoding As Integer = zlib.Z_DETECT)
+ Sub Constructor(Source As BinaryStream, Encoding As Integer = zlib.Z_DETECT)
 
  ' Constructors available to subclasses
  Protected Sub Constructor(Engine As zlib.Compressor, Destination As Writeable)
  Protected Sub Constructor(Engine As zlib.Decompressor, Source As Readable)
 ```
 ## Parameters
-#### `Constructor(MemoryBlock or BinaryStream, Integer, Integer)`
+#### `Constructor(MemoryBlock or BinaryStream, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |Source|`MemoryBlock`, `BinaryStream`|A zero-length MemoryBlock or BinaryStream to use for output, or a >0 length MemoryBlock or BinaryStream to use for input|
-|CompressionLevel|Integer|Optional. The compression level for the output. Valid levels are `1`(fast) to `9`(best)|
 |Encoding|Integer|Optional. The type of compression. One of `DEFLATE_ENCODING`, `GZIP_ENCODING`, or `RAW_ENCODING`. Other values are possible for special cases; refer to the zlib documentation on the "windowBits" parameter for details.|
 
 #### `Protected Constructor(zlib.Compressor, Writeable)`
